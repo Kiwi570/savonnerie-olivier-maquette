@@ -1,0 +1,24 @@
+… fichiers
+  fait en 0 s
+… mesures
+  19/66
+  37/66
+  56/66
+  fait en 108 s
+… mesures:balayage
+  fait en 29 s
+… parcours:intro
+  fait en 57 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 130 s
+… parcours:hauteur
+  fait en 42 s
+… parcours:projet
+  fait en 0 s
+
+Échecs : 4 · À regarder : 18 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --seulement=fichiers,mesures,parcours
+Rapport : /home/claude/savonnerie-olivier-maquette/_audit/rapport/rapport.md (passe 20261201-164440-standard-partiel)
+code 1

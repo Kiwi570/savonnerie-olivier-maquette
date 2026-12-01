@@ -1,0 +1,21 @@
+… mesures
+  14/234
+  41/234
+  69/234
+  90/234
+  116/234
+  131/234
+  158/234
+  183/234
+  205/234
+  234/234
+  fait en 305 s
+… mesures:balayage
+  fait en 45 s
+… ecran
+  fait en 46 s
+
+Échecs : 1 · À regarder : 13 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/ --seulement=fichiers,mesures
+Rapport : /home/claude/savonnerie-olivier-maquette/_audit/rapport/rapport.md (passe 20261201-172347-complet-partiel)
+code 1

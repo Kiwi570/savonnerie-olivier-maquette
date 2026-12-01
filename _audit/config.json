@@ -1,0 +1,6 @@
+{
+  "siteActuel": "savonneriedelolivi.wixsite.com",
+  "pagesTypes": ["/", "/boutique", "/savons", "/ceramiques", "/contact"],
+  "effets": ["fil-a-couper", "bulles", "ingredients", "flamme", "bandeau-savon", "nombre"],
+  "grille": { "dispenses": {} }
+}

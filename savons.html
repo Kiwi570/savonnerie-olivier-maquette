@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Les savons saponifiés à froid · Savonnerie du Hameau de l&#39;Olivier</title>
+<meta name="description" content="La saponification à froid, le surgras, les huiles et les beurres des savons de Nadine Hervat, et le film de la savonnerie.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://savonnerie-olivier-maquette.vercel.app/savons">
+<style>:root{--fond:#FBF8F1;--texte:#1F2418;--voile-fond:#26301C;--ouverture-fond:#FBF8F1;--menu-fond:#FBF8F1}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/js/modules/panier-en-tiroir/module.css?v=1">
+<link rel="stylesheet" href="/assets/js/modules/envol-vers-le-panier/module.css?v=1">
+<link rel="stylesheet" href="/assets/js/modules/catalogue-filtres-flip/module.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBF8F1">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Savonnerie du Hameau de l&#39;Olivier">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Les savons saponifiés à froid · Savonnerie du Hameau de l&#39;Olivier">
+<meta property="og:description" content="La saponification à froid, le surgras, les huiles et les beurres des savons de Nadine Hervat, et le film de la savonnerie.">
+<meta property="og:url" content="https://savonnerie-olivier-maquette.vercel.app/savons">
+<meta property="og:image" content="https://savonnerie-olivier-maquette.vercel.app/assets/partage/savons-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le Cévenol, savon au miel et à la châtaigne, avec ses copeaux">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Savonnerie du Hameau de l'Olivier","description":"Savons surgras saponifiés à froid, porte-savons en céramique et bougies, fabriqués à la main à Cendras, dans les Cévennes.","founder":{"@type":"Person","name":"Nadine Hervat"},"address":{"@type":"PostalAddress","streetAddress":"790 chemin de l'Olivier","postalCode":"30480","addressLocality":"Cendras","addressRegion":"Occitanie","addressCountry":"FR"},"telephone":"+33612969270","email":"savonneriedelolivier@gmail.com","sameAs":["https://www.etsy.com/shop/SavonneriedeLOlivier","https://www.facebook.com/savondelolivier","https://www.tiktok.com/@savonneriedelolivier","https://www.youtube.com/channel/UCBlAjDXPuYQ7Xg4HUZoSMDw"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Savons</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="intro-pain" data-effet="fil-a-couper">
+    <span class="intro-tranche intro-tranche--g"></span><span class="intro-tranche intro-tranche--m" data-ouverture-objet><img src="/assets/images/logo.svg" alt="" width="44" height="44"></span><span class="intro-tranche intro-tranche--d"></span>
+    <span class="intro-fil intro-fil--1"></span><span class="intro-fil intro-fil--2"></span>
+  </div>
+  <p class="ouverture-nom">Savonnerie du Hameau de l&#39;Olivier</p>
+  <p class="ouverture-ligne">Saponifié à froid · Cendras</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Savonnerie du Hameau de l&#39;Olivier, accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><small>Savonnerie du</small>Hameau de l&#39;Olivier</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/savons" data-libelle="Savons" aria-current="page">Savons</a></li><li><a href="/ceramiques" data-libelle="Céramiques">Céramiques</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton entete-panier" href="/boutique" data-libelle="Boutique" data-panier-ouvrir data-envol-cible data-sans-transition>Panier <span class="pet-compte" data-panier-compte>0</span></a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/boutique" class="menu-lien" data-libelle="Boutique">Boutique</a></li><li style="--i:2"><a href="/savons" class="menu-lien" data-libelle="Savons" aria-current="page">Savons</a></li><li style="--i:3"><a href="/ceramiques" class="menu-lien" data-libelle="Céramiques">Céramiques</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33612969270">Appeler 06 12 96 92 70</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouverture-savons" id="debut">
+  <div class="conteneur ouverture-savons-tete">
+    <p class="surtitre" data-anime="gsap">Les savons</p>
+    <h1 class="titre-xl titre-large" data-anime="gsap">Saponifiés à froid, <em>sans se presser</em></h1>
+    <div class="ouverture-savons-pied" data-anime="gsap">
+      <p class="chapo masque-ecran-tres-bas">Des huiles et des beurres végétaux, des huiles essentielles pour le parfum, et une méthode traditionnelle qui garde la glycérine dans le savon.</p>
+      <p class="actions"><a href="/boutique?rayon=savons#catalogue" class="bouton" data-libelle="Boutique" data-action-principale>Voir les savons de la boutique</a><span class="info-cle" data-info-cle><span class="pastille-miel" aria-hidden="true"></span>Surgras de 8 à 10 % · à partir de 7 €</span></p>
+    </div>
+  </div>
+  <div class="ouverture-savons-bandeau">
+    <figure class="media bandeau-media" data-iris-centre data-effet="bandeau-savon" style="--cadrage:55% 50%;--cadrage-mobile:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/savon-cevenol-mobile-640.webp 640w, /assets/images/savon-cevenol-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/savon-cevenol-1280.webp" srcset="/assets/images/savon-cevenol-640.webp 640w, /assets/images/savon-cevenol-1280.webp 1280w, /assets/images/savon-cevenol-1920.webp 1920w" sizes="100vw" alt="Le Cévenol, savon au miel et à la châtaigne, avec ses copeaux" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="section methode-points" id="methode">
+  <div class="conteneur">
+    <p class="surtitre" data-anime>La méthode</p>
+    <h2 class="titre-l" data-anime="lignes">Trois choses <em>à savoir</em></h2>
+    <ol class="trois-points" data-anime="cascade">
+      <li><span class="trois-num" aria-hidden="true">1</span><h3 class="titre-s">Sans chauffer</h3><p>Les huiles et les beurres se transforment en savon à température douce, d&#39;où le nom de saponification à froid.</p></li><li><span class="trois-num" aria-hidden="true">2</span><h3 class="titre-s">La glycérine reste</h3><p>La réaction produit naturellement de la glycérine, qui reste dans le savon, et préserve les principes actifs des ingrédients.</p></li><li><span class="trois-num" aria-hidden="true">3</span><h3 class="titre-s">Un surgras</h3><p>Une part des huiles reste libre dans le savon : c&#39;est le surgras, de 8 à 10 % sur les étiquettes de Nadine.</p></li>
+    </ol>
+    <svg class="trait-fil" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M2 20 C 200 4, 400 36, 600 20 S 1000 4, 1198 20"/></svg>
+  </div>
+</section>
+<section class="bande bande--photo ingredients" id="ingredients">
+  <figure class="media bande-fond" data-grok data-fx="parallaxe" style="--cadrage:75% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/ingredients-fond-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/ingredients-fond-1280.webp" srcset="/assets/images/grok/ingredients-fond-640.webp 640w, /assets/images/grok/ingredients-fond-1280.webp 1280w, /assets/images/grok/ingredients-fond-1920.webp 1920w, /assets/images/grok/ingredients-fond-2560.webp 2560w" sizes="100vw" alt="Huile d&#39;olive, beurre de karité, argile, miel et cire d&#39;abeille sur une table de pierre" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur ingredients-carte">
+    <p class="surtitre" data-anime>Les ingrédients</p>
+    <h2 class="titre-m" data-anime="lignes">Une base <em>100 % végétale</em></h2>
+    <p class="ingredients-texte" data-anime>Issue de l&#39;agriculture biologique et équitable, sans huile de palme ni conservateurs. Composition complète sur l&#39;étiquette de chaque savon.</p>
+    <ul class="ingredients-liste"><li style="--i:0" data-effet="ingredients"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M8 26 C 14 18 20 12 27 6"/><ellipse cx="13" cy="19" rx="4" ry="5.5" transform="rotate(-35 13 19)"/><path d="M19 14 c-5 -1 -8 -5 -8 -5 c5 -2 8 1 8 5z"/></svg><span>Huile d&#39;olive</span></li><li style="--i:1" data-effet="ingredients"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="17" r="10"/><path d="M8 13 q8 4 16 0"/><circle cx="13" cy="10" r="1"/><circle cx="18" cy="10" r="1"/></svg><span>Huile de coco</span></li><li style="--i:2" data-effet="ingredients"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 5 c7 4 9 10 9 14 a9 9 0 0 1 -18 0 c0 -4 2 -10 9 -14z"/><path d="M12 20 q4 3 8 0"/></svg><span>Beurre de karité</span></li><li style="--i:3" data-effet="ingredients"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4 c6 0 8 8 9 14 a9 9 0 0 1 -18 0 c1 -6 3 -14 9 -14z"/><circle cx="16" cy="19" r="4"/></svg><span>Huile d&#39;avocat</span></li><li style="--i:4" data-effet="ingredients"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="18" r="9"/><path d="M16 9 c-1 4 -1 14 0 18"/><path d="M17 9 c2 -4 6 -5 8 -4 c-2 3 -5 4 -8 4z"/></svg><span>Huile d&#39;abricot</span></li><li style="--i:5" data-effet="ingredients"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 8 c7 0 10 7 10 12 a10 8 0 0 1 -20 0 c0 -5 3 -12 10 -12z"/><path d="M9 13 q7 -4 14 0"/><path d="M16 8 v-4"/></svg><span>Huile de noisette</span></li><li style="--i:6" data-effet="ingredients"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 15 h22 l-3 10 a3 3 0 0 1 -3 2 h-10 a3 3 0 0 1 -3 -2z"/><path d="M9 15 q7 -6 14 0"/></svg><span>Argile</span></li><li style="--i:7" data-effet="ingredients"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 5 c4 6 8 10 8 15 a8 8 0 0 1 -16 0 c0 -5 4 -9 8 -15z"/><path d="M12 21 q4 3 8 0"/></svg><span>Miel</span></li><li style="--i:8" data-effet="ingredients"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M11 6 h10 v4 l3 5 v12 a2 2 0 0 1 -2 2 h-12 a2 2 0 0 1 -2 -2 v-12 l3 -5z"/><path d="M8 17 h16"/></svg><span>Lait de chèvre</span></li><li style="--i:9" data-effet="ingredients"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 5 l9 5 v11 l-9 5 l-9 -5 v-11z"/><path d="M16 11 l4 2.5 v5 l-4 2.5 l-4 -2.5 v-5z"/></svg><span>Cire d&#39;abeille</span></li><li style="--i:10" data-effet="ingredients"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 28 v-20"/><path d="M16 14 c-6 0 -8 -5 -8 -7 c5 0 8 3 8 7z"/><path d="M16 20 c6 0 8 -5 8 -7 c-5 0 -8 3 -8 7z"/></svg><span>Plantes</span></li><li style="--i:11" data-effet="ingredients"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M12 12 h8 v14 a2 2 0 0 1 -2 2 h-4 a2 2 0 0 1 -2 -2z"/><path d="M14 12 v-4 h4 v4"/><path d="M16 8 v-3"/><path d="M16 17 c2 2 2 4 0 5 c-2 -1 -2 -3 0 -5z"/></svg><span>Huiles essentielles</span></li></ul>
+  </div>
+</section>
+<section class="section savons-boutique" id="gamme">
+  <div class="conteneur tete-section">
+    <div>
+      <p class="surtitre" data-anime>La gamme</p>
+      <h2 class="titre-l" data-anime="lignes">Un pain, <em>une recette</em></h2>
+    </div>
+    <p class="tete-section-texte" data-anime>Six savons de la boutique, surgras et saponifiés à froid, de 7 à 14 €.</p>
+  </div>
+  <div class="conteneur gamme-pain">
+    <span class="gamme-fil" aria-hidden="true" data-effet="fil-a-couper"></span>
+    <div class="grille-produits grille-produits--6" role="list" aria-label="Six savons de la boutique"><article class="produit " data-panier-produit data-rayon="savons" data-prix="7" data-mots="le patchouli douceur boisée, surgras 8 % savons" role="listitem">
+  <div class="produit-visuel"><div class="dessin dessin--savon dessin--points" style="--c:#9A7350" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Le Patchouli</h3>
+    <p class="produit-phrase">Douceur boisée, surgras 8 %</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>7 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="patchouli" data-nom="Le Patchouli" data-prix="7" aria-label="Ajouter Le Patchouli au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit " data-panier-produit data-rayon="savons" data-prix="7" data-mots="le cévenol miel des cévennes et lait de châtaigne, surgras 8 % savons" role="listitem">
+  <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/savon-cevenol-mobile-640.webp 640w, /assets/images/savon-cevenol-mobile-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 25vw">
+    <img src="/assets/images/savon-cevenol-1280.webp" srcset="/assets/images/savon-cevenol-640.webp 640w, /assets/images/savon-cevenol-1280.webp 1280w, /assets/images/savon-cevenol-1920.webp 1920w" sizes="(max-width: 760px) 50vw, 25vw" alt="Le Cévenol" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Le Cévenol</h3>
+    <p class="produit-phrase">Miel des Cévennes et lait de châtaigne, surgras 8 %</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>7 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="cevenol" data-nom="Le Cévenol" data-prix="7" aria-label="Ajouter Le Cévenol au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit " data-panier-produit data-rayon="savons" data-prix="7" data-mots="frais et fruité enrichi à l&#39;huile d&#39;abricot, visage et corps savons" role="listitem">
+  <div class="produit-visuel"><div class="dessin dessin--savon dessin--lisse" style="--c:#EFA65A" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Frais et fruité</h3>
+    <p class="produit-phrase">Enrichi à l&#39;huile d&#39;abricot, visage et corps</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>7 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="frais-fruite" data-nom="Frais et fruité" data-prix="7" aria-label="Ajouter Frais et fruité au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit " data-panier-produit data-rayon="savons" data-prix="7" data-mots="au lait de chèvre cru façon crottin de chèvre savons" role="listitem">
+  <div class="produit-visuel"><div class="dessin dessin--savon dessin--rond" style="--c:#EEE4CF" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Au lait de chèvre cru</h3>
+    <p class="produit-phrase">Façon crottin de chèvre</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>7 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="lait-chevre" data-nom="Au lait de chèvre cru" data-prix="7" aria-label="Ajouter Au lait de chèvre cru au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit " data-panier-produit data-rayon="savons" data-prix="14" data-mots="au cristal de roche visage et corps, une pierre dans le savon, 170 g savons" role="listitem">
+  <div class="produit-visuel"><div class="dessin dessin--savon dessin--pierre" style="--c:#E6E2DA" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Au cristal de roche</h3>
+    <p class="produit-phrase">Visage et corps, une pierre dans le savon, 170 g</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>14 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="cristal-roche" data-nom="Au cristal de roche" data-prix="14" aria-label="Ajouter Au cristal de roche au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit " data-panier-produit data-rayon="savons" data-prix="14" data-mots="aventurine et argile rouge une aventurine intégrée au savon, 170 g savons" role="listitem">
+  <div class="produit-visuel"><div class="dessin dessin--savon dessin--pierre-verte" style="--c:#B86E58" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Aventurine et argile rouge</h3>
+    <p class="produit-phrase">Une aventurine intégrée au savon, 170 g</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>14 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="aventurine" data-nom="Aventurine et argile rouge" data-prix="14" aria-label="Ajouter Aventurine et argile rouge au panier">Ajouter</button></p>
+  </div>
+</article></div>
+  </div>
+</section>
+<section class="section atelier-savons" id="atelier">
+  <div class="conteneur tete-section">
+    <div>
+      <p class="surtitre" data-anime>À l&#39;atelier</p>
+      <h2 class="titre-l" data-anime="lignes">Les savons <em>du moment</em></h2>
+    </div>
+    <p class="tete-section-texte" data-anime>Quelques savons photographiés à l&#39;atelier, avec le nom de leur étiquette. Demandez à Nadine ceux qui sont disponibles.</p>
+  </div>
+  <div class="rangee-photos" tabindex="0" role="region" aria-label="Savons photographiés à l&#39;atelier"><ul class="rangee-liste" data-anime="cascade">
+    <li class="rangee-item"><figure class="media rangee-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/savon-apaisant-1280.webp" srcset="/assets/images/savon-apaisant-640.webp 640w, /assets/images/savon-apaisant-1280.webp 1280w" sizes="(max-width: 760px) 75vw, 26vw" alt="Savon apaisant visage à l&#39;avocat et à l&#39;argile rouge sur une dalle de schiste" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure><p class="rangee-legende"><strong>Savon apaisant visage</strong> Avocat et argile rouge · surgras 10 %</p></li><li class="rangee-item"><figure class="media rangee-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/savon-oranges-1280.webp" srcset="/assets/images/savon-oranges-640.webp 640w, /assets/images/savon-oranges-1280.webp 1280w, /assets/images/savon-oranges-1600.webp 1600w" sizes="(max-width: 760px) 75vw, 26vw" alt="Savon vitaminé orange, carotte et abricot à côté d&#39;oranges coupées" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure><p class="rangee-legende"><strong>Savon vitaminé</strong> Orange, carotte et abricot · surgras 8 %</p></li><li class="rangee-item"><figure class="media rangee-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/savon-pain-epice-1280.webp" srcset="/assets/images/savon-pain-epice-640.webp 640w, /assets/images/savon-pain-epice-1280.webp 1280w, /assets/images/savon-pain-epice-1920.webp 1920w" sizes="(max-width: 760px) 75vw, 26vw" alt="Savons pain d&#39;épice au karité, théière en fonte et bâtons de cannelle" width="1280" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure><p class="rangee-legende"><strong>Savon pain d&#39;épice</strong> Au karité · surgras 8 %</p></li><li class="rangee-item"><figure class="media rangee-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/savons-fleurs-900.webp" srcset="/assets/images/savons-fleurs-640.webp 640w, /assets/images/savons-fleurs-900.webp 900w" sizes="(max-width: 760px) 75vw, 26vw" alt="Savons aux plantes empilés devant des fleurs roses du jardin" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure><p class="rangee-legende"><strong>Sur le muret</strong> Toute une rangée de savons</p></li><li class="rangee-item"><figure class="media rangee-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/savon-cremeux-800.webp" srcset="/assets/images/savon-cremeux-640.webp 640w, /assets/images/savon-cremeux-800.webp 800w" sizes="(max-width: 760px) 75vw, 26vw" alt="Savon crémeux au lait et à la noix de macadamia" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure><p class="rangee-legende"><strong>Crémeux au lait</strong> Et noix de macadamia · surgras 10 %</p></li><li class="rangee-item"><figure class="media rangee-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/savon-citrons-900.webp" srcset="/assets/images/savon-citrons-640.webp 640w, /assets/images/savon-citrons-900.webp 900w" sizes="(max-width: 760px) 75vw, 26vw" alt="Pain de savon clair aux graines, entouré de citrons" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li class="rangee-item"><figure class="media rangee-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/savons-rangee-800.webp" srcset="/assets/images/savons-rangee-640.webp 640w, /assets/images/savons-rangee-800.webp 800w" sizes="(max-width: 760px) 75vw, 26vw" alt="Rangée de savons de toutes les couleurs sur un muret de pierre" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+  </ul></div>
+</section>
+<section class="section film film--page" id="film">
+  <div class="conteneur film">
+    <figure class="media film-affiche" data-fx="zoom" style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/savon-pain-epice-1280.webp" srcset="/assets/images/savon-pain-epice-640.webp 640w, /assets/images/savon-pain-epice-1280.webp 1280w, /assets/images/savon-pain-epice-1920.webp 1920w" sizes="(max-width: 760px) 92vw, 60vw" alt="Savons pain d&#39;épice, théière et bâtons de cannelle" width="1280" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="film-texte">
+      <p class="surtitre surtitre--miel">Le film</p>
+      <h2 class="titre-m">L'atelier <em>en images</em></h2>
+      <p>Le film de la savonnerie, publié sur YouTube en mai 2022.</p>
+      <a class="bouton bouton--miel film-bouton" href="https://www.youtube.com/watch?v=xDCNFa3KKho" target="_blank" rel="noopener" aria-label="Voir le film sur YouTube (s&#39;ouvre dans un nouvel onglet)"><span class="lecture-icone" aria-hidden="true"></span>Voir le film sur YouTube</a>
+    </div>
+  </div>
+</section>
+<section class="bande bande--photo appel" id="appel">
+  <figure class="media bande-fond" data-grok data-fx="zoom" style="--cadrage:80% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/appel-fond-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/appel-fond-1280.webp" srcset="/assets/images/grok/appel-fond-640.webp 640w, /assets/images/grok/appel-fond-1280.webp 1280w, /assets/images/grok/appel-fond-1920.webp 1920w, /assets/images/grok/appel-fond-2560.webp 2560w" sizes="100vw" alt="Évier de pierre ancien avec une serviette de lin pliée et un rameau d&#39;olivier" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur appel-grille">
+    <div class="appel-carte">
+      <h2 class="titre-l" data-anime="lignes">Une question, <em>une commande</em> ?</h2>
+      <p data-anime>Nadine répond par téléphone et par e-mail. Pour venir à l&#39;atelier, prenez rendez-vous.</p>
+      <p class="actions" data-anime>
+        <a href="/contact#ecrire" class="bouton" data-libelle="Contact" data-survol="magnetique">Écrire à Nadine</a>
+        <a class="bouton bouton--contour" href="tel:+33612969270">Appeler 06 12 96 92 70</a>
+      </p>
+    </div>
+    <form class="appel-carte lettre" data-formulaire action="#" novalidate data-anime>
+      <h3 class="titre-s">Les nouveautés du Hameau</h3>
+      <p>Recevez les nouveautés, les nouvelles créations et les dates de la savonnerie.</p>
+      <div class="champ"><label for="l-email-savons">Adresse e-mail</label><input id="l-email-savons" name="email" type="email" autocomplete="email" required></div>
+      <p class="mention-donnees">Votre adresse sert seulement à envoyer la lettre du Hameau. <a href="#pied">Confidentialité : à compléter</a>.</p>
+      <button type="submit" class="bouton bouton--miel">S&#39;inscrire</button>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="" width="56" height="56">
+      <p class="pied-nom">Savonnerie du Hameau de l&#39;Olivier</p>
+      <p>790 chemin de l&#39;Olivier, 30480 Cendras<br><a href="tel:+33612969270">06 12 96 92 70</a><br><span class="selectionnable">savonneriedelolivier@gmail.com</span></p>
+      <p class="pied-petit">Uniquement sur rendez-vous</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/savons" data-libelle="Savons" aria-current="page">Savons</a></li><li><a href="/ceramiques" data-libelle="Céramiques">Céramiques</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre la savonnerie</p>
+      <ul aria-label="Nadine sur Etsy, Facebook, Instagram, TikTok et YouTube"><li><a href="https://www.etsy.com/shop/SavonneriedeLOlivier" target="_blank" rel="noopener" aria-label="Etsy, s&#39;ouvre dans un nouvel onglet">Etsy</a></li><li><a href="https://www.facebook.com/savondelolivier" target="_blank" rel="noopener" aria-label="Facebook, s&#39;ouvre dans un nouvel onglet">Facebook</a></li><li><a href="https://www.instagram.com/hervatnadine" target="_blank" rel="noopener" aria-label="Instagram, s&#39;ouvre dans un nouvel onglet">Instagram</a></li><li><a href="https://www.tiktok.com/@savonneriedelolivier" target="_blank" rel="noopener" aria-label="TikTok, s&#39;ouvre dans un nouvel onglet">TikTok</a></li><li><a href="https://www.youtube.com/channel/UCBlAjDXPuYQ7Xg4HUZoSMDw" target="_blank" rel="noopener" aria-label="YouTube, s&#39;ouvre dans un nouvel onglet">YouTube</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter · SIRET 479 583 908 00039</p><p>Maquette : commande, paiement et formulaires sont simulés, rien n&#39;est envoyé.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33612969270">Appeler</a>
+  <a class="bouton" href="/boutique" data-libelle="Boutique" data-panier-ouvrir data-envol-cible data-sans-transition>Panier <span class="pet-compte" data-panier-compte>0</span></a>
+</div>
+<div data-module="panier-en-tiroir" data-panier-tiroir data-recouvrement>
+  <script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":0,"tva":null,"livraison":false,"retrait":{"adresse":"Atelier du Hameau de l'Olivier, 790 chemin de l'Olivier, 30480 Cendras","horaires":"uniquement sur rendez-vous"},"cle":"hameau-olivier-panier","prefixe":"HDO"}</script>
+</div>
+</body>
+</html>

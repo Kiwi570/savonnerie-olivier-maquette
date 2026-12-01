@@ -1,0 +1,273 @@
+[
+ {
+  "source": "recu/savonnerie-olivier-recu/logo.jpg",
+  "nom": "tampon-saf",
+  "role": "logo",
+  "alt": "Tampon Saponification à froid de la savonnerie"
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-16.jpg",
+  "nom": "accueil-schiste",
+  "role": "ouverture",
+  "page": "accueil",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "Savons apaisants à l'avocat et à l'argile rouge posés sur une dalle de schiste, face à la vallée cévenole",
+  "mobile": "4:5",
+  "source_mobile": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-20.jpg",
+  "largeurs": [
+   640,
+   1024,
+   1500
+  ]
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-20.jpg",
+  "nom": "savons-fleurs",
+  "role": "galerie",
+  "beaute": 4,
+  "alt": "Savons aux plantes empilés devant des fleurs roses du jardin",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   900
+  ]
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-15.jpg",
+  "nom": "savon-cevenol",
+  "role": "ouverture",
+  "beaute": 4,
+  "alt": "Le Cévenol, savon au miel et à la châtaigne, avec ses copeaux",
+  "mobile": "4:5",
+  "source_mobile": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-19.jpg",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "page": "savons"
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-18.jpg",
+  "nom": "savon-oranges",
+  "role": "galerie",
+  "beaute": 4,
+  "alt": "Savon vitaminé orange, carotte et abricot à côté d'oranges coupées",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280,
+   1600
+  ]
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-19.jpg",
+  "nom": "savon-citrons",
+  "role": "galerie",
+  "beaute": 4,
+  "alt": "Pain de savon clair aux graines, entouré de citrons",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   900
+  ]
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-17.jpg",
+  "nom": "savon-pain-epice",
+  "role": "galerie",
+  "beaute": 4,
+  "alt": "Savons pain d'épice au karité, théière en fonte et bâtons de cannelle",
+  "ratio": "16:10",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-16.jpg",
+  "nom": "savon-apaisant",
+  "role": "galerie",
+  "beaute": 4,
+  "alt": "Savon apaisant visage à l'avocat et à l'argile rouge sur une dalle de schiste",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ]
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-21.jpg",
+  "nom": "savons-rangee",
+  "role": "vignette",
+  "beaute": 3,
+  "alt": "Rangée de savons de toutes les couleurs sur un muret de pierre"
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-22.jpg",
+  "nom": "savon-cremeux",
+  "role": "vignette",
+  "beaute": 2,
+  "alt": "Savon crémeux au lait et à la noix de macadamia"
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-4.jpg",
+  "nom": "atelier-chalet",
+  "role": "galerie",
+  "beaute": 3,
+  "alt": "Le chalet en bois de l'atelier, entre un mur de pierre sèche et les oliviers",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ]
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/me-suivre.jpg",
+  "nom": "nadine",
+  "role": "portrait",
+  "beaute": 3,
+  "alt": "Nadine Hervat montre un savon vitaminé de sa fabrication",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   960
+  ]
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier.jpg",
+  "nom": "ceramique-tete",
+  "role": "galerie",
+  "beaute": 3,
+  "alt": "Boîte en céramique blanche en forme de tête endormie coiffée d'un bonnet",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   900
+  ]
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier-2.jpg",
+  "nom": "ceramique-pendentif",
+  "role": "galerie",
+  "beaute": 3,
+  "alt": "Pendentif en céramique rose et turquoise posé sur une boîte en grès",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1000
+  ]
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier-3.jpg",
+  "nom": "ceramique-rasage",
+  "role": "galerie",
+  "beaute": 3,
+  "alt": "Bol de rasage en céramique bleue avec son savon et un blaireau",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   900
+  ]
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier-4.jpg",
+  "nom": "ceramique-boules",
+  "role": "galerie",
+  "beaute": 3,
+  "alt": "Boules ajourées en céramique émaillée avec pompons",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   900
+  ]
+ },
+ {
+  "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier-5.jpg",
+  "nom": "bougie-monoi",
+  "role": "vignette",
+  "beaute": 2,
+  "alt": "Bougie Fleur de Monoï et sa pochette en tissu"
+ },
+ {
+  "source": "recu/grok/noel-fond.jpg",
+  "nom": "grok/noel-fond",
+  "role": "section-fond",
+  "page": "accueil",
+  "emplacement": "Bande Noël au Hameau (fond, le coffret et son prix posés par-dessus à gauche)",
+  "priorite": "Indispensable",
+  "zone_texte": "gauche",
+  "mobile": true,
+  "beaute": 4,
+  "alt": "Branches de pin et d'olivier, papier kraft et ficelle sur une nappe de lin",
+  "consigne_scene": "Festive winter still life on an old olive-wood table covered with natural linen: a few sprigs of pine and silvery olive leaves, dried orange slices, a roll of brown kraft paper and natural twine, a couple of chestnuts, all gathered on the right third; the left two thirds stay calm, plain linen and soft shadow. Warm low winter sunlight."
+ },
+ {
+  "source": "recu/grok/ingredients-fond.jpg",
+  "nom": "grok/ingredients-fond",
+  "role": "section-fond",
+  "page": "accueil",
+  "emplacement": "Saponifié à froid (fond de la section des ingrédients, accueil et page Savons)",
+  "priorite": "Indispensable",
+  "zone_texte": "gauche",
+  "mobile": true,
+  "beaute": 5,
+  "alt": "Huile d'olive, beurre de karité, argile, miel et cire d'abeille sur une table de pierre",
+  "consigne_scene": "Top-down flat lay of raw natural ingredients on a pale grey schist slab: a small glass cruet of golden olive oil, a ceramic bowl of ivory shea butter, a little dish of red clay powder, a wooden dipper with honey, a few beeswax pellets, a small jug of milk, sprigs of dried lavender and rosemary, a few olives with leaves; everything grouped on the right half, the left half is bare stone. No soap, no bar, no packaging."
+ },
+ {
+  "source": "recu/grok/appel-fond.jpg",
+  "nom": "grok/appel-fond",
+  "role": "section-fond",
+  "page": "accueil",
+  "emplacement": "Appel final de chaque page (fond, texte et boutons à gauche)",
+  "priorite": "Conseillée",
+  "zone_texte": "gauche",
+  "mobile": true,
+  "beaute": 4,
+  "alt": "Évier de pierre ancien avec une serviette de lin pliée et un rameau d'olivier",
+  "consigne_scene": "An old carved stone washbasin set into a whitewashed wall of a country house, a neatly folded natural linen towel on its edge and a small sprig of olive leaves, soft morning light from a side window, everything on the right third, calm empty wall on the left. No soap, no bottle, no tap brand."
+ },
+ {
+  "source": "recu/grok/ceramiques-ouverture.jpg",
+  "nom": "grok/ceramiques-ouverture",
+  "page": "ceramiques",
+  "role": "ouverture",
+  "emplacement": "Ouverture de la page Céramiques et bougies (titre à gauche)",
+  "priorite": "Indispensable",
+  "zone_texte": "gauche",
+  "mobile": true,
+  "beaute": 4,
+  "alt": "Table de céramiste avec pots d'émail, pinceaux et argile crue",
+  "consigne_scene": "Corner of a small pottery studio: a worn wooden bench with jars of liquid glaze in soft blue, mauve and cream, a few fine brushes in a cup, a damp sponge, a lump of raw clay and a wire cutter, a kiln shelf leaning on a whitewashed wall, window light from the right; objects on the right half, the left half is calm wall and bench. No finished or decorated piece, no pottery wheel brand."
+ },
+ {
+  "source": "recu/grok/contact-ouverture.jpg",
+  "nom": "grok/contact-ouverture",
+  "page": "contact",
+  "role": "ouverture",
+  "emplacement": "Ouverture de la page Contact et points de vente (titre à gauche)",
+  "priorite": "Indispensable",
+  "zone_texte": "gauche",
+  "mobile": true,
+  "beaute": 5,
+  "alt": "Ruelle de hameau cévenol bordée de murs de schiste et d'oliviers",
+  "consigne_scene": "A narrow lane in a tiny Cévennes hamlet, dry-stone walls of grey schist, two old olive trees, a weathered wooden gate half open, wooded hills in the soft background, late-morning winter sun; the lane leads to the right, the left side is calm stone wall in soft light. No signs, no lettering, no cars, no people."
+ },
+ {
+  "source": "recu/grok/404.jpg",
+  "nom": "grok/404",
+  "role": "404",
+  "page": "404",
+  "emplacement": "Page introuvable (titre « Ce savon a glissé » à gauche)",
+  "priorite": "Conseillée",
+  "zone_texte": "gauche",
+  "mobile": true,
+  "beaute": 5,
+  "alt": "Une bulle de savon irisée flotte au-dessus d'une dalle de schiste mouillée",
+  "consigne_scene": "A single iridescent soap bubble floating just above a wet pale grey schist ledge, a few tiny drops of water around, soft side light, very shallow depth of field, the bubble on the right third, the left two thirds calm and empty. No soap bar, no hands."
+ }
+]

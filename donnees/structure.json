@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "Savonnerie du Hameau de l'Olivier",
+  "description": "Savons surgras saponifiés à froid, porte-savons en céramique et bougies, fabriqués à la main à Cendras, dans les Cévennes.",
+  "founder": {
+    "@type": "Person",
+    "name": "Nadine Hervat"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "790 chemin de l'Olivier",
+    "postalCode": "30480",
+    "addressLocality": "Cendras",
+    "addressRegion": "Occitanie",
+    "addressCountry": "FR"
+  },
+  "telephone": "+33612969270",
+  "email": "savonneriedelolivier@gmail.com",
+  "sameAs": [
+    "https://www.etsy.com/shop/SavonneriedeLOlivier",
+    "https://www.facebook.com/savondelolivier",
+    "https://www.tiktok.com/@savonneriedelolivier",
+    "https://www.youtube.com/channel/UCBlAjDXPuYQ7Xg4HUZoSMDw"
+  ]
+}

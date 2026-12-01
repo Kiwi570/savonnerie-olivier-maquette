@@ -1,0 +1,3274 @@
+{
+  "dossier": "/Users/paul/Downloads/savonnerie-olivier-recu",
+  "date": "2026-12-01T15:41:03.596Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "logo.jpg",
+      "nom": "logo",
+      "drapeau": "logo",
+      "largeur": 300,
+      "hauteur": 300,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 32235,
+      "transparence": false,
+      "sujet": {
+        "x": 5.2,
+        "y": 4.4,
+        "l": 89.6,
+        "h": 90.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        43
+      ],
+      "cadrage_css": "48% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 134.4,
+        "bruit": 1.32,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "PION - DO",
+        "blocs": 1,
+        "surface": 38.1,
+        "details": [
+          {
+            "texte": "PION - DO",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0f236cc4c6657117",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "me-suivre.jpg",
+      "nom": "me-suivre",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 381339,
+      "transparence": false,
+      "sujet": {
+        "x": 17.4,
+        "y": 5.7,
+        "l": 82.6,
+        "h": 69.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        61,
+        42
+      ],
+      "cadrage_css": "61% 42%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "gauche",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 43.1,
+        "bruit": 0.75,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "1r Savonnerie. · du Hameau de LOlivier · Fabrication artisanale de savons naturels · « Savon vitaminé« · Orange-carotte-abricot · Surgras:",
+        "blocs": 6,
+        "surface": 3.8,
+        "details": [
+          {
+            "texte": "1r Savonnerie.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "du Hameau de LOlivier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fabrication artisanale de savons naturels",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "« Savon vitaminé«",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Orange-carotte-abricot",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Surgras:",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "b2e3c979c1d17225",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "savons-surgras-savonnerie-hameau.jpg",
+      "nom": "savons-surgras-savonnerie-hameau",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 2029313,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 27.9,
+        "l": 23.5,
+        "h": 38.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        47
+      ],
+      "cadrage_css": "50% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        }
+      ],
+      "qualite": {
+        "nettete": 12.7,
+        "bruit": 1.16,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e8f0e8d8d2aad4f0",
+      "drapeaux": [
+        "autre",
+        "calme haut/gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "savons-surgras-savonnerie-hameau-2.jpg",
+      "nom": "savons-surgras-savonnerie-hameau-2",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 152389,
+      "transparence": false,
+      "sujet": {
+        "x": 60.3,
+        "y": 23.5,
+        "l": 14.7,
+        "h": 55.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        68,
+        46
+      ],
+      "cadrage_css": "68% 46%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "bas",
+          "score": 0.55,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 6.8,
+        "bruit": 0.29,
+        "compression": 2.04,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "16160c4c49016323",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "savons-surgras-savonnerie-hameau-3.png",
+      "nom": "savons-surgras-savonnerie-hameau-3",
+      "drapeau": "autre",
+      "largeur": 1200,
+      "hauteur": 300,
+      "ratio": "4",
+      "ratio_valeur": 4,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 799957,
+      "transparence": true,
+      "sujet": {
+        "x": 26.6,
+        "y": 25.2,
+        "l": 47.4,
+        "h": 73.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        49
+      ],
+      "cadrage_css": "51% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 102.7,
+        "bruit": 1.57,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1200 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "kation · Beauté et santé de la peau · Fabrication artis! · « Save · Lawar · Fabrication artis · aurication at · S.A.5 · « Sar · Fabrication · « Savo · -Savonner",
+        "blocs": 17,
+        "surface": 11.2,
+        "details": [
+          {
+            "texte": "kation",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Beauté et santé de la peau",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fabrication artis!",
+            "niveau": "marque"
+          },
+          {
+            "texte": "« Save",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Lawar",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fabrication artis",
+            "niveau": "marque"
+          },
+          {
+            "texte": "aurication at",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "S.A.5",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "« Sar",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fabrication",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "« Savo",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "-Savonnerie,",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "25273797a69c9e9e",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "savons-surgras-savonnerie-hameau-4.jpg",
+      "nom": "savons-surgras-savonnerie-hameau-4",
+      "drapeau": "autre",
+      "largeur": 533,
+      "hauteur": 300,
+      "ratio": "16:9",
+      "ratio_valeur": 1.777,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 79120,
+      "transparence": false,
+      "sujet": {
+        "x": 9.7,
+        "y": 22.9,
+        "l": 90,
+        "h": 72.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        49
+      ],
+      "cadrage_css": "51% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.79
+        }
+      ],
+      "qualite": {
+        "nettete": 100.3,
+        "bruit": 1.82,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "533 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Beauté et santé de la peau · Fabrication artis · Fabrication ar · « Sas · S.A.F · Fabrication · « Savo · - Savonnerie · Hameau de POlivier · Fabrication artisan",
+        "blocs": 13,
+        "surface": 17.8,
+        "details": [
+          {
+            "texte": "Beauté et santé de la peau",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fabrication artis",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fabrication ar",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "« Sas",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "S.A.F",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fabrication",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "« Savo",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- Savonnerie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Hameau de POlivier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fabrication artisanale de savons naturel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "* Savon pain d'épices",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Au karite",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "d6c2b2b2e3a6a7a6",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine.png",
+      "nom": "savonnerie-hameau-olivier-nadine",
+      "drapeau": "autre",
+      "largeur": 1830,
+      "hauteur": 2000,
+      "ratio": "0.92",
+      "ratio_valeur": 0.915,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 1970668,
+      "transparence": true,
+      "sujet": {
+        "x": 8.4,
+        "y": 23.3,
+        "l": 87.9,
+        "h": 67.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        53
+      ],
+      "cadrage_css": "51% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "droite",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "bas",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "gauche",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 14.8,
+        "bruit": 2.17,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0843034f3d333e30",
+      "drapeaux": [
+        "autre",
+        "calme haut/droite/bas"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-2.png",
+      "nom": "savonnerie-hameau-olivier-nadine-2",
+      "drapeau": "autre",
+      "largeur": 1830,
+      "hauteur": 2000,
+      "ratio": "0.92",
+      "ratio_valeur": 0.915,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 3294920,
+      "transparence": true,
+      "sujet": {
+        "x": 8.2,
+        "y": 3.8,
+        "l": 85.8,
+        "h": 85.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        45
+      ],
+      "cadrage_css": "50% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "bas",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 19.3,
+        "bruit": 3.02,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "1c1f135b31271f30",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-3.jpg",
+      "nom": "savonnerie-hameau-olivier-nadine-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 747,
+      "ratio": "2.68",
+      "ratio_valeur": 2.677,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 232564,
+      "transparence": false,
+      "sujet": {
+        "x": 4.6,
+        "y": 25.9,
+        "l": 61.8,
+        "h": 46,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        46
+      ],
+      "cadrage_css": "38% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        }
+      ],
+      "qualite": {
+        "nettete": 47.1,
+        "bruit": 0.7,
+        "compression": 1.34,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Savonnerie · Nadine Hervat · du Hameau de l'Olivier",
+        "blocs": 3,
+        "surface": 44.5,
+        "details": [
+          {
+            "texte": "Savonnerie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Nadine Hervat",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "du Hameau de l'Olivier",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "fe7e7c7f797a5bfe",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-4.jpg",
+      "nom": "savonnerie-hameau-olivier-nadine-4",
+      "drapeau": "autre",
+      "largeur": 1549,
+      "hauteur": 1037,
+      "ratio": "3:2",
+      "ratio_valeur": 1.494,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 679732,
+      "transparence": false,
+      "sujet": {
+        "x": 8.6,
+        "y": 0,
+        "l": 71.7,
+        "h": 84.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        42
+      ],
+      "cadrage_css": "44% 42%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "sombre",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "sombre",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 82,
+        "bruit": 1.33,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "5e63323072e0e4c0",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "cb-scout5-hdpi.png",
+      "nom": "cb-scout5-hdpi",
+      "drapeau": "autre",
+      "largeur": 430,
+      "hauteur": 1670,
+      "ratio": "0.26",
+      "ratio_valeur": 0.257,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 104139,
+      "transparence": true,
+      "sujet": {
+        "x": 5.9,
+        "y": 4.4,
+        "l": 69.1,
+        "h": 63.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        34
+      ],
+      "cadrage_css": "37% 34%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 54.7,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "430 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d7555552d0d0d0d0",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-5.webp",
+      "nom": "savonnerie-hameau-olivier-nadine-5",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 20784,
+      "transparence": false,
+      "sujet": {
+        "x": 27.5,
+        "y": 0,
+        "l": 54.7,
+        "h": 35.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        18
+      ],
+      "cadrage_css": "53% 18%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 21.8,
+        "bruit": 0.56,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "• FARE · -200m LA BLAQUIERE",
+        "blocs": 2,
+        "surface": 3.1,
+        "details": [
+          {
+            "texte": "• FARE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "-200m LA BLAQUIERE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c49a99ad69292da8",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/gauche"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-6.webp",
+      "nom": "savonnerie-hameau-olivier-nadine-6",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 25568,
+      "transparence": false,
+      "sujet": {
+        "x": 30.9,
+        "y": 4.4,
+        "l": 48.5,
+        "h": 44.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        28
+      ],
+      "cadrage_css": "54% 28%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "haut",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        }
+      ],
+      "qualite": {
+        "nettete": 23.6,
+        "bruit": 0.76,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "323890b9333b3971",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-7.webp",
+      "nom": "savonnerie-hameau-olivier-nadine-7",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 24372,
+      "transparence": false,
+      "sujet": {
+        "x": 49,
+        "y": 29.5,
+        "l": 26.8,
+        "h": 30.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        43
+      ],
+      "cadrage_css": "60% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        }
+      ],
+      "qualite": {
+        "nettete": 32.5,
+        "bruit": 0.65,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LES ESCARIEUX · LE MAS BA · Rte",
+        "blocs": 3,
+        "surface": 3.5,
+        "details": [
+          {
+            "texte": "LES ESCARIEUX",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LE MAS BA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rte",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "d91327733337274e",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/haut"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-8.webp",
+      "nom": "savonnerie-hameau-olivier-nadine-8",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 27376,
+      "transparence": false,
+      "sujet": {
+        "x": 39.7,
+        "y": 32.4,
+        "l": 32.4,
+        "h": 51.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        59
+      ],
+      "cadrage_css": "57% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 26.4,
+        "bruit": 0.77,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "millen · LE BOURGUET · Cride",
+        "blocs": 3,
+        "surface": 3.8,
+        "details": [
+          {
+            "texte": "millen",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LE BOURGUET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Cride",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "b43a3a1353d3d79f",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-9.webp",
+      "nom": "savonnerie-hameau-olivier-nadine-9",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 25598,
+      "transparence": false,
+      "sujet": {
+        "x": 20.4,
+        "y": 37.5,
+        "l": 57.5,
+        "h": 28.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        52
+      ],
+      "cadrage_css": "48% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "gauche",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 31.2,
+        "bruit": 0.66,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "-Le Rat- · MALATAVERNE · Les Plos · -La Croix · CGIIDDECCAC",
+        "blocs": 5,
+        "surface": 8.1,
+        "details": [
+          {
+            "texte": "-Le Rat-",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MALATAVERNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Les Plos",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "-La Croix",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CGIIDDECCAC",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "f0e1cad5e53a3b26",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-10.webp",
+      "nom": "savonnerie-hameau-olivier-nadine-10",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 25538,
+      "transparence": false,
+      "sujet": {
+        "x": 33.8,
+        "y": 7.4,
+        "l": 51.5,
+        "h": 54.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        34
+      ],
+      "cadrage_css": "59% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        }
+      ],
+      "qualite": {
+        "nettete": 26,
+        "bruit": 0.7,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Cendras · 400m",
+        "blocs": 2,
+        "surface": 2.1,
+        "details": [
+          {
+            "texte": "Cendras",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "400m",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "678b12372c383c61",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-11.webp",
+      "nom": "savonnerie-hameau-olivier-nadine-11",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 25940,
+      "transparence": false,
+      "sujet": {
+        "x": 8.4,
+        "y": 38.4,
+        "l": 60.5,
+        "h": 40.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        52
+      ],
+      "cadrage_css": "39% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 39.5,
+        "bruit": 0.62,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "de Saint-Marti · Rue de Lajudie · -200m- · Av. de Ladrec · Rte de la Royale · 14002 · LA LOUBIÈRE · LA ROYALE",
+        "blocs": 8,
+        "surface": 19.6,
+        "details": [
+          {
+            "texte": "de Saint-Marti",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Lajudie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "-200m-",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. de Ladrec",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rte de la Royale",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "14002",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LA LOUBIÈRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LA ROYALE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4e4c2c141d3cbd75",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/haut"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-12.webp",
+      "nom": "savonnerie-hameau-olivier-nadine-12",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 21752,
+      "transparence": false,
+      "sujet": {
+        "x": 31.9,
+        "y": 22.7,
+        "l": 41.2,
+        "h": 58.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        49
+      ],
+      "cadrage_css": "52% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 27.6,
+        "bruit": 0.58,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LES PLANTIERS · 200m · L'ABBAYE · IF PUFCH",
+        "blocs": 4,
+        "surface": 3.9,
+        "details": [
+          {
+            "texte": "LES PLANTIERS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "200m",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'ABBAYE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "IF PUFCH",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "79d4a626165e5c26",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-13.jpg",
+      "nom": "savonnerie-hameau-olivier-nadine-13",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 49539,
+      "transparence": false,
+      "sujet": {
+        "x": 20.6,
+        "y": 8.8,
+        "l": 61.8,
+        "h": 52.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        35
+      ],
+      "cadrage_css": "52% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "haut",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 3,
+        "bruit": 0.05,
+        "compression": 3.26,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "70b2a281a3ad5b20",
+      "drapeaux": [
+        "autre",
+        "floue",
+        "compression visible",
+        "calme bas/gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "shdtop-0f8738db.png",
+      "nom": "shdtop-0f8738db",
+      "drapeau": "autre",
+      "largeur": 1602,
+      "hauteur": 194,
+      "ratio": "8.26",
+      "ratio_valeur": 8.258,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 19827,
+      "transparence": true,
+      "sujet": {
+        "x": 39.7,
+        "y": 27.9,
+        "l": 20.6,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 1.7,
+        "bruit": 0.12,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "4141414101010100",
+      "drapeaux": [
+        "autre",
+        "floue",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "trouver-produits.png",
+      "nom": "trouver-produits",
+      "drapeau": "produit",
+      "largeur": 500,
+      "hauteur": 500,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 350565,
+      "transparence": true,
+      "sujet": {
+        "x": 2.1,
+        "y": 4.6,
+        "l": 88.2,
+        "h": 85.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        56
+      ],
+      "cadrage_css": "47% 56%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.77
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 73.9,
+        "bruit": 0.98,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "500 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Savonnerie · Nadine Hervat · du Hameau de l'Olivier",
+        "blocs": 3,
+        "surface": 9.8,
+        "details": [
+          {
+            "texte": "Savonnerie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Nadine Hervat",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "du Hameau de l'Olivier",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "5f43333171636341",
+      "drapeaux": [
+        "produit",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "clay-texture.jpg",
+      "nom": "clay-texture",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 705477,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 26.5,
+        "l": 39.7,
+        "h": 32.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        42
+      ],
+      "cadrage_css": "56% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 34.5,
+        "bruit": 2.84,
+        "compression": 1.27,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0b0f66646927070f",
+      "drapeaux": [
+        "autre",
+        "calme bas/haut/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "creations-savonnerie-hameau-olivier.jpg",
+      "nom": "creations-savonnerie-hameau-olivier",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1126,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 347561,
+      "transparence": false,
+      "sujet": {
+        "x": 31.6,
+        "y": 0.9,
+        "l": 41.3,
+        "h": 99.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        49
+      ],
+      "cadrage_css": "52% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 13.2,
+        "bruit": 0.55,
+        "compression": 1.43,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "90b2b2b131b1b1b1",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "creations-savonnerie-hameau-olivier-2.jpg",
+      "nom": "creations-savonnerie-hameau-olivier-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1339,
+      "ratio": "3:2",
+      "ratio_valeur": 1.494,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 374086,
+      "transparence": false,
+      "sujet": {
+        "x": 22,
+        "y": 19.2,
+        "l": 65,
+        "h": 75.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        51
+      ],
+      "cadrage_css": "53% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "droite",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 19,
+        "bruit": 0.7,
+        "compression": 1.35,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "bcb3b392f2b1f0e5",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "creations-savonnerie-hameau-olivier-3.jpg",
+      "nom": "creations-savonnerie-hameau-olivier-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1127,
+      "ratio": "16:9",
+      "ratio_valeur": 1.775,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 466793,
+      "transparence": false,
+      "sujet": {
+        "x": 19.1,
+        "y": 1.3,
+        "l": 77.5,
+        "h": 91.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        43
+      ],
+      "cadrage_css": "47% 43%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "sombre",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "droite",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 24.4,
+        "bruit": 1.59,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "492938d818dc9487",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "creations-savonnerie-hameau-olivier-4.jpg",
+      "nom": "creations-savonnerie-hameau-olivier-4",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1126,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 344058,
+      "transparence": false,
+      "sujet": {
+        "x": 2.5,
+        "y": 11.9,
+        "l": 84.1,
+        "h": 83.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        48
+      ],
+      "cadrage_css": "50% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 19.6,
+        "bruit": 0.78,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "dac8a43497971e9e",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "creations-savonnerie-hameau-olivier-5.jpg",
+      "nom": "creations-savonnerie-hameau-olivier-5",
+      "drapeau": "autre",
+      "largeur": 719,
+      "hauteur": 481,
+      "ratio": "3:2",
+      "ratio_valeur": 1.495,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 86521,
+      "transparence": false,
+      "sujet": {
+        "x": 10.9,
+        "y": 2.5,
+        "l": 70.3,
+        "h": 97.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        49
+      ],
+      "cadrage_css": "43% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.71
+        }
+      ],
+      "qualite": {
+        "nettete": 27.8,
+        "bruit": 0.94,
+        "compression": 1.14,
+        "faible": true,
+        "raisons": [
+          "719 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Savonnerie: · 1005- vassale · Feour de Monoi",
+        "blocs": 3,
+        "surface": 2.3,
+        "details": [
+          {
+            "texte": "Savonnerie:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1005- vassale",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Feour de Monoi",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "80c88888a48d8d8c",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-14.jpg",
+      "nom": "savonnerie-hameau-olivier-nadine-14",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1279,
+      "ratio": "3:2",
+      "ratio_valeur": 1.501,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 383757,
+      "transparence": false,
+      "sujet": {
+        "x": 22.5,
+        "y": 5.5,
+        "l": 53,
+        "h": 70.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        51
+      ],
+      "cadrage_css": "50% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 41.9,
+        "bruit": 1.03,
+        "compression": 1.17,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "33b2b2a2e8cc974d",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "maxresdefault.jpg",
+      "nom": "maxresdefault",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 37851,
+      "transparence": false,
+      "sujet": {
+        "x": 17.6,
+        "y": 7.4,
+        "l": 48.5,
+        "h": 42.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        29
+      ],
+      "cadrage_css": "42% 29%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.77,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.72,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "gauche",
+          "score": 0.6,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 7.6,
+        "bruit": 0.24,
+        "compression": 3.26,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "860c1923470f1f3f",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme bas/droite"
+      ]
+    },
+    {
+      "fichier": "fabrication.jpg",
+      "nom": "fabrication",
+      "drapeau": "autre",
+      "largeur": 830,
+      "hauteur": 469,
+      "ratio": "16:9",
+      "ratio_valeur": 1.77,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 244972,
+      "transparence": false,
+      "sujet": {
+        "x": 18.6,
+        "y": 0,
+        "l": 69.3,
+        "h": 95.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        46
+      ],
+      "cadrage_css": "52% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 17.3,
+        "bruit": 0.77,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "830 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "• lait »",
+        "blocs": 1,
+        "surface": 0.4,
+        "details": [
+          {
+            "texte": "• lait »",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "3b1b332468491373",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-15.jpg",
+      "nom": "savonnerie-hameau-olivier-nadine-15",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1126,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 464357,
+      "transparence": false,
+      "sujet": {
+        "x": 13.3,
+        "y": 3.8,
+        "l": 78.5,
+        "h": 86.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        39
+      ],
+      "cadrage_css": "59% 39%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "sombre",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 44.4,
+        "bruit": 1.52,
+        "compression": 1.23,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Me Savonnerie · landine :Hernal · du Hameau de l'Olivier · Fabrication artisanale de savons naturels · « Le cévenol » · Miel / châtaigne · Surgras: 8% · FROID ·",
+        "blocs": 11,
+        "surface": 7.2,
+        "details": [
+          {
+            "texte": "Me Savonnerie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "landine :Hernal",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "du Hameau de l'Olivier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fabrication artisanale de savons naturels",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "« Le cévenol »",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Miel / châtaigne",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Surgras: 8%",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FROID",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VINOS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "0001-36 - 19",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "100g |+",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "98589c9cd8583c04",
+      "drapeaux": [
+        "autre",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-16.jpg",
+      "nom": "savonnerie-hameau-olivier-nadine-16",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1126,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 341510,
+      "transparence": false,
+      "sujet": {
+        "x": 7,
+        "y": 23.9,
+        "l": 69.2,
+        "h": 66,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        51
+      ],
+      "cadrage_css": "51% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "gauche",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "bas",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.49
+        }
+      ],
+      "qualite": {
+        "nettete": 36.2,
+        "bruit": 0.78,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Savonnerie · Vacine Fervat · du Hameau de l'Olivier · Fabrication artisanale de savons naturels · « Savon apaisant visage » · Avocat et argile rouge · Surgras: ",
+        "blocs": 7,
+        "surface": 2.7,
+        "details": [
+          {
+            "texte": "Savonnerie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Vacine Fervat",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "du Hameau de l'Olivier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fabrication artisanale de savons naturels",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "« Savon apaisant visage »",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Avocat et argile rouge",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Surgras: 10%",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "809899d8d0a93d56",
+      "drapeaux": [
+        "autre",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-17.jpg",
+      "nom": "savonnerie-hameau-olivier-nadine-17",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1339,
+      "ratio": "3:2",
+      "ratio_valeur": 1.494,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 377286,
+      "transparence": false,
+      "sujet": {
+        "x": 0.3,
+        "y": 27.4,
+        "l": 99.3,
+        "h": 54.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        49
+      ],
+      "cadrage_css": "55% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 20.1,
+        "bruit": 0.64,
+        "compression": 1.3,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Savonnerie. · du Hameau de l'Olivien · Fabrication artisanale de savons naturels · « Savon pain d'épice» · Au karité · Surgras: 8% · → Savonne A · Savonnerie, ·",
+        "blocs": 9,
+        "surface": 2.7,
+        "details": [
+          {
+            "texte": "Savonnerie.",
+            "niveau": "marque"
+          },
+          {
+            "texte": "du Hameau de l'Olivien",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fabrication artisanale de savons naturels",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "« Savon pain d'épice»",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Au karité",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Surgras: 8%",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "→ Savonne A",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Savonnerie,",
+            "niveau": "marque"
+          },
+          {
+            "texte": "de t'07",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "38391f1b6db54131",
+      "drapeaux": [
+        "autre",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-18.jpg",
+      "nom": "savonnerie-hameau-olivier-nadine-18",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1126,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 448568,
+      "transparence": false,
+      "sujet": {
+        "x": 0.5,
+        "y": 0.4,
+        "l": 96,
+        "h": 87.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        46
+      ],
+      "cadrage_css": "37% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.87
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 26.6,
+        "bruit": 1.09,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "fabrique à la main par la méthode tradition · -Savonnerie, · intine Heres · du Hameau de /'Olivier · Fabrication artisanale de savons naturels · Savon vitaminé«",
+        "blocs": 8,
+        "surface": 5.8,
+        "details": [
+          {
+            "texte": "fabrique à la main par la méthode tradition",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "-Savonnerie,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "intine Heres",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "du Hameau de /'Olivier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fabrication artisanale de savons naturels",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Savon vitaminé«",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Orange-carotte-abricot",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Surgras: 8%",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "09980ccc8c8c8c40",
+      "drapeaux": [
+        "autre",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-19.jpg",
+      "nom": "savonnerie-hameau-olivier-nadine-19",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1126,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 320639,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 11.8,
+        "l": 32.4,
+        "h": 48.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        39
+      ],
+      "cadrage_css": "40% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 23.7,
+        "bruit": 0.78,
+        "compression": 1.38,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "79e964cccccfc4e7",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-20.jpg",
+      "nom": "savonnerie-hameau-olivier-nadine-20",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1126,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 486801,
+      "transparence": false,
+      "sujet": {
+        "x": 19.8,
+        "y": 9.1,
+        "l": 33.2,
+        "h": 88.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        53
+      ],
+      "cadrage_css": "39% 53%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "gauche",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        }
+      ],
+      "qualite": {
+        "nettete": 42.8,
+        "bruit": 0.91,
+        "compression": 1.22,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "02a0606064666b6d",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-21.jpg",
+      "nom": "savonnerie-hameau-olivier-nadine-21",
+      "drapeau": "autre",
+      "largeur": 864,
+      "hauteur": 487,
+      "ratio": "16:9",
+      "ratio_valeur": 1.774,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 163855,
+      "transparence": false,
+      "sujet": {
+        "x": 9.6,
+        "y": 50.8,
+        "l": 75.5,
+        "h": 29.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        62
+      ],
+      "cadrage_css": "47% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 115,
+        "bruit": 1.27,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "864 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "39cdccd8a42626b1",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-22.jpg",
+      "nom": "savonnerie-hameau-olivier-nadine-22",
+      "drapeau": "autre",
+      "largeur": 775,
+      "hauteur": 519,
+      "ratio": "3:2",
+      "ratio_valeur": 1.493,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 93994,
+      "transparence": false,
+      "sujet": {
+        "x": 18.7,
+        "y": 20,
+        "l": 61,
+        "h": 67.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        51
+      ],
+      "cadrage_css": "51% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 55.7,
+        "bruit": 0.9,
+        "compression": 1.2,
+        "faible": true,
+        "raisons": [
+          "775 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Savonnerre · du Hameau de l'Olivier · Fabrication artisanale de savons neturis · « Crémeux au lait » · et noix de macadamia · Surgnas: 10%",
+        "blocs": 6,
+        "surface": 2.5,
+        "details": [
+          {
+            "texte": "Savonnerre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "du Hameau de l'Olivier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fabrication artisanale de savons neturis",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "« Crémeux au lait »",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "et noix de macadamia",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Surgnas: 10%",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "f6980c1e2f2f070e",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "savonnerie-hameau-olivier-nadine-23.jpg",
+      "nom": "savonnerie-hameau-olivier-nadine-23",
+      "drapeau": "autre",
+      "largeur": 718,
+      "hauteur": 480,
+      "ratio": "3:2",
+      "ratio_valeur": 1.496,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 75161,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 14.9,
+        "l": 99.8,
+        "h": 85.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        51
+      ],
+      "cadrage_css": "49% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        }
+      ],
+      "qualite": {
+        "nettete": 26.2,
+        "bruit": 0.59,
+        "compression": 1.5,
+        "faible": true,
+        "raisons": [
+          "718 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "1e62f1f3c6e6e3c1",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "compression visible"
+      ]
+    }
+  ]
+}

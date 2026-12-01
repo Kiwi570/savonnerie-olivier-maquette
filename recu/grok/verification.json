@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-01T16:09:24.909Z",
+  "plan": "/home/claude/savonnerie-olivier-maquette/plan-images.json",
+  "attendus": 6,
+  "recus": 6,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "noel-fond.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Festive winter still life on an old olive-wood table covered with natural linen: a few sprigs of pine and silvery olive leaves, dried orange slices, a roll of brown kraft paper and natural twine, a couple of chestnuts, all gathered on the right third; the left two thirds stay calm, plain linen and soft shadow. Warm low winter sunlight. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, bright, warm and gentle Mediterranean countryside mood, palette of milk white, soft olive green, warm honey and pale grey schist, soft late-morning sunlight coming from a side window, tactile pale grey schist stone, worn olive wood, natural linen and raw clay, set in a small stone hamlet in the Cévennes hills of southern France on a mild sunny winter day, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "ingredients-fond.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Top-down flat lay of raw natural ingredients on a pale grey schist slab: a small glass cruet of golden olive oil, a ceramic bowl of ivory shea butter, a little dish of red clay powder, a wooden dipper with honey, a few beeswax pellets, a small jug of milk, sprigs of dried lavender and rosemary, a few olives with leaves; everything grouped on the right half, the left half is bare stone. No soap, no bar, no packaging. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, bright, warm and gentle Mediterranean countryside mood, palette of milk white, soft olive green, warm honey and pale grey schist, soft late-morning sunlight coming from a side window, tactile pale grey schist stone, worn olive wood, natural linen and raw clay, set in a small stone hamlet in the Cévennes hills of southern France on a mild sunny winter day, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "appel-fond.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "An old carved stone washbasin set into a whitewashed wall of a country house, a neatly folded natural linen towel on its edge and a small sprig of olive leaves, soft morning light from a side window, everything on the right third, calm empty wall on the left. No soap, no bottle, no tap brand. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, bright, warm and gentle Mediterranean countryside mood, palette of milk white, soft olive green, warm honey and pale grey schist, soft late-morning sunlight coming from a side window, tactile pale grey schist stone, worn olive wood, natural linen and raw clay, set in a small stone hamlet in the Cévennes hills of southern France on a mild sunny winter day, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/noel-fond",
+      "attendu": "noel-fond.jpg",
+      "fichier": "noel-fond.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Festive winter still life on an old olive-wood table covered with natural linen: a few sprigs of pine and silvery olive leaves, dried orange slices, a roll of brown kraft paper and natural twine, a couple of chestnuts, all gathered on the right third; the left two thirds stay calm, plain linen and soft shadow. Warm low winter sunlight. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, bright, warm and gentle Mediterranean countryside mood, palette of milk white, soft olive green, warm honey and pale grey schist, soft late-morning sunlight coming from a side window, tactile pale grey schist stone, worn olive wood, natural linen and raw clay, set in a small stone hamlet in the Cévennes hills of southern France on a mild sunny winter day, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/ingredients-fond",
+      "attendu": "ingredients-fond.jpg",
+      "fichier": "ingredients-fond.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Top-down flat lay of raw natural ingredients on a pale grey schist slab: a small glass cruet of golden olive oil, a ceramic bowl of ivory shea butter, a little dish of red clay powder, a wooden dipper with honey, a few beeswax pellets, a small jug of milk, sprigs of dried lavender and rosemary, a few olives with leaves; everything grouped on the right half, the left half is bare stone. No soap, no bar, no packaging. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, bright, warm and gentle Mediterranean countryside mood, palette of milk white, soft olive green, warm honey and pale grey schist, soft late-morning sunlight coming from a side window, tactile pale grey schist stone, worn olive wood, natural linen and raw clay, set in a small stone hamlet in the Cévennes hills of southern France on a mild sunny winter day, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/appel-fond",
+      "attendu": "appel-fond.jpg",
+      "fichier": "appel-fond.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "An old carved stone washbasin set into a whitewashed wall of a country house, a neatly folded natural linen towel on its edge and a small sprig of olive leaves, soft morning light from a side window, everything on the right third, calm empty wall on the left. No soap, no bottle, no tap brand. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, bright, warm and gentle Mediterranean countryside mood, palette of milk white, soft olive green, warm honey and pale grey schist, soft late-morning sunlight coming from a side window, tactile pale grey schist stone, worn olive wood, natural linen and raw clay, set in a small stone hamlet in the Cévennes hills of southern France on a mild sunny winter day, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/ceramiques-ouverture",
+      "attendu": "ceramiques-ouverture.jpg",
+      "fichier": "ceramiques-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/contact-ouverture",
+      "attendu": "contact-ouverture.jpg",
+      "fichier": "contact-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/404",
+      "attendu": "404.jpg",
+      "fichier": "404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "20261201-164440-standard-partiel",
+ "date": "2026-12-01T16:50:51.333Z",
+ "niveau": "standard",
+ "pages": "toutes",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "parcours"
+ ],
+ "version": "1",
+ "echecs": 4,
+ "aRegarder": 18,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

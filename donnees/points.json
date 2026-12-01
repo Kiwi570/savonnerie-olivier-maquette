@@ -1,0 +1,5 @@
+[
+  { "cle": "atelier", "nom": "L'atelier du Hameau de l'Olivier", "adresse": "790 chemin de l'Olivier, 30480 Cendras", "telephone": "06 12 96 92 70", "telephoneLien": "+33612969270", "note": "Uniquement sur rendez-vous" },
+  { "cle": "pharmacie", "nom": "Pharmacie du Galeizon", "adresse": "Rue Vincent Faïta, 30480 Cendras", "telephone": "04 66 86 18 87", "telephoneLien": "+33466861887", "note": "Dépôt de savons" },
+  { "cle": "coiffure", "nom": "Studio Coiffure Malorie", "adresse": "10 rue Vincent Faïta, 30480 Cendras", "telephone": "04 66 30 73 56", "telephoneLien": "+33466307356", "note": "Dépôt de savons" }
+]

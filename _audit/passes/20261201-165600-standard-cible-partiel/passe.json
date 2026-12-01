@@ -1,0 +1,16 @@
+{
+ "id": "20261201-165600-standard-cible-partiel",
+ "date": "2026-12-01T16:59:51.268Z",
+ "niveau": "standard",
+ "pages": "/,/ceramiques,/contact",
+ "etapes": [
+  "mesures",
+  "parcours"
+ ],
+ "version": "1",
+ "echecs": 3,
+ "aRegarder": 8,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

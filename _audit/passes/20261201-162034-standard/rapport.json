@@ -1,0 +1,1497 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouverture-accueil-texte:nth-of-type(1) > div.actions > a.bouton:nth-of-type(1) « Voir la boutique »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouverture-accueil-texte:nth-of-type(1) > div.actions > a.info-cle:nth-of-type(2) « Coffret de Noël du Hameau : 29 € »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "34 × 44 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(1) > a « Etsy »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec h1.titre-xl > span.ligne-masque:nth-of-type(2) > span.hero-ligne > em « faits main »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.ouverture-accueil-texte:nth-of-type(1) > h1.titre-xl > span.ligne-masque:nth-of-type(1) > span.hero-ligne « Des savons doux, »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ouverture-accueil-texte:nth-of-type(1) > h1.titre-xl > span.ligne-masque:nth-of-type(3) > span.hero-ligne « dans les Cévennes »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "h1.titre-xl > span.ligne-masque:nth-of-type(2) > span.hero-ligne > em « faits main »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(4) > a « Céramiques »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(5) > a « Contact »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) > span.selectionnable « savonneriedelolivier@gmail.com »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image non chargée",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "body#haut > div.pet.pet--pret:nth-of-type(5) > div.pet__annonce:nth-of-type(2) > img",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouverture-contact-carte > p.actions:nth-of-type(2) > a.bouton:nth-of-type(1) « Revenir à l'accueil »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouverture-contact-carte > p.info-cle:nth-of-type(3) « 06 12 96 92 70 »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "33 × 44 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(1) > a « Etsy »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image non chargée",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "body#haut > div.pet.pet--pret:nth-of-type(5) > div.pet__annonce:nth-of-type(2) > img",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(4) > a « Céramiques »",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(5) > a « Contact »",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) > span.selectionnable « savonneriedelolivier@gmail.com »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "33 × 44 px",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(1) > a « Etsy »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "titres dans l’ordre",
+      "detail": "h1 suivi de h3",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "article#patchouli > div.produit-texte:nth-of-type(2) > h3.produit-nom « Le Patchouli »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image non chargée",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "body#haut > div.pet.pet--pret:nth-of-type(5) > div.pet__annonce:nth-of-type(2) > img",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(4) > a « Céramiques »",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(5) > a « Contact »",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) > span.selectionnable « savonneriedelolivier@gmail.com »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "button[data-valeur=\"tout\"] > .cff__nb[aria-hidden=\"true\"]",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/ceramiques",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouverture-ceramiques-grille > div.ouverture-ceramiques-texte > p.actions:nth-of-type(3) > a.bouton « Voir les porte-savons »",
+      "lieux": [
+        "320×568 normal",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/ceramiques",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouverture-ceramiques-grille > div.ouverture-ceramiques-texte > p.actions:nth-of-type(3) > span.info-cle « Porte-savons de 15 à 24 € »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "33 × 44 px",
+      "etape": "mesures",
+      "page": "/ceramiques",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(1) > a « Etsy »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#debut > div.conteneur.ouverture-ceramiques-grille > p.nombre-geant > span « porte-savons »",
+      "etape": "mesures",
+      "page": "/ceramiques",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouverture-ceramiques-grille > p.nombre-geant > strong « 22 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image non chargée",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/ceramiques",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "body#haut > div.pet.pet--pret:nth-of-type(5) > div.pet__annonce:nth-of-type(2) > img",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(4) > a « Céramiques »",
+      "etape": "mesures",
+      "page": "/ceramiques",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(5) > a « Contact »",
+      "etape": "mesures",
+      "page": "/ceramiques",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "etape": "mesures",
+      "page": "/ceramiques",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "etape": "mesures",
+      "page": "/ceramiques",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) > span.selectionnable « savonneriedelolivier@gmail.com »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouverture-contact-carte > p.actions:nth-of-type(3) > a.bouton « Écrire à Nadine »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouverture-contact-carte > p.info-cle:nth-of-type(4) « Atelier uniquement sur rendez-vous · 06 12 96 92 7 »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "33 × 44 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(1) > a « Etsy »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image non chargée",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "body#haut > div.pet.pet--pret:nth-of-type(5) > div.pet__annonce:nth-of-type(2) > img",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "320×568 normal",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(4) > a « Céramiques »",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(5) > a « Contact »",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) > span.selectionnable « savonneriedelolivier@gmail.com »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/savons",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouverture-savons-tete:nth-of-type(1) > div.ouverture-savons-pied > p.actions:nth-of-type(2) > span.info-cle « Surgras de 8 à 10 % · à partir de 7 € »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "33 × 44 px",
+      "etape": "mesures",
+      "page": "/savons",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(1) > a « Etsy »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image non chargée",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/savons",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "body#haut > div.pet.pet--pret:nth-of-type(5) > div.pet__annonce:nth-of-type(2) > img",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(4) > a « Céramiques »",
+      "etape": "mesures",
+      "page": "/savons",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(5) > a « Contact »",
+      "etape": "mesures",
+      "page": "/savons",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "etape": "mesures",
+      "page": "/savons",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) « 790 chemin de l'Olivier, 30480 Cendras 06 12 96 92 »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec nav > ul > li:nth-of-type(6) > a « Retour en haut »",
+      "etape": "mesures",
+      "page": "/savons",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.conteneur.pied-grille:nth-of-type(1) > div.pied-marque:nth-of-type(1) > p:nth-of-type(2) > span.selectionnable « savonneriedelolivier@gmail.com »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : listitem",
+      "detail": "<li> elements must be contained in a <ul> or <ol>",
+      "etape": "mesures",
+      "page": "/savons",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": ".rangee-item:nth-child(1) ; .rangee-item:nth-child(2) ; .rangee-item:nth-child(3)",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section pas en haut de l'écran (6470 px)",
+      "etape": "parcours",
+      "page": "/ceramiques → /boutique#coffret-noel",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section pas en haut de l'écran (8008 px)",
+      "etape": "parcours",
+      "page": "/ceramiques → /boutique#coffret-noel",
+      "taille": "390×844",
+      "mode": "lien profond",
+      "lieux": [
+        "390×844 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section introuvable à l’arrivée",
+      "etape": "parcours",
+      "page": "/savons → /boutique#patchouli",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond",
+        "390×844 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section introuvable à l’arrivée",
+      "etape": "parcours",
+      "page": "/savons → /boutique#cevenol",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond",
+        "390×844 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section introuvable à l’arrivée",
+      "etape": "parcours",
+      "page": "/savons → /boutique#frais-fruite",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section introuvable à l’arrivée",
+      "etape": "parcours",
+      "page": "/savons → /boutique#lait-chevre",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section introuvable à l’arrivée",
+      "etape": "parcours",
+      "page": "/savons → /boutique#cristal-roche",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section introuvable à l’arrivée",
+      "etape": "parcours",
+      "page": "/savons → /boutique#aventurine",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section pas en haut de l'écran (1163 px)",
+      "etape": "parcours",
+      "page": "/ceramiques → /boutique#marin",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section pas en haut de l'écran (1163 px)",
+      "etape": "parcours",
+      "page": "/ceramiques → /boutique#champignons",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section pas en haut de l'écran (1606 px)",
+      "etape": "parcours",
+      "page": "/ceramiques → /boutique#petite-foret",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section pas en haut de l'écran (2072 px)",
+      "etape": "parcours",
+      "page": "/ceramiques → /boutique#chat-gris",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 4296 px",
+      "etape": "parcours",
+      "page": "/boutique",
+      "taille": "1366×768",
+      "selecteur": "Tout36",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 926 px",
+      "etape": "parcours",
+      "page": "/boutique",
+      "taille": "1366×768",
+      "selecteur": "Savons6",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 475 px",
+      "etape": "parcours",
+      "page": "/boutique",
+      "taille": "1366×768",
+      "selecteur": "Soin et rasage3",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 2775 px",
+      "etape": "parcours",
+      "page": "/boutique",
+      "taille": "1366×768",
+      "selecteur": "Porte-savons22",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 450 px",
+      "etape": "parcours",
+      "page": "/boutique",
+      "taille": "1366×768",
+      "selecteur": "Bougies4",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 499 px",
+      "etape": "parcours",
+      "page": "/boutique",
+      "taille": "1366×768",
+      "selecteur": "Coffrets1",
+      "lieux": [
+        "1366×768"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "boutique.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "ceramiques.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "2 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "index.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "savons.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : effet signature qui ne se manipule pas (point 1)",
+      "detail": "aucun élément data-grille=\"manipuler\" sur l’accueil : objet à attraper, faire tourner ou glisser (module objet-a-faire-tourner, lumiere-au-pointeur…)",
+      "etape": "grille",
+      "page": "/",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : rien ne relie les sections (point 4)",
+      "detail": "sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille=\"fil\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : aucun titre ne fait l’événement (point 5)",
+      "detail": "sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille=\"typo\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : galerie horizontale générique (point 6)",
+      "detail": "le métier a-t-il son geste (feuilleter un bac, empiler des planches, tourner les pages, ouvrir un tiroir) ? Modules bac-a-feuilleter, planches-empilees ; si la rangée qui défile est le geste du métier, ajouter data-grille=\"scene\"",
+      "etape": "grille",
+      "page": "/",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : action principale sans retour physique (point 7)",
+      "detail": "ajout au panier, réservation, envoi ou filtre : quelque chose de l’objet part, se pose ou se transforme (module envol-vers-le-panier, tampon « reçu »), marqué data-grille=\"retour\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : objet d’ouverture hors du premier écran",
+      "detail": "0 × 0 px visibles : l’intro et le voile s’ouvrent depuis le centre de l’écran à cette taille",
+      "etape": "grille",
+      "page": "/boutique",
+      "taille": "390×844",
+      "lieux": [
+        "390×844"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#noel > figure.media.bande-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#methode > figure.media.bande-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#appel > figure.media.bande-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouverture-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut « Boutique Toute la boutique Savons, porte-savons, b »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#appel > figure.media.bande-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/ceramiques",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouverture-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/ceramiques",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#appel > figure.media.bande-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#ecrire « Écrire Un message pour Nadine Adresse 790 chemin d »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouverture-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1920×1080 normal",
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "section#appel > figure.media.bande-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1920×1080 normal",
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/savons",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#methode « La méthode Trois choses à savoir 1 Sans chauffer L »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/savons",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#ingredients > figure.media.bande-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansWebgl",
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/savons",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#appel > figure.media.bande-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansWebgl",
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "flamme : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/boutique",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "span.bougie-flamme",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "grille wouahou": 2,
+    "mesures": 66,
+    "balayage": 5,
+    "films d’ouverture": 10,
+    "films de transition": 10,
+    "bords de l’écran": 6,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 6,
+    "liens et boutons": 6,
+    "liens profonds": 16,
+    "liens vers la page en cours": 5,
+    "changements de hauteur": 5,
+    "tient dans l’écran": 5,
+    "films des épinglages": 1,
+    "fluidité": 10,
+    "défilement selon l’appareil": 5,
+    "mouvement": 10,
+    "effets du plan": 6,
+    "souris immobile": 5,
+    "vitesse": 5,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 4 étape(s) notée(s), 73 min de travail pour 75 min de budget, 22 min d’attente de l’utilisateur.",
+    "Journal : « construction : accueil » 55 min pour 40 prévues.",
+    "Journal : « aperçu de l'accueil en films » 8 min pour 5 prévues.",
+    "Audit standard : étapes lourdes sur /, /boutique, /ceramiques, /contact, /savons.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Ouverture / (1366×768) : 2632 ms depuis le premier octet",
+    "Ouverture /boutique (1366×768) : 2547 ms depuis le premier octet",
+    "Ouverture /ceramiques (1366×768) : 2496 ms depuis le premier octet",
+    "Ouverture /contact (1366×768) : 2426 ms depuis le premier octet",
+    "Ouverture /savons (1366×768) : 2456 ms depuis le premier octet",
+    "Ouverture / (390×844) : 2506 ms depuis le premier octet",
+    "Ouverture /boutique (390×844) : 2507 ms depuis le premier octet",
+    "film de l'ouverture /boutique 390×844 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /ceramiques (390×844) : 2500 ms depuis le premier octet",
+    "film de l'ouverture /ceramiques 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /contact (390×844) : 2426 ms depuis le premier octet",
+    "film de l'ouverture /contact 390×844 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /savons (390×844) : 2454 ms depuis le premier octet",
+    "Bords de l’écran : 461 images d’intro, 33 de voile et 134 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran /boutique : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /ceramiques : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /savons : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 434, tâche la plus longue 0 ms",
+    "Fluidité /boutique 1366×768 (molette) : 0 % d'images lentes sur 327, tâche la plus longue 67 ms",
+    "Fluidité /ceramiques 1366×768 (molette) : 0 % d'images lentes sur 386, tâche la plus longue 0 ms",
+    "Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 224, tâche la plus longue 0 ms",
+    "Fluidité /savons 1366×768 (molette) : 0 % d'images lentes sur 292, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1411, tâche la plus longue 0 ms",
+    "Fluidité /boutique 390×844 (doigt) : 0 % d'images lentes sur 1339, tâche la plus longue 0 ms",
+    "Fluidité /ceramiques 390×844 (doigt) : 0 % d'images lentes sur 1345, tâche la plus longue 0 ms",
+    "Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1341, tâche la plus longue 0 ms",
+    "Fluidité /savons 390×844 (doigt) : 0 % d'images lentes sur 1340, tâche la plus longue 0 ms",
+    "Vitesse / : 0.50 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /boutique : 0.32 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /ceramiques : 0.36 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /contact : 0.26 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /savons : 0.41 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": [
+    {
+      "cle": "manipuler",
+      "nom": "1. L’effet signature se manipule",
+      "statut": "absent",
+      "detail": "aucun data-grille=\"manipuler\" sur l’accueil"
+    },
+    {
+      "cle": "intro",
+      "nom": "2. L’intro devient la page",
+      "statut": "présent",
+      "detail": "objet d’ouverture sur 5 page(s), versObjet dans l’intro"
+    },
+    {
+      "cle": "voile",
+      "nom": "3. La transition reprend le motif",
+      "statut": "présent",
+      "detail": "voile en iris"
+    },
+    {
+      "cle": "fil",
+      "nom": "4. Quelque chose relie les sections et les pages",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "typo",
+      "nom": "5. Un titre fait l’événement sur chaque page",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "scene",
+      "nom": "6. La scène est un geste du métier",
+      "statut": "à regarder",
+      "detail": "galerie générique sur /"
+    },
+    {
+      "cle": "retour",
+      "nom": "7. L’action principale a un retour physique",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La boutique · Savonnerie du Hameau de l&#39;Olivier</title>
+<meta name="description" content="Savons, porte-savons en céramique, bougies et coffrets faits main à Cendras : 36 articles de 7 à 30 €.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://savonnerie-olivier-maquette.vercel.app/boutique">
+<style>:root{--fond:#FBF8F1;--texte:#1F2418;--voile-fond:#26301C;--ouverture-fond:#FBF8F1;--menu-fond:#FBF8F1}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/js/modules/panier-en-tiroir/module.css?v=1">
+<link rel="stylesheet" href="/assets/js/modules/envol-vers-le-panier/module.css?v=1">
+<link rel="stylesheet" href="/assets/js/modules/catalogue-filtres-flip/module.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBF8F1">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Savonnerie du Hameau de l&#39;Olivier">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="La boutique · Savonnerie du Hameau de l&#39;Olivier">
+<meta property="og:description" content="Savons, porte-savons en céramique, bougies et coffrets faits main à Cendras : 36 articles de 7 à 30 €.">
+<meta property="og:url" content="https://savonnerie-olivier-maquette.vercel.app/boutique">
+<meta property="og:image" content="https://savonnerie-olivier-maquette.vercel.app/assets/partage/boutique-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La boutique de la Savonnerie du Hameau de l&#39;Olivier">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Savonnerie du Hameau de l'Olivier","description":"Savons surgras saponifiés à froid, porte-savons en céramique et bougies, fabriqués à la main à Cendras, dans les Cévennes.","founder":{"@type":"Person","name":"Nadine Hervat"},"address":{"@type":"PostalAddress","streetAddress":"790 chemin de l'Olivier","postalCode":"30480","addressLocality":"Cendras","addressRegion":"Occitanie","addressCountry":"FR"},"telephone":"+33612969270","email":"savonneriedelolivier@gmail.com","sameAs":["https://www.etsy.com/shop/SavonneriedeLOlivier","https://www.facebook.com/savondelolivier","https://www.tiktok.com/@savonneriedelolivier","https://www.youtube.com/channel/UCBlAjDXPuYQ7Xg4HUZoSMDw"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Boutique</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="intro-pain" data-effet="fil-a-couper">
+    <span class="intro-tranche intro-tranche--g"></span><span class="intro-tranche intro-tranche--m" data-ouverture-objet><img src="/assets/images/logo.svg" alt="" width="44" height="44"></span><span class="intro-tranche intro-tranche--d"></span>
+    <span class="intro-fil intro-fil--1"></span><span class="intro-fil intro-fil--2"></span>
+  </div>
+  <p class="ouverture-nom">Savonnerie du Hameau de l&#39;Olivier</p>
+  <p class="ouverture-ligne">Saponifié à froid · Cendras</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Savonnerie du Hameau de l&#39;Olivier, accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><small>Savonnerie du</small>Hameau de l&#39;Olivier</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/boutique" data-libelle="Boutique" aria-current="page">Boutique</a></li><li><a href="/savons" data-libelle="Savons">Savons</a></li><li><a href="/ceramiques" data-libelle="Céramiques">Céramiques</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton entete-panier" href="/boutique" data-libelle="Boutique" data-panier-ouvrir data-envol-cible data-sans-transition>Panier <span class="pet-compte" data-panier-compte>0</span></a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/boutique" class="menu-lien" data-libelle="Boutique" aria-current="page">Boutique</a></li><li style="--i:2"><a href="/savons" class="menu-lien" data-libelle="Savons">Savons</a></li><li style="--i:3"><a href="/ceramiques" class="menu-lien" data-libelle="Céramiques">Céramiques</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33612969270">Appeler 06 12 96 92 70</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouverture-boutique" id="debut">
+  <div class="conteneur ouverture-boutique-grille">
+    <div>
+      <p class="surtitre" data-anime="gsap">Boutique</p>
+      <h1 class="titre-xl" data-anime="gsap">Toute la <em>boutique</em></h1>
+      <p class="chapo masque-ecran-tres-bas" data-anime="gsap">Savons, porte-savons, bougies et coffrets : les créations de Nadine, à commander ici.</p>
+      <p class="actions" data-anime="gsap"><a class="bouton" href="#catalogue" data-action-principale>Les rayons</a><span class="info-cle" data-info-cle><span class="pastille-miel" aria-hidden="true"></span>36 articles · de 7 à 30 €</span></p>
+    </div>
+    <div class="ouverture-boutique-visuel">
+      <figure class="media cadre-savon" data-iris-centre style="--cadrage:50% 45%">
+  <picture>
+    <img src="/assets/images/savon-citrons-900.webp" srcset="/assets/images/savon-citrons-640.webp 640w, /assets/images/savon-citrons-900.webp 900w" sizes="(max-width: 760px) 60vw, 30vw" alt="Pain de savon clair aux graines, entouré de citrons" width="900" height="1125" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+      <ul class="rayons-compte" data-anime="cascade"><li><a href="?rayon=savons#catalogue" data-sans-transition data-rayon-lien="savons"><strong>6</strong> Savons</a></li><li><a href="?rayon=soin#catalogue" data-sans-transition data-rayon-lien="soin"><strong>3</strong> Soin et rasage</a></li><li><a href="?rayon=porte-savons#catalogue" data-sans-transition data-rayon-lien="porte-savons"><strong>22</strong> Porte-savons</a></li><li><a href="?rayon=bougies#catalogue" data-sans-transition data-rayon-lien="bougies"><strong>4</strong> Bougies</a></li><li><a href="?rayon=coffrets#catalogue" data-sans-transition data-rayon-lien="coffrets"><strong>1</strong> Coffrets</a></li></ul>
+    </div>
+  </div>
+</section>
+<section class="section catalogue cff" id="catalogue" data-module="catalogue-filtres-flip">
+  <h2 class="conteneur titre-m catalogue-titre" data-anime="lignes">Les 36 articles, <em>rayon par rayon</em></h2>
+  <div class="conteneur catalogue-barre">
+    <div class="cff__groupe filtres" role="group" aria-label="Rayon" data-filtre-groupe="rayon">
+      <button type="button" data-valeur="tout" aria-pressed="true">Tout</button>
+      <button type="button" data-valeur="savons" aria-pressed="false">Savons</button><button type="button" data-valeur="soin" aria-pressed="false">Soin et rasage</button><button type="button" data-valeur="porte-savons" aria-pressed="false">Porte-savons</button><button type="button" data-valeur="bougies" aria-pressed="false">Bougies</button><button type="button" data-valeur="coffrets" aria-pressed="false">Coffrets</button>
+    </div>
+    <div class="catalogue-outils">
+      <label class="recherche"><span>Chercher un article</span><input type="search" data-recherche placeholder="chat, miel, cire d&#39;olive…" autocomplete="off"></label>
+      <label class="tri"><span>Trier</span><select data-tri><option value="ordre">Recommandés</option><option value="prix-asc">Prix croissant</option><option value="prix-desc">Prix décroissant</option></select></label>
+      <p class="catalogue-compte" aria-live="polite"><b data-compte>36</b> <span data-compte-mot>articles</span></p>
+    </div>
+  </div>
+  <div class="conteneur grille-produits grille-produits--catalogue" data-grille data-anime="cascade" role="list" aria-label="Articles de la boutique">
+    <article class="produit cff__fiche" data-panier-produit data-rayon="savons" data-prix="7" data-mots="le patchouli douceur boisée, surgras 8 % savons" role="listitem" id="patchouli" data-ordre="0">
+  <div class="produit-visuel"><div class="dessin dessin--savon dessin--points" style="--c:#9A7350" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Le Patchouli</h3>
+    <p class="produit-phrase">Douceur boisée, surgras 8 %</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>7 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="patchouli" data-nom="Le Patchouli" data-prix="7" aria-label="Ajouter Le Patchouli au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="savons" data-prix="7" data-mots="le cévenol miel des cévennes et lait de châtaigne, surgras 8 % savons" role="listitem" id="cevenol" data-ordre="1">
+  <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/savon-cevenol-mobile-640.webp 640w, /assets/images/savon-cevenol-mobile-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 25vw">
+    <img src="/assets/images/savon-cevenol-1280.webp" srcset="/assets/images/savon-cevenol-640.webp 640w, /assets/images/savon-cevenol-1280.webp 1280w, /assets/images/savon-cevenol-1920.webp 1920w" sizes="(max-width: 760px) 50vw, 25vw" alt="Le Cévenol" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Le Cévenol</h3>
+    <p class="produit-phrase">Miel des Cévennes et lait de châtaigne, surgras 8 %</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>7 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="cevenol" data-nom="Le Cévenol" data-prix="7" aria-label="Ajouter Le Cévenol au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="savons" data-prix="7" data-mots="frais et fruité enrichi à l&#39;huile d&#39;abricot, visage et corps savons" role="listitem" id="frais-fruite" data-ordre="2">
+  <div class="produit-visuel"><div class="dessin dessin--savon dessin--lisse" style="--c:#EFA65A" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Frais et fruité</h3>
+    <p class="produit-phrase">Enrichi à l&#39;huile d&#39;abricot, visage et corps</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>7 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="frais-fruite" data-nom="Frais et fruité" data-prix="7" aria-label="Ajouter Frais et fruité au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="savons" data-prix="7" data-mots="au lait de chèvre cru façon crottin de chèvre savons" role="listitem" id="lait-chevre" data-ordre="3">
+  <div class="produit-visuel"><div class="dessin dessin--savon dessin--rond" style="--c:#EEE4CF" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Au lait de chèvre cru</h3>
+    <p class="produit-phrase">Façon crottin de chèvre</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>7 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="lait-chevre" data-nom="Au lait de chèvre cru" data-prix="7" aria-label="Ajouter Au lait de chèvre cru au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="savons" data-prix="14" data-mots="au cristal de roche visage et corps, une pierre dans le savon, 170 g savons" role="listitem" id="cristal-roche" data-ordre="4">
+  <div class="produit-visuel"><div class="dessin dessin--savon dessin--pierre" style="--c:#E6E2DA" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Au cristal de roche</h3>
+    <p class="produit-phrase">Visage et corps, une pierre dans le savon, 170 g</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>14 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="cristal-roche" data-nom="Au cristal de roche" data-prix="14" aria-label="Ajouter Au cristal de roche au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="savons" data-prix="14" data-mots="aventurine et argile rouge une aventurine intégrée au savon, 170 g savons" role="listitem" id="aventurine" data-ordre="5">
+  <div class="produit-visuel"><div class="dessin dessin--savon dessin--pierre-verte" style="--c:#B86E58" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Aventurine et argile rouge</h3>
+    <p class="produit-phrase">Une aventurine intégrée au savon, 170 g</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>14 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="aventurine" data-nom="Aventurine et argile rouge" data-prix="14" aria-label="Ajouter Aventurine et argile rouge au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="soin" data-prix="10" data-mots="shampooing solide, recharge shampooing doux de 40 g dans son sachet kraft soin" role="listitem" id="shampooing-recharge" data-ordre="6">
+  <div class="produit-visuel"><div class="dessin dessin--savon dessin--rond" style="--c:#E9D6E0" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Shampooing solide, recharge</h3>
+    <p class="produit-phrase">Shampooing doux de 40 g dans son sachet kraft</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>10 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="shampooing-recharge" data-nom="Shampooing solide, recharge" data-prix="10" aria-label="Ajouter Shampooing solide, recharge au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="soin" data-prix="14" data-mots="shampooing solide et sa coupelle guimauve et provitamine b5, coupelle en céramique faite main soin" role="listitem" id="shampooing-coffret" data-ordre="7">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#DCC7B5" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Shampooing solide et sa coupelle</h3>
+    <p class="produit-phrase">Guimauve et provitamine B5, coupelle en céramique faite main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>14 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="shampooing-coffret" data-nom="Shampooing solide et sa coupelle" data-prix="14" aria-label="Ajouter Shampooing solide et sa coupelle au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="soin" data-prix="30" data-mots="ensemble de rasage ensemble de rasage fait main soin" role="listitem" id="rasage" data-ordre="8">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#3E6E8C" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Ensemble de rasage</h3>
+    <p class="produit-phrase">Ensemble de rasage fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>30 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="rasage" data-nom="Ensemble de rasage" data-prix="30" aria-label="Ajouter Ensemble de rasage au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="18" data-mots="motif marin bleu porte-savon en céramique fait main porte-savons" role="listitem" id="marin" data-ordre="9">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#3D6E99" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M30 58 q10 -8 20 0 t20 0 t20 0 t20 0" /><path d="M36 68 q10 -8 20 0 t20 0 t20 0" /></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Motif marin bleu</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>18 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="marin" data-nom="Motif marin bleu" data-prix="18" aria-label="Ajouter Motif marin bleu au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="18" data-mots="floral mauve moucheté porte-savon en céramique fait main porte-savons" role="listitem" id="mauve" data-ordre="10">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#9C7BA6" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><circle cx="48" cy="58" r="3"/><circle cx="70" cy="52" r="2.5"/><circle cx="92" cy="60" r="3"/><circle cx="60" cy="70" r="2.5"/><circle cx="84" cy="70" r="2"/><circle cx="104" cy="66" r="2.5"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Floral mauve moucheté</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>18 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="mauve" data-nom="Floral mauve moucheté" data-prix="18" aria-label="Ajouter Floral mauve moucheté au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="20" data-mots="champignons fantaisie porte-savon en céramique fait main porte-savons" role="listitem" id="champignons" data-ordre="11">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#C9A27A" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M62 64 q12 -20 26 0 z" /><path d="M73 64 v10 h4 v-10" /><path d="M92 68 q7 -11 14 0 z" /></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Champignons fantaisie</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>20 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="champignons" data-nom="Champignons fantaisie" data-prix="20" aria-label="Ajouter Champignons fantaisie au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="15" data-mots="décoration cévenole porte-savon en céramique fait main porte-savons" role="listitem" id="cevenole" data-ordre="12">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#8A9A5B" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M50 66 q12 -16 24 0 q-12 8 -24 0z"/><path d="M82 62 q12 -14 22 0 q-11 7 -22 0z"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Décoration cévenole</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>15 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="cevenole" data-nom="Décoration cévenole" data-prix="15" aria-label="Ajouter Décoration cévenole au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="18" data-mots="tortue en luge et montagne porte-savon en céramique fait main porte-savons" role="listitem" id="tortue" data-ordre="13">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#7FA3B5" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M40 72 l18 -22 l12 14 l10 -10 l20 18 z" /></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Tortue en luge et montagne</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>18 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="tortue" data-nom="Tortue en luge et montagne" data-prix="18" aria-label="Ajouter Tortue en luge et montagne au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="18" data-mots="potion et bougies porte-savon en céramique fait main porte-savons" role="listitem" id="magie" data-ordre="14">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#5B4E7A" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M60 56 l3 6 l6 1 l-5 4 l1 6 l-5 -3 l-5 3 l1 -6 l-5 -4 l6 -1z"/><path d="M90 60 l2 4 l4 1 l-3 3 l1 4 l-4 -2 l-4 2 l1 -4 l-3 -3 l4 -1z"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Potion et bougies</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>18 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="magie" data-nom="Potion et bougies" data-prix="18" aria-label="Ajouter Potion et bougies au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="24" data-mots="« petite forêt », grand format porte-savon en céramique fait main porte-savons" role="listitem" id="petite-foret" data-ordre="15">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#5E7D4B" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M54 74 l10 -24 l10 24 z"/><path d="M78 74 l8 -18 l8 18 z"/><path d="M96 74 l7 -14 l7 14 z"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">« Petite Forêt », grand format</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>24 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="petite-foret" data-nom="« Petite Forêt », grand format" data-prix="24" aria-label="Ajouter « Petite Forêt », grand format au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="24" data-mots="un petit coin de forêt porte-savon en céramique fait main porte-savons" role="listitem" id="coin-foret" data-ordre="16">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#6F8A55" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M54 74 l10 -24 l10 24 z"/><path d="M78 74 l8 -18 l8 18 z"/><path d="M96 74 l7 -14 l7 14 z"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Un petit coin de forêt</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>24 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="coin-foret" data-nom="Un petit coin de forêt" data-prix="24" aria-label="Ajouter Un petit coin de forêt au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="18" data-mots="le gardien du savon, crème et gris porte-savon en céramique fait main porte-savons" role="listitem" id="chat-gris" data-ordre="17">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#B9B7B0" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M64 74 v-16 l6 6 h12 l6 -6 v16 z"/><circle cx="72" cy="66" r="1.6" fill="#1F2418"/><circle cx="80" cy="66" r="1.6" fill="#1F2418"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Le Gardien du savon, crème et gris</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>18 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="chat-gris" data-nom="Le Gardien du savon, crème et gris" data-prix="18" aria-label="Ajouter Le Gardien du savon, crème et gris au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="18" data-mots="le gardien du savon, crème et marron porte-savon en céramique fait main porte-savons" role="listitem" id="chat-marron" data-ordre="18">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#A07A5A" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M64 74 v-16 l6 6 h12 l6 -6 v16 z"/><circle cx="72" cy="66" r="1.6" fill="#1F2418"/><circle cx="80" cy="66" r="1.6" fill="#1F2418"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Le Gardien du savon, crème et marron</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>18 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="chat-marron" data-nom="Le Gardien du savon, crème et marron" data-prix="18" aria-label="Ajouter Le Gardien du savon, crème et marron au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="15" data-mots="« jardin imaginaire », pièce unique porte-savon en céramique fait main porte-savons" role="listitem" id="jardin" data-ordre="19">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#C77E8E" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><circle cx="58" cy="62" r="6"/><circle cx="80" cy="58" r="7"/><circle cx="100" cy="64" r="5"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">« Jardin imaginaire », pièce unique</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>15 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="jardin" data-nom="« Jardin imaginaire », pièce unique" data-prix="15" aria-label="Ajouter « Jardin imaginaire », pièce unique au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="15" data-mots="minimaliste, forme organique porte-savon en céramique fait main porte-savons" role="listitem" id="minimaliste" data-ordre="20">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#D8D2C4" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Minimaliste, forme organique</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>15 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="minimaliste" data-nom="Minimaliste, forme organique" data-prix="15" aria-label="Ajouter Minimaliste, forme organique au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="15" data-mots="déco minimaliste porte-savon en céramique fait main porte-savons" role="listitem" id="minimaliste-2" data-ordre="21">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#CFC6B4" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Déco minimaliste</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>15 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="minimaliste-2" data-nom="Déco minimaliste" data-prix="15" aria-label="Ajouter Déco minimaliste au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="15" data-mots="sorcière devant la lune porte-savon en céramique fait main porte-savons" role="listitem" id="sorciere" data-ordre="22">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#2F3B5C" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M82 50 a14 14 0 1 0 8 24 a11 11 0 1 1 -8 -24z"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Sorcière devant la lune</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>15 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="sorciere" data-nom="Sorcière devant la lune" data-prix="15" aria-label="Ajouter Sorcière devant la lune au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="18" data-mots="cadeau et petit lutin porte-savon en céramique fait main porte-savons" role="listitem" id="lutin" data-ordre="23">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#A3453A" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M60 56 l3 6 l6 1 l-5 4 l1 6 l-5 -3 l-5 3 l1 -6 l-5 -4 l6 -1z"/><path d="M90 60 l2 4 l4 1 l-3 3 l1 4 l-4 -2 l-4 2 l1 -4 l-3 -3 l4 -1z"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Cadeau et petit lutin</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>18 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="lutin" data-nom="Cadeau et petit lutin" data-prix="18" aria-label="Ajouter Cadeau et petit lutin au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="18" data-mots="souris et bougies porte-savon en céramique fait main porte-savons" role="listitem" id="souris" data-ordre="24">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#B58E62" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><circle cx="48" cy="58" r="3"/><circle cx="70" cy="52" r="2.5"/><circle cx="92" cy="60" r="3"/><circle cx="60" cy="70" r="2.5"/><circle cx="84" cy="70" r="2"/><circle cx="104" cy="66" r="2.5"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Souris et bougies</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>18 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="souris" data-nom="Souris et bougies" data-prix="18" aria-label="Ajouter Souris et bougies au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="18" data-mots="chat sorcière et champignons magiques porte-savon en céramique fait main porte-savons" role="listitem" id="chat-sorciere" data-ordre="25">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#4D4560" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M64 74 v-16 l6 6 h12 l6 -6 v16 z"/><circle cx="72" cy="66" r="1.6" fill="#1F2418"/><circle cx="80" cy="66" r="1.6" fill="#1F2418"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Chat sorcière et champignons magiques</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>18 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="chat-sorciere" data-nom="Chat sorcière et champignons magiques" data-prix="18" aria-label="Ajouter Chat sorcière et champignons magiques au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="18" data-mots="quadrillé émaillé, vert et gris porte-savon en céramique fait main porte-savons" role="listitem" id="quadrille" data-ordre="26">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#7E8C76" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M44 56 h10 v8 h-10z M64 56 h10 v8 h-10z M84 56 h10 v8 h-10z M54 64 h10 v8 h-10z M74 64 h10 v8 h-10z M94 64 h10 v8 h-10z"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Quadrillé émaillé, vert et gris</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>18 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="quadrille" data-nom="Quadrillé émaillé, vert et gris" data-prix="18" aria-label="Ajouter Quadrillé émaillé, vert et gris au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="18" data-mots="quadrillé émaillé, gris et beige porte-savon en céramique fait main porte-savons" role="listitem" id="quadrille-2" data-ordre="27">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#A89E88" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M44 56 h10 v8 h-10z M64 56 h10 v8 h-10z M84 56 h10 v8 h-10z M54 64 h10 v8 h-10z M74 64 h10 v8 h-10z M94 64 h10 v8 h-10z"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Quadrillé émaillé, gris et beige</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>18 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="quadrille-2" data-nom="Quadrillé émaillé, gris et beige" data-prix="18" aria-label="Ajouter Quadrillé émaillé, gris et beige au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="15" data-mots="carré, décor citrouille porte-savon en céramique fait main porte-savons" role="listitem" id="citrouille" data-ordre="28">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#D9813E" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><ellipse cx="76" cy="64" rx="16" ry="11"/><path d="M76 53 v-5" /></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Carré, décor citrouille</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>15 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="citrouille" data-nom="Carré, décor citrouille" data-prix="15" aria-label="Ajouter Carré, décor citrouille au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="15" data-mots="carré, empreinte chocolat et tasse de thé porte-savon en céramique fait main porte-savons" role="listitem" id="chocolat" data-ordre="29">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#7A5238" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M64 56 h22 v10 a11 9 0 0 1 -22 0z"/><path d="M86 58 a5 5 0 0 1 0 8" /></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Carré, empreinte chocolat et tasse de thé</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>15 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="chocolat" data-nom="Carré, empreinte chocolat et tasse de thé" data-prix="15" aria-label="Ajouter Carré, empreinte chocolat et tasse de thé au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="porte-savons" data-prix="18" data-mots="grès émaillé en forme de feuille porte-savon en céramique fait main porte-savons" role="listitem" id="feuille" data-ordre="30">
+  <div class="produit-visuel"><div class="dessin dessin--plat" style="--c:#6E8B5A" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M44 70 q30 -34 68 -10 q-30 26 -68 10z"/></g></svg></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Grès émaillé en forme de feuille</h3>
+    <p class="produit-phrase">Porte-savon en céramique fait main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>18 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="feuille" data-nom="Grès émaillé en forme de feuille" data-prix="18" aria-label="Ajouter Grès émaillé en forme de feuille au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="bougies" data-prix="12" data-mots="café gourmand bougie en cire d&#39;olive bougies" role="listitem" id="bougie-cafe" data-ordre="31">
+  <div class="produit-visuel"><div class="dessin dessin--bougie" style="--c:#7B5A43" data-visuel aria-hidden="true"><span class="bougie-halo"></span><span class="bougie-flamme" data-flamme data-effet="flamme"></span><span class="bougie-meche"></span><span class="bougie-pot"><span class="bougie-cire"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Café gourmand</h3>
+    <p class="produit-phrase">Bougie en cire d&#39;olive</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>12 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="bougie-cafe" data-nom="Café gourmand" data-prix="12" aria-label="Ajouter Café gourmand au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="bougies" data-prix="15" data-mots="épices et baies d&#39;automne bougie artisanale parfumée bougies" role="listitem" id="bougie-automne" data-ordre="32">
+  <div class="produit-visuel"><div class="dessin dessin--bougie" style="--c:#A4513A" data-visuel aria-hidden="true"><span class="bougie-halo"></span><span class="bougie-flamme" data-flamme data-effet="flamme"></span><span class="bougie-meche"></span><span class="bougie-pot"><span class="bougie-cire"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Épices et baies d&#39;automne</h3>
+    <p class="produit-phrase">Bougie artisanale parfumée</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>15 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="bougie-automne" data-nom="Épices et baies d&#39;automne" data-prix="15" aria-label="Ajouter Épices et baies d&#39;automne au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="bougies" data-prix="19" data-mots="coquillage et perles nacrées une évasion marine, faite main bougies" role="listitem" id="bougie-coquillage" data-ordre="33">
+  <div class="produit-visuel"><div class="dessin dessin--bougie" style="--c:#CFE0E3" data-visuel aria-hidden="true"><span class="bougie-halo"></span><span class="bougie-flamme" data-flamme data-effet="flamme"></span><span class="bougie-meche"></span><span class="bougie-pot"><span class="bougie-cire"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Coquillage et perles nacrées</h3>
+    <p class="produit-phrase">Une évasion marine, faite main</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>19 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="bougie-coquillage" data-nom="Coquillage et perles nacrées" data-prix="19" aria-label="Ajouter Coquillage et perles nacrées au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="bougies" data-prix="25" data-mots="« fleur de frangipanier » bougie artisanale parfumée bougies" role="listitem" id="bougie-frangipanier" data-ordre="34">
+  <div class="produit-visuel"><div class="dessin dessin--bougie" style="--c:#F3D9C6" data-visuel aria-hidden="true"><span class="bougie-halo"></span><span class="bougie-flamme" data-flamme data-effet="flamme"></span><span class="bougie-meche"></span><span class="bougie-pot"><span class="bougie-cire"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">« Fleur de frangipanier »</h3>
+    <p class="produit-phrase">Bougie artisanale parfumée</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>25 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="bougie-frangipanier" data-nom="« Fleur de frangipanier »" data-prix="25" aria-label="Ajouter « Fleur de frangipanier » au panier">Ajouter</button></p>
+  </div>
+</article><article class="produit cff__fiche" data-panier-produit data-rayon="coffrets" data-prix="29" data-mots="coffret de noël du hameau savons saponifiés à froid, porte-savon en céramique et bougie flocon en cire d&#39;olive coffrets" role="listitem" id="coffret-noel" data-ordre="35">
+  <div class="produit-visuel"><div class="dessin dessin--coffret" style="--c:#B3895A" data-visuel aria-hidden="true"><span class="coffret-boite"><span class="coffret-ficelle"></span><span class="coffret-noeud"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-texte">
+    <h3 class="produit-nom">Coffret de Noël du Hameau</h3>
+    <p class="produit-phrase">Savons saponifiés à froid, porte-savon en céramique et bougie flocon en cire d&#39;olive</p>
+    <p class="produit-pied"><span class="produit-prix" data-prix>29 €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="coffret-noel" data-nom="Coffret de Noël du Hameau" data-prix="29" aria-label="Ajouter Coffret de Noël du Hameau au panier">Ajouter</button></p>
+  </div>
+</article>
+    <p class="cff__vide catalogue-vide" data-vide hidden>Aucun article ne correspond. <button type="button" class="lien" data-reinit>Tout afficher</button></p>
+  </div>
+  <p class="conteneur catalogue-note" data-anime>Commande simulée : rien n&#39;est envoyé ni payé. Retrait à l&#39;atelier sur rendez-vous ; l&#39;envoi postal sera ajouté avec ses tarifs. <a href="https://www.etsy.com/shop/SavonneriedeLOlivier" target="_blank" rel="noopener" aria-label="Aussi sur Etsy (s&#39;ouvre dans un nouvel onglet)">Aussi sur Etsy</a></p>
+</section>
+<section class="bande bande--photo appel" id="appel">
+  <figure class="media bande-fond" data-grok data-fx="zoom" style="--cadrage:80% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/appel-fond-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/appel-fond-1280.webp" srcset="/assets/images/grok/appel-fond-640.webp 640w, /assets/images/grok/appel-fond-1280.webp 1280w, /assets/images/grok/appel-fond-1920.webp 1920w, /assets/images/grok/appel-fond-2560.webp 2560w" sizes="100vw" alt="Évier de pierre ancien avec une serviette de lin pliée et un rameau d&#39;olivier" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur appel-grille">
+    <div class="appel-carte">
+      <h2 class="titre-l" data-anime="lignes">Une question, <em>une commande</em> ?</h2>
+      <p data-anime>Nadine répond par téléphone et par e-mail. Pour venir à l&#39;atelier, prenez rendez-vous.</p>
+      <p class="actions" data-anime>
+        <a href="/contact#ecrire" class="bouton" data-libelle="Contact" data-survol="magnetique">Écrire à Nadine</a>
+        <a class="bouton bouton--contour" href="tel:+33612969270">Appeler 06 12 96 92 70</a>
+      </p>
+    </div>
+    <form class="appel-carte lettre" data-formulaire action="#" novalidate data-anime>
+      <h3 class="titre-s">Les nouveautés du Hameau</h3>
+      <p>Recevez les nouveautés, les nouvelles créations et les dates de la savonnerie.</p>
+      <div class="champ"><label for="l-email-boutique">Adresse e-mail</label><input id="l-email-boutique" name="email" type="email" autocomplete="email" required></div>
+      <p class="mention-donnees">Votre adresse sert seulement à envoyer la lettre du Hameau. <a href="#pied">Confidentialité : à compléter</a>.</p>
+      <button type="submit" class="bouton bouton--miel">S&#39;inscrire</button>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="" width="56" height="56">
+      <p class="pied-nom">Savonnerie du Hameau de l&#39;Olivier</p>
+      <p>790 chemin de l&#39;Olivier, 30480 Cendras<br><a href="tel:+33612969270">06 12 96 92 70</a><br><span class="selectionnable">savonneriedelolivier@gmail.com</span></p>
+      <p class="pied-petit">Uniquement sur rendez-vous</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/boutique" data-libelle="Boutique" aria-current="page">Boutique</a></li><li><a href="/savons" data-libelle="Savons">Savons</a></li><li><a href="/ceramiques" data-libelle="Céramiques">Céramiques</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre la savonnerie</p>
+      <ul aria-label="Nadine sur Etsy, Facebook, Instagram, TikTok et YouTube"><li><a href="https://www.etsy.com/shop/SavonneriedeLOlivier" target="_blank" rel="noopener" aria-label="Etsy, s&#39;ouvre dans un nouvel onglet">Etsy</a></li><li><a href="https://www.facebook.com/savondelolivier" target="_blank" rel="noopener" aria-label="Facebook, s&#39;ouvre dans un nouvel onglet">Facebook</a></li><li><a href="https://www.instagram.com/hervatnadine" target="_blank" rel="noopener" aria-label="Instagram, s&#39;ouvre dans un nouvel onglet">Instagram</a></li><li><a href="https://www.tiktok.com/@savonneriedelolivier" target="_blank" rel="noopener" aria-label="TikTok, s&#39;ouvre dans un nouvel onglet">TikTok</a></li><li><a href="https://www.youtube.com/channel/UCBlAjDXPuYQ7Xg4HUZoSMDw" target="_blank" rel="noopener" aria-label="YouTube, s&#39;ouvre dans un nouvel onglet">YouTube</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter · SIRET 479 583 908 00039</p><p>Maquette : commande, paiement et formulaires sont simulés, rien n&#39;est envoyé.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33612969270">Appeler</a>
+  <a class="bouton" href="/boutique" data-libelle="Boutique" data-panier-ouvrir data-envol-cible data-sans-transition>Panier <span class="pet-compte" data-panier-compte>0</span></a>
+</div>
+<div data-module="panier-en-tiroir" data-panier-tiroir data-recouvrement>
+  <script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":0,"tva":null,"livraison":false,"retrait":{"adresse":"Atelier du Hameau de l'Olivier, 790 chemin de l'Olivier, 30480 Cendras","horaires":"uniquement sur rendez-vous"},"cle":"hameau-olivier-panier","prefixe":"HDO"}</script>
+</div>
+</body>
+</html>
