@@ -3,14 +3,39 @@
   "nomCourt": "Hameau de l'Olivier",
   "adresse": "https://savonnerie-olivier-maquette.vercel.app",
   "siteActuel": "savonneriedelolivi.wixsite.com",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "boutique", "savons", "ceramiques", "contact"],
-  "actionEntete": { "page": "boutique" },
-  "couleurs": { "fond": "#FBF8F1", "texte": "#1F2418", "voile": "#26301C", "theme": "#FBF8F1", "ouverture": "#FBF8F1", "menu": "#FBF8F1" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "boutique",
+    "savons",
+    "ceramiques",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "boutique"
+  },
+  "couleurs": {
+    "fond": "#FBF8F1",
+    "texte": "#1F2418",
+    "voile": "#26301C",
+    "theme": "#FBF8F1",
+    "ouverture": "#FBF8F1",
+    "menu": "#FBF8F1"
+  },
   "formeVoile": "iris",
-  "contact": { "telephone": "06 12 96 92 70", "telephoneLien": "+33612969270", "email": "savonneriedelolivier@gmail.com", "adresse": "790 chemin de l'Olivier, 30480 Cendras" },
-  "polices": ["/assets/fonts/fraunces.woff2", "/assets/fonts/figtree.woff2"],
+  "contact": {
+    "telephone": "06 12 96 92 70",
+    "telephoneLien": "+33612969270",
+    "email": "savonneriedelolivier@gmail.com",
+    "adresse": "790 chemin de l'Olivier, 30480 Cendras"
+  },
+  "polices": [
+    "/assets/fonts/fraunces.woff2",
+    "/assets/fonts/figtree.woff2"
+  ],
   "imagePartage": "accueil-schiste-1280.webp",
   "curseur": false
 }

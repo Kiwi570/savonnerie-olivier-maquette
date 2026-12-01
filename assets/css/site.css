@@ -446,3 +446,95 @@ html:not(.js) .ouverture-accueil { min-height: 0; padding-top: 24px; }
   .ouverture-accueil .chapo { display: none; }
   .ouverture-accueil .titre-xl { font-size: clamp(2.2rem, 8.5vh, 3.4rem); }
 }
+
+/* ===== v2 ===== */
+/* Fil à couper visible : un fil tendu entre deux poignées de bois descend à travers la rangée. */
+.gamme-pain { padding-top: 8px; }
+.gamme-fil { top: -6px; left: -14px; right: -14px; height: 2px; transform: none; z-index: 3; background: var(--olive-nuit); opacity: 1; pointer-events: none; }
+.gamme-fil::before, .gamme-fil::after { content: ''; position: absolute; top: -9px; width: 12px; height: 20px; border-radius: 5px; background: linear-gradient(90deg, #A9774A, #C89462); box-shadow: 0 2px 4px rgba(31, 36, 24, .25); }
+.gamme-fil::before { left: -10px; }
+.gamme-fil::after { right: -10px; }
+
+/* Rail « Autour du savon » : rangée qui défile, boutons précédent et suivant. */
+.rail { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; padding: 6px var(--gouttiere) 18px; scroll-padding-inline: var(--gouttiere); }
+.rail-piste { display: flex; gap: clamp(14px, 1.8vw, 24px); width: max-content; }
+.rail-piste > * { flex: 0 0 clamp(220px, 21vw, 290px); scroll-snap-align: start; }
+.carte-photo--rail { height: auto; aspect-ratio: auto; }
+.carte-photo--rail .carte-photo-media { height: 100%; min-height: 100%; aspect-ratio: auto; }
+.carte-lien--rail { height: auto; aspect-ratio: auto; background: var(--olive-surface); }
+.rail-boutons { display: flex; gap: 10px; margin: 14px 0 0; }
+.rail-bouton { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid rgba(251, 248, 241, .5); background: transparent; color: var(--fond); font-size: 1.2rem; cursor: pointer; transition: background-color .25s, color .25s; }
+.rail-bouton:hover { background: var(--fond); color: var(--olive-nuit); }
+@media (max-width: 760px) { .rail-piste > * { flex-basis: 70vw; } .rail-boutons { display: none; } }
+.atelier-points { display: flex; gap: .6em; align-items: baseline; color: var(--texte-doux); }
+.atelier .actions { margin-top: 1rem; }
+
+/* Cartes : le visuel ouvre la fiche, filet intérieur « pain de savon » sur tous les visuels. */
+.produit-visuel::after { content: ''; position: absolute; inset: 8px; border-radius: calc(var(--rayon) - 10px); box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .6); pointer-events: none; z-index: 1; }
+.produit-voir { position: absolute; inset: 0; z-index: 2; display: flex; align-items: flex-end; justify-content: flex-start; padding: 12px; border: 0; background: transparent; cursor: zoom-in; }
+.produit-voir span { padding: 5px 11px; border-radius: 999px; background: rgba(251, 248, 241, .94); color: var(--texte); font-size: .85rem; font-weight: 600; box-shadow: 0 6px 14px -8px rgba(31, 36, 24, .5); transition: opacity .25s, transform .25s; }
+@media (hover: hover) and (pointer: fine) { .produit-voir span { opacity: 0; transform: translateY(4px); } .produit-voir:hover span, .produit-voir:focus-visible span { opacity: 1; transform: none; } }
+html:not(.js) :is(.produit-voir, .lien-fiche) { display: none; }
+.lien-fiche { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: .25em; cursor: pointer; }
+.lien-fiche--miel { color: var(--miel); }
+
+/* Savons : la gamme savon par savon. */
+.grille-lignes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); }
+.produit-ligne { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 18px; align-items: center; background: var(--carte); border-radius: var(--rayon); padding: 12px; box-shadow: 0 18px 30px -26px rgba(31, 36, 24, .45); }
+.produit-ligne .produit-pied { flex-wrap: wrap; justify-content: flex-start; gap: 8px 14px; margin-top: .6rem; }
+.details { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; gap: .25rem; font-size: .98rem; color: var(--texte-doux); }
+.details li { display: flex; gap: .55em; align-items: baseline; }
+.details li::before { content: ''; flex: none; width: .45em; height: .45em; border-radius: 50%; background: var(--miel); transform: translateY(-.1em); }
+@media (max-width: 860px) { .grille-lignes { grid-template-columns: minmax(0, 1fr); } }
+
+/* Fenêtre de fiche. */
+.fiche { position: fixed; inset: 0; z-index: 870; display: grid; place-items: center; padding: 16px; }
+.fiche[hidden] { display: none; }
+.fiche-voile { position: absolute; inset: 0; background: rgba(31, 36, 24, .5); opacity: 0; transition: opacity .25s; }
+.fiche-boite { position: relative; width: min(980px, 100%); max-height: calc(100svh - 32px); overflow: auto; overscroll-behavior: contain; background: var(--fond); border-radius: var(--rayon-l); padding: clamp(18px, 3vw, 36px); box-shadow: 0 40px 80px -40px rgba(31, 36, 24, .7); opacity: 0; transform: translateY(18px) scale(.98); transition: opacity .25s var(--courbe), transform .35s var(--courbe); }
+.fiche.est-ouverte .fiche-voile, .fiche.est-ouverte .fiche-boite { opacity: 1; }
+.fiche.est-ouverte .fiche-boite { transform: none; }
+html.fiche-ouverte, html.fiche-ouverte body { overflow: hidden; }
+.fiche-fermer { position: absolute; top: 12px; right: 12px; z-index: 3; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--ligne); background: var(--fond); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+.fiche-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(18px, 3vw, 40px); align-items: start; }
+.fiche-visuel { border-radius: var(--rayon); }
+.fiche-titre { margin: 0 2.4em .3rem 0; outline: none; }
+.fiche-prix { font-family: var(--police-titres); font-variation-settings: 'SOFT' 100; font-size: 2rem; margin: 0 0 .6rem; color: var(--accent); }
+.fiche-actions { margin: 1.2rem 0; }
+.fiche-accord-titre { margin: 1.4rem 0 .6rem; font-weight: 700; }
+.fiche-accords { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.fiche-accord { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 12px; align-items: center; background: var(--carte); border-radius: 14px; padding: 8px; }
+.fiche-accord-visuel { width: 64px; height: 64px; aspect-ratio: auto; border-radius: 10px; }
+.fiche-accord-visuel::after { inset: 4px; }
+.fiche-accord-nom { font-size: .95rem; line-height: 1.3; }
+@media (max-width: 760px) { .fiche-grille { grid-template-columns: minmax(0, 1fr); } .fiche-visuel { max-width: 320px; } .fiche { padding: 8px; align-items: end; } .fiche-boite { max-height: calc(100svh - 16px); } }
+
+/* Bulles qui jaillissent du bouton à l'ajout. */
+.bulle-ajout { position: fixed; z-index: 905; border-radius: 50%; pointer-events: none; background: radial-gradient(circle at 32% 30%, rgba(255, 255, 255, .95) 0 12%, rgba(255, 255, 255, .15) 30%, rgba(255, 255, 255, .05) 62%, rgba(239, 180, 60, .55) 82%, rgba(130, 200, 230, .6) 100%); box-shadow: 0 0 0 1px rgba(255, 255, 255, .7); }
+
+/* Voiles des bandes photo allégés : l'image respire, le texte sur une carte pleine. */
+.bande--photo .bande-fond::after { background: linear-gradient(90deg, rgba(251, 248, 241, .82) 0%, rgba(251, 248, 241, .55) 48%, rgba(251, 248, 241, .12) 78%, transparent); }
+.ingredients-carte { background: rgba(251, 248, 241, .94); border-radius: var(--rayon-l); padding: clamp(22px, 3.4vw, 44px); box-shadow: 0 30px 60px -44px rgba(31, 36, 24, .55); }
+.bande--olive .bande-fond::after { background: linear-gradient(90deg, rgba(38, 48, 28, .95) 0%, rgba(38, 48, 28, .86) 40%, rgba(38, 48, 28, .35) 70%, rgba(38, 48, 28, .08)); }
+@media (max-width: 760px) {
+  .bande--photo .bande-fond::after { background: linear-gradient(180deg, rgba(251, 248, 241, .4), rgba(251, 248, 241, .7) 45%); }
+  .bande--olive .bande-fond::after { background: linear-gradient(180deg, rgba(38, 48, 28, .6), rgba(38, 48, 28, .92) 45%); }
+}
+
+/* Points de vente : la photo de l'atelier à la place du dessin. */
+.points-photo { margin-top: 1.4rem; aspect-ratio: 4 / 3; }
+.media-legende { position: absolute; left: 12px; bottom: 12px; z-index: 2; padding: 4px 10px; border-radius: 999px; background: rgba(251, 248, 241, .94); color: var(--texte); font-size: .9rem; font-weight: 600; }
+
+/* Boutique sur téléphone : filtres en ruban d'une ligne, collés sous l'en-tête. */
+@media (max-width: 760px) {
+  .catalogue-barre { position: sticky; top: var(--entete-h); z-index: 20; display: grid; gap: 8px; padding: 10px; margin-inline: 0; width: 100%; border-radius: 0; transition: top .35s var(--courbe); }
+  html.entete-cache .catalogue-barre { top: 0; }
+  .catalogue-barre .filtres { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; min-width: 0; }
+  .catalogue-barre .filtres button { flex: none; }
+  .catalogue-outils { flex-wrap: nowrap; gap: 8px; }
+  .catalogue-outils input { width: 100%; }
+  .catalogue-outils .recherche { flex: 1; min-width: 0; }
+  .catalogue-compte { display: none; }
+}
+.noel-offre { background: rgba(38, 48, 28, .9); border-radius: var(--rayon-l); padding: clamp(18px, 2.6vw, 32px); }
+@media (max-width: 760px) { .noel-offre { background: transparent; padding: 0; } }

@@ -1,7 +1,7 @@
 /* Pont entre les modules de la bibliothèque (pret() de leur socle de démonstration) et le socle de la maquette :
    GSAP, ScrollTrigger et SplitText sont déjà chargés par les pages (defer) ; Flip est chargé à la demande.
    Plus de mode calme (v10.11) ; le défilement adouci du socle n'est pas Lenis : lenis vaut null. */
-import { rafraichir } from '../socle/index.js?v=1';
+import { rafraichir } from '../socle/index.js?v=2';
 export const socle = { gsap: null, ScrollTrigger: null, SplitText: null, Flip: null, lenis: null, calme: false, rafraichir: () => rafraichir() };
 
 const charge = (src) => new Promise((ok) => {

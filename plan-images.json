@@ -6,7 +6,7 @@
   "alt": "Tampon Saponification à froid de la savonnerie"
  },
  {
-  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-16.jpg",
+  "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-16.jpg",
   "nom": "accueil-schiste",
   "role": "ouverture",
   "page": "accueil",
@@ -14,7 +14,7 @@
   "beaute": 4,
   "alt": "Savons apaisants à l'avocat et à l'argile rouge posés sur une dalle de schiste, face à la vallée cévenole",
   "mobile": "4:5",
-  "source_mobile": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-20.jpg",
+  "source_mobile": "recu/etalonnees/savonnerie-hameau-olivier-nadine-20.jpg",
   "largeurs": [
    640,
    1024,
@@ -22,7 +22,7 @@
   ]
  },
  {
-  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-20.jpg",
+  "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-20.jpg",
   "nom": "savons-fleurs",
   "role": "galerie",
   "beaute": 4,
@@ -34,13 +34,13 @@
   ]
  },
  {
-  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-15.jpg",
+  "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-15.jpg",
   "nom": "savon-cevenol",
   "role": "ouverture",
   "beaute": 4,
   "alt": "Le Cévenol, savon au miel et à la châtaigne, avec ses copeaux",
   "mobile": "4:5",
-  "source_mobile": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-19.jpg",
+  "source_mobile": "recu/etalonnees/savonnerie-hameau-olivier-nadine-19.jpg",
   "ratio": "16:9",
   "largeurs": [
    640,
@@ -50,7 +50,7 @@
   "page": "savons"
  },
  {
-  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-18.jpg",
+  "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-18.jpg",
   "nom": "savon-oranges",
   "role": "galerie",
   "beaute": 4,
@@ -63,7 +63,7 @@
   ]
  },
  {
-  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-19.jpg",
+  "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-19.jpg",
   "nom": "savon-citrons",
   "role": "galerie",
   "beaute": 4,
@@ -75,7 +75,7 @@
   ]
  },
  {
-  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-17.jpg",
+  "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-17.jpg",
   "nom": "savon-pain-epice",
   "role": "galerie",
   "beaute": 4,
@@ -88,7 +88,7 @@
   ]
  },
  {
-  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-16.jpg",
+  "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-16.jpg",
   "nom": "savon-apaisant",
   "role": "galerie",
   "beaute": 4,
@@ -100,21 +100,21 @@
   ]
  },
  {
-  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-21.jpg",
+  "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-21.jpg",
   "nom": "savons-rangee",
   "role": "vignette",
   "beaute": 3,
   "alt": "Rangée de savons de toutes les couleurs sur un muret de pierre"
  },
  {
-  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-22.jpg",
+  "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-22.jpg",
   "nom": "savon-cremeux",
   "role": "vignette",
   "beaute": 2,
   "alt": "Savon crémeux au lait et à la noix de macadamia"
  },
  {
-  "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-4.jpg",
+  "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-4.jpg",
   "nom": "atelier-chalet",
   "role": "galerie",
   "beaute": 3,
@@ -126,7 +126,7 @@
   ]
  },
  {
-  "source": "recu/savonnerie-olivier-recu/me-suivre.jpg",
+  "source": "recu/etalonnees/me-suivre.jpg",
   "nom": "nadine",
   "role": "portrait",
   "beaute": 3,
@@ -138,7 +138,7 @@
   ]
  },
  {
-  "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier.jpg",
+  "source": "recu/etalonnees/creations-savonnerie-hameau-olivier.jpg",
   "nom": "ceramique-tete",
   "role": "galerie",
   "beaute": 3,
@@ -150,7 +150,7 @@
   ]
  },
  {
-  "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier-2.jpg",
+  "source": "recu/etalonnees/creations-savonnerie-hameau-olivier-2.jpg",
   "nom": "ceramique-pendentif",
   "role": "galerie",
   "beaute": 3,
@@ -162,7 +162,7 @@
   ]
  },
  {
-  "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier-3.jpg",
+  "source": "recu/etalonnees/creations-savonnerie-hameau-olivier-3.jpg",
   "nom": "ceramique-rasage",
   "role": "galerie",
   "beaute": 3,
@@ -174,7 +174,7 @@
   ]
  },
  {
-  "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier-4.jpg",
+  "source": "recu/etalonnees/creations-savonnerie-hameau-olivier-4.jpg",
   "nom": "ceramique-boules",
   "role": "galerie",
   "beaute": 3,
@@ -186,7 +186,7 @@
   ]
  },
  {
-  "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier-5.jpg",
+  "source": "recu/etalonnees/creations-savonnerie-hameau-olivier-5.jpg",
   "nom": "bougie-monoi",
   "role": "vignette",
   "beaute": 2,
@@ -269,5 +269,21 @@
   "beaute": 5,
   "alt": "Une bulle de savon irisée flotte au-dessus d'une dalle de schiste mouillée",
   "consigne_scene": "A single iridescent soap bubble floating just above a wet pale grey schist ledge, a few tiny drops of water around, soft side light, very shallow depth of field, the bubble on the right third, the left two thirds calm and empty. No soap bar, no hands."
+ },
+ {
+  "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-15.jpg",
+  "nom": "produit-cevenol",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   900
+  ],
+  "beaute": 4,
+  "cadrage": [
+   45,
+   55
+  ],
+  "alt": "Le Cévenol, savon au miel et à la châtaigne, avec ses copeaux"
  }
 ]

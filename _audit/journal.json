@@ -55,7 +55,7 @@
           "etape": "livraison",
           "budget": 5,
           "debut": "2026-12-01T18:33:37+01:00",
-          "fin": ""
+          "fin": "2026-12-01T18:34:15+01:00"
         }
       ],
       "attentes": [
@@ -97,6 +97,56 @@
       "effetsRetires": [],
       "grilleDispenses": {},
       "notes": "Images Grok recues a 17:09 ; aucune photo Etsy envoyee."
+    },
+    {
+      "version": 2,
+      "skill": "v11.1.1",
+      "perimetre": [
+        "accueil",
+        "boutique",
+        "savons",
+        "ceramiques",
+        "contact",
+        "404"
+      ],
+      "etapes": [
+        {
+          "etape": "v2 : réorganisation, fiches, ludique, finitions",
+          "budget": 60,
+          "debut": "2026-12-01T18:52:18+01:00",
+          "fin": "2026-12-01T18:57:53+01:00"
+        },
+        {
+          "etape": "audit standard et corrections",
+          "budget": 25,
+          "debut": "2026-12-01T18:57:53+01:00",
+          "fin": "2026-12-01T19:24:38+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-01T19:24:38+01:00",
+          "fin": "2026-12-01T19:24:38+01:00"
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [
+        "panier-en-tiroir",
+        "envol-vers-le-panier",
+        "catalogue-filtres-flip"
+      ],
+      "audit": {
+        "niveau": "standard",
+        "echecsPremierPassage": 6,
+        "relances": 1,
+        "corrections": [
+          "boutons Ajouter de la gamme réduits par l effet fil a couper (echelle retiree)"
+        ]
+      },
+      "effetsRetires": [],
+      "grilleDispenses": {},
+      "notes": "v2 d'après l'audit UX du 1er décembre ; photos Etsy pas encore reçues"
     }
   ]
 }

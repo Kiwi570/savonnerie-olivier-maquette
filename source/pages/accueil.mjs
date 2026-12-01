@@ -1,9 +1,9 @@
 /* Accueil : ouverture (savons sur le schiste dans un cadre en pain de savon), Noël au Hameau, la gamme,
-   saponifié à froid et ingrédients, céramiques (galerie épinglée), bougies, l'atelier et le film,
+   saponifié à froid et ingrédients, rail « Autour du savon » (porte-savons et bougies), l atelier et les points de vente,
    où me trouver, appel final et lettre d'information. Effets propres : fil-a-couper, bulles, ingredients, flamme. */
 import { html } from '../../outils/gabarit.mjs';
-import { carte } from '../gabarits/produits.mjs';
-import { appel, ingredients, points, alt } from '../gabarits/blocs.mjs';
+import { carte, fiches } from '../gabarits/produits.mjs';
+import { appel, ingredients, alt } from '../gabarits/blocs.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'accueil-schiste-1280.webp' };
 
@@ -43,7 +43,7 @@ export default (c) => {
       <p class="prix-geant" data-prix>${coffret.prix} €</p>
       <p class="noel-actions">
         <button type="button" class="bouton bouton--miel" data-panier-ajouter="coffret-noel" data-nom="${coffret.nom}" data-prix="${coffret.prix}" data-survol="magnetique">${c.t('commun.ajouterAuPanier')}</button>
-        ${c.lien('ceramiques', { ancre: 'coffrets', classe: 'lien-fleche', texte: c.t('accueil.noel.autres') })}
+        <button type="button" class="lien-fiche lien-fiche--miel" data-fiche-ouvrir="coffret-noel" aria-label="${c.s('commun.voirFicheLabel', { nom: coffret.nom })}">${c.t('accueil.noel.voir')}</button>
       </p>
     </div>
   </div>
@@ -77,32 +77,26 @@ ${ingredients(c, {
   apres: html`<p class="ingredients-lien" data-anime>${c.lien('savons', { classe: 'lien-fleche', texte: c.t('accueil.methode.lien') })}</p>`,
 })}
 
-<section class="galerie-ceramiques ecran epingle" id="ceramiques" data-fx="galerie" data-entete-cache>
-  <div class="conteneur tete-section tete-section--serree">
-    <div>
-      <p class="surtitre masque-ecran-tres-bas" data-anime>${c.t('accueil.ceramiques.sur')}</p>
-      <h2 class="titre-l" data-anime="lignes">${c.tb('accueil.ceramiques.titre')}</h2>
-    </div>
-    <p class="tete-section-texte masque-ecran-bas" data-anime>${c.t('accueil.ceramiques.texte')}</p>
-  </div>
-  <div class="piste galerie-piste" data-galerie tabindex="0" role="region" aria-label="${c.s('accueil.ceramiques.region')}">
-    ${plats.slice(0, 2).map((p) => carte(c, p, { classe: 'produit--galerie' }))}
-    <div class="carte-photo">${c.media({ nom: 'ceramique-tete', alt: alt(c, 'ceramique-tete'), classe: 'carte-photo-media', sizes: '(max-width: 760px) 70vw, 28vw' })}</div>
-    ${plats.slice(2, 5).map((p) => carte(c, p, { classe: 'produit--galerie' }))}
-    <div class="carte-lien">${c.lien('ceramiques', { classe: 'bouton', texte: c.t('accueil.ceramiques.lien') })}</div>
-  </div>
-  <div class="galerie-progres" aria-hidden="true"><span></span></div>
-</section>
-
-<section class="bande bande--olive bougies" id="bougies">
+<section class="bande bande--olive autour" id="autour">
   <div class="conteneur tete-section">
     <div>
-      <p class="surtitre surtitre--miel" data-anime>${c.t('accueil.bougies.sur')}</p>
-      <h2 class="titre-l" data-anime="lignes">${c.tb('accueil.bougies.titre')}</h2>
+      <p class="surtitre surtitre--miel" data-anime>${c.t('accueil.autour.sur')}</p>
+      <h2 class="titre-l" data-anime="lignes">${c.t('accueil.autour.titre')}</h2>
     </div>
-    <p class="tete-section-texte" data-anime>${c.t('accueil.bougies.texte')}</p>
+    <div class="tete-section-texte">
+      <p data-anime>${c.t('accueil.autour.texte')}</p>
+      <p class="rail-boutons" data-anime><button type="button" class="rail-bouton" data-rail-precedent="rail-autour" aria-label="${c.s('commun.precedent')}"><span aria-hidden="true">←</span></button><button type="button" class="rail-bouton" data-rail-suivant="rail-autour" aria-label="${c.s('commun.suivant')}"><span aria-hidden="true">→</span></button></p>
+    </div>
   </div>
-  <div class="conteneur grille-produits grille-produits--4 grille-bougies">${bougies.map((p) => carte(c, p))}</div>
+  <div class="rail" id="rail-autour" tabindex="0" role="region" aria-label="${c.s('accueil.autour.region')}">
+    <div class="rail-piste grille-produits" data-anime="cascade">
+      ${plats.slice(0, 2).map((p) => carte(c, p, { classe: 'produit--rail' }))}
+      <div class="carte-photo carte-photo--rail">${c.media({ nom: 'ceramique-tete', alt: alt(c, 'ceramique-tete'), classe: 'carte-photo-media', sizes: '(max-width: 760px) 70vw, 24vw' })}</div>
+      ${plats.slice(2, 4).map((p) => carte(c, p, { classe: 'produit--rail' }))}
+      ${bougies.map((p) => carte(c, p, { classe: 'produit--rail' }))}
+      <div class="carte-lien carte-lien--rail">${c.lien('ceramiques', { classe: 'bouton bouton--miel', texte: c.t('accueil.ceramiques.lien') })}</div>
+    </div>
+  </div>
 </section>
 
 <section class="section atelier" id="atelier">
@@ -120,22 +114,14 @@ ${ingredients(c, {
         <li><strong data-compteur="475">475</strong><span>${c.t('accueil.atelier.ventes')}</span></li>
         <li><strong>2017</strong><span>${c.t('accueil.atelier.depuis')}</span></li>
       </ul>
-      <p data-anime>${c.lien('contact', { ancre: 'ecrire', params: 'sujet=rdv', classe: 'bouton bouton--contour', texte: c.t('accueil.atelier.rdv') })}</p>
-    </div>
-  </div>
-  <div class="conteneur film" id="film">
-    ${c.media({ nom: 'savon-pain-epice', alt: c.s('accueil.film.alt'), cadrage: '50% 55%', classe: 'film-affiche', sizes: '(max-width: 760px) 92vw, 60vw', attrs: 'data-fx="zoom"' })}
-    <div class="film-texte">
-      <p class="surtitre surtitre--miel">${c.t('accueil.film.sur')}</p>
-      <h2 class="titre-m">${c.tb('accueil.film.titre')}</h2>
-      <p>${c.t('accueil.film.texte')}</p>
-      <a class="bouton bouton--miel film-bouton" href="https://www.youtube.com/watch?v=xDCNFa3KKho" target="_blank" rel="noopener" aria-label="${c.s('accueil.film.voir')} (${c.s('commun.nouvelOnglet')})"><span class="lecture-icone" aria-hidden="true"></span>${c.t('accueil.film.voir')}</a>
+      <p class="atelier-points" data-anime><span class="pastille-miel" aria-hidden="true"></span>${c.t('accueil.atelier.points')}</p>
+      <p class="actions" data-anime>${c.lien('contact', { ancre: 'ecrire', params: 'sujet=rdv', classe: 'bouton bouton--contour', texte: c.t('accueil.atelier.rdv') })}${c.lien('contact', { ancre: 'points', classe: 'lien-fleche', texte: c.t('accueil.ou.lien') })}</p>
     </div>
   </div>
 </section>
 
-${points(c, { titre: c.tb('accueil.ou.titre'), sur: c.t('accueil.ou.sur'), texte: c.t('accueil.ou.texte'), id: 'ou', lien: true })}
-
 ${appel(c)}
+
+${fiches(c, [...savons, ...plats.slice(0, 4), ...bougies, coffret])}
 `;
 };

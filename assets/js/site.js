@@ -2,9 +2,9 @@
    le menu, les boucles, les mesures et la bibliothèque d'effets posés par attributs dans les pages.
    Effets du plan (data-effet) : fil-a-couper (intro et gamme), bulles, ingredients, flamme, bandeau-savon, nombre.
    Modules de la bibliothèque : panier-en-tiroir, envol-vers-le-panier (appelé par le panier), catalogue-filtres-flip. */
-import { demarrer, boucle, etat, versObjet, quand, aller } from './socle/index.js?v=1';
-import { init as initPanier } from './modules/panier-en-tiroir/module.js?v=1';
-import { init as initCatalogue } from './modules/catalogue-filtres-flip/module.js?v=1';
+import { demarrer, boucle, etat, versObjet, quand, aller, suivre, lacher } from './socle/index.js?v=2';
+import { init as initPanier } from './modules/panier-en-tiroir/module.js?v=2';
+import { init as initCatalogue } from './modules/catalogue-filtres-flip/module.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -60,38 +60,40 @@ function bulles() {
       const g = ctx.createRadialGradient(b.x - b.r * 0.3, b.y - b.r * 0.35, b.r * 0.1, b.x, b.y, b.r);
       g.addColorStop(0, 'rgba(255,255,255,0.1)');
       g.addColorStop(0.78, 'rgba(255,255,255,0.08)');
-      g.addColorStop(0.92, `hsla(${(t * 40 + b.ph * 60) % 360},85%,72%,0.6)`);
+      g.addColorStop(0.9, `hsla(${(t * 40 + b.ph * 60) % 360},90%,70%,0.75)`);
       g.addColorStop(1, 'rgba(255,255,255,0.55)');
       ctx.fillStyle = g;
       ctx.beginPath(); ctx.arc(b.x, b.y, b.r, 0, 6.2832); ctx.fill();
-      ctx.strokeStyle = 'rgba(255,255,255,.75)'; ctx.lineWidth = 1.4;
+      ctx.strokeStyle = 'rgba(255,255,255,.9)'; ctx.lineWidth = 2;
       ctx.beginPath(); ctx.arc(b.x, b.y, b.r * 0.72, 3.6, 4.5); ctx.stroke();
     }
   });
 }
 
-/* ---------- Fil à couper : les savons de la gamme partent serrés en un seul pain, le fil passe, ils se séparent. ---------- */
+/* ---------- Fil à couper : les savons partent serrés en un seul pain ; un fil tendu entre deux poignées descend
+   à travers la rangée, puis les savons s'écartent l'un après l'autre. ---------- */
 function filACouper(ST) {
   $$('.gamme-pain').forEach((pain) => {
     const fil = $('.gamme-fil', pain);
     const cartes = $$('.produit', pain);
-    if (!cartes.length) return;
-    /* Décalage vers le centre de la rangée : chaque carte touche sa voisine (l'écart de la grille disparaît). */
+    if (!cartes.length || !fil) return;
+    /* Décalage vers le centre de la rangée : les cartes se touchent et se chevauchent un peu (un seul pain). */
     const decalages = () => {
       const ecart = parseFloat(getComputedStyle(cartes[0].parentElement).columnGap) || 0;
       const rangs = new Map();
       cartes.forEach((c) => { const y = c.offsetTop; if (!rangs.has(y)) rangs.set(y, []); rangs.get(y).push(c); });
       const d = new Map();
-      rangs.forEach((r) => r.forEach((c, i) => d.set(c, ((r.length - 1) / 2 - i) * ecart)));
+      rangs.forEach((r) => r.forEach((c, i) => d.set(c, ((r.length - 1) / 2 - i) * (ecart + 14))));
       return d;
     };
     let d = decalages();
+    const haut = () => pain.querySelector('.grille-produits').offsetHeight;
     const tl = gsap.timeline({
-      scrollTrigger: { trigger: pain, start: 'top 88%', end: 'top 42%', scrub: 0.6, invalidateOnRefresh: true, onRefreshInit: () => { d = decalages(); } },
+      scrollTrigger: { trigger: pain, start: 'top 85%', end: 'top 30%', scrub: 0.6, invalidateOnRefresh: true, onRefreshInit: () => { d = decalages(); } },
     });
-    tl.fromTo(fil, { scaleX: 0, opacity: 1 }, { scaleX: 1, opacity: 1, ease: 'none', duration: 0.45 }, 0)
-      .fromTo(cartes, { x: (i, el) => d.get(el) || 0, rotate: (i) => (i % 2 ? 1.2 : -1.2) }, { x: 0, rotate: 0, ease: 'power2.out', duration: 0.55 }, 0.25)
-      .to(fil, { opacity: 0.25, duration: 0.3 }, 0.5);
+    tl.fromTo(fil, { y: 0, opacity: 1 }, { y: () => haut() + 24, opacity: 1, ease: 'none', duration: 0.5 }, 0)
+      .fromTo(cartes, { x: (i, el) => d.get(el) || 0 }, { x: 0, ease: 'power2.out', duration: 0.45, stagger: 0.03 }, 0.32)
+      .to(fil, { opacity: 0, duration: 0.15 }, 0.55);
   });
 }
 
@@ -147,6 +149,83 @@ function rayons() {
   }));
 }
 
+/* ---------- Fiche rapide : le modèle de l'article (écrit dans la page) s'ouvre dans une fenêtre ; ?fiche=cle l'ouvre
+   directement. Échap, le voile ou la croix la ferment ; le focus reste dedans puis revient au bouton. ---------- */
+function fiches() {
+  const dlg = $('[data-fiche-dialogue]');
+  if (!dlg) return;
+  const contenu = $('[data-fiche-contenu]', dlg);
+  const html = document.documentElement;
+  let retour = null;
+  const ouvrir = (cle, depuis) => {
+    const t = $(`template[data-fiche="${CSS.escape(cle)}"]`);
+    if (!t) return false;
+    retour = depuis || null;
+    contenu.replaceChildren(t.content.cloneNode(true));
+    dlg.hidden = false;
+    html.classList.add('fiche-ouverte');
+    suivre(dlg);
+    requestAnimationFrame(() => dlg.classList.add('est-ouverte'));
+    const titre = $('.fiche-titre', dlg);
+    titre && titre.focus({ preventScroll: true });
+    const u = new URL(location.href); u.searchParams.set('fiche', cle); history.replaceState(history.state, '', u);
+    return true;
+  };
+  const fermer = () => {
+    if (dlg.hidden) return;
+    dlg.classList.remove('est-ouverte');
+    html.classList.remove('fiche-ouverte');
+    lacher(dlg);
+    setTimeout(() => { dlg.hidden = true; contenu.replaceChildren(); }, 260);
+    const u = new URL(location.href); u.searchParams.delete('fiche'); history.replaceState(history.state, '', u);
+    if (retour && retour.isConnected) retour.focus({ preventScroll: true });
+  };
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-fiche-ouvrir]');
+    if (b) { e.preventDefault(); ouvrir(b.dataset.ficheOuvrir, b); return; }
+    if (e.target.closest('[data-fiche-fermer]')) fermer();
+  });
+  dlg.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { e.stopPropagation(); fermer(); return; }
+    if (e.key !== 'Tab') return;
+    const f = $$('button, a[href], input, select, textarea, [tabindex]:not([tabindex="-1"])', dlg).filter((x) => x.offsetParent !== null);
+    if (!f.length) return;
+    if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f.at(-1).focus(); }
+    else if (!e.shiftKey && document.activeElement === f.at(-1)) { e.preventDefault(); f[0].focus(); }
+  });
+  /* Un ajout depuis la fiche referme la fenêtre après l'envol. */
+  dlg.addEventListener('click', (e) => { if (e.target.closest('[data-panier-ajouter]')) setTimeout(fermer, 650); });
+  quand('pret', () => { const k = new URLSearchParams(location.search).get('fiche'); if (k) ouvrir(k); });
+}
+
+/* ---------- Rails : boutons précédent et suivant d'une rangée qui défile à l'horizontale. ---------- */
+function rails() {
+  $$('[data-rail-precedent], [data-rail-suivant]').forEach((b) => b.addEventListener('click', () => {
+    const r = document.getElementById(b.dataset.railPrecedent || b.dataset.railSuivant);
+    if (!r) return;
+    const pas = Math.max(240, r.clientWidth * 0.8) * (b.dataset.railPrecedent ? -1 : 1);
+    r.scrollBy({ left: pas, behavior: 'smooth' });
+  }));
+}
+
+/* ---------- Bulles à l'ajout : quelques bulles jaillissent du bouton et éclatent (le retour de l'action). ---------- */
+function bullesAjout() {
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-panier-ajouter]');
+    if (!b || !gsap) return;
+    const r = b.getBoundingClientRect();
+    for (let i = 0; i < 7; i++) {
+      const s = document.createElement('span');
+      s.className = 'bulle-ajout'; s.setAttribute('aria-hidden', 'true'); s.setAttribute('data-ephemere', ''); s.setAttribute('data-audit-ignorer', '');
+      const t = 10 + Math.random() * 16;
+      s.style.cssText = `left:${r.left + r.width * (0.2 + Math.random() * 0.6)}px;top:${r.top + r.height * 0.3}px;width:${t}px;height:${t}px`;
+      document.body.appendChild(s);
+      gsap.fromTo(s, { y: 0, x: 0, scale: 0.4, opacity: 0.95 }, { y: -50 - Math.random() * 70, x: (Math.random() - 0.5) * 70, scale: 1, duration: 0.7 + Math.random() * 0.4, ease: 'power2.out',
+        onComplete: () => gsap.to(s, { scale: 1.5, opacity: 0, duration: 0.18, onComplete: () => s.remove() }) });
+    }
+  });
+}
+
 /* ---------- Ouverture : le titre de la page arrive ligne à ligne, puis le reste. ---------- */
 function ouvrirPage(tl, t0) {
   const lignes = $$('.hero-ligne');
@@ -173,6 +252,9 @@ demarrer({
     }
     bulles();
     rayons();
+    fiches();
+    rails();
+    bullesAjout();
     const tiroir = $('[data-module="panier-en-tiroir"]');
     if (tiroir) initPanier(tiroir).catch((e) => console.error(e));
     const cat = $('[data-module="catalogue-filtres-flip"]');

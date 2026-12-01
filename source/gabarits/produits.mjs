@@ -34,14 +34,14 @@ export function dessin(p) {
   return html`<div class="dessin dessin--plat" style="${st}" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif">${brut(MOTIFS[p.motif] || '')}</g></svg></div>`;
 }
 
-/* Carte d'un article : visuel, nom, phrase, prix et bouton d'ajout au panier (module panier-en-tiroir). */
+/* Carte d'un article : visuel (qui ouvre la fiche), nom, phrase, prix et bouton d'ajout au panier (module panier-en-tiroir). */
+export function visuel(c, p, sizes) {
+  return p.image ? c.media({ nom: p.image, alt: p.nom, classe: 'produit-media', sizes, ratio: '1 / 1' }) : dessin(p);
+}
 export function carte(c, p, { classe = '', sizes = '(max-width: 760px) 50vw, 25vw', attrs = '' } = {}) {
-  const visuel = p.image
-    ? c.media({ nom: p.image, alt: p.nom, classe: 'produit-media', sizes, ratio: '1 / 1' })
-    : dessin(p);
   const etiquette = c.s('commun.ajouterLabel', { nom: p.nom });
-  return html`<article class="produit ${classe}" data-panier-produit data-rayon="${p.rayon}" data-prix="${p.prix}" data-mots="${(p.nom + ' ' + p.texte + ' ' + p.rayon).toLowerCase()}"${brut(attrs ? ' ' + attrs : '')}>
-  <div class="produit-visuel">${visuel}</div>
+  return html`<article class="produit ${classe}" data-panier-produit data-rayon="${p.rayon}" data-prix="${p.prix}" data-mots="${(p.nom + ' ' + p.texte + ' ' + p.rayon + ' ' + (p.mots || '')).toLowerCase()}"${brut(attrs ? ' ' + attrs : '')}>
+  <div class="produit-visuel">${visuel(c, p, sizes)}<button type="button" class="produit-voir" data-fiche-ouvrir="${p.cle}" aria-label="${c.s('commun.voirFicheLabel', { nom: p.nom })}"><span aria-hidden="true">${c.t('commun.voirFiche')}</span></button></div>
   <div class="produit-texte">
     <h3 class="produit-nom">${p.nom}</h3>
     <p class="produit-phrase">${p.texte}</p>
@@ -49,4 +49,45 @@ export function carte(c, p, { classe = '', sizes = '(max-width: 760px) 50vw, 25v
       <button type="button" class="produit-ajouter" data-panier-ajouter="${p.cle}" data-nom="${p.nom}" data-prix="${p.prix}" aria-label="${etiquette}">${c.t('commun.ajouter')}</button></p>
   </div>
 </article>`;
+}
+
+/* Article en ligne détaillée (page Savons) : grand visuel, détails, prix, ajout et fiche. */
+export function ligne(c, p) {
+  return html`<article class="produit-ligne" data-panier-produit>
+  <div class="produit-ligne-visuel produit-visuel">${visuel(c, p, '(max-width: 760px) 40vw, 18vw')}</div>
+  <div class="produit-ligne-texte">
+    <h3 class="produit-nom">${p.nom}</h3>
+    <ul class="details">${p.details.map((d) => html`<li>${d}</li>`)}</ul>
+    <p class="produit-pied"><span class="produit-prix" data-prix>${p.prix} €</span>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="${p.cle}" data-nom="${p.nom}" data-prix="${p.prix}" aria-label="${c.s('commun.ajouterLabel', { nom: p.nom })}">${c.t('commun.ajouter')}</button>
+      <button type="button" class="lien-fiche" data-fiche-ouvrir="${p.cle}" aria-label="${c.s('commun.voirFicheLabel', { nom: p.nom })}">${c.t('commun.voirFiche')}</button></p>
+  </div>
+</article>`;
+}
+
+/* Fiches rapides : un modèle par article montré sur la page, lu par la fenêtre de fiche (site.js).
+   Le texte est écrit dans la page ; le script ne fait que le montrer. */
+const ACCORDS = { savons: ['chat-gris', 'petite-foret'], soin: ['minimaliste', 'cevenol'], 'porte-savons': ['cevenol', 'patchouli'], bougies: ['coffret-noel', 'bougie-cafe'], coffrets: ['bougie-cafe', 'chat-gris'] };
+const RAYON = { savons: 'Savon', soin: 'Soin et rasage', 'porte-savons': 'Porte-savon', bougies: 'Bougie', coffrets: 'Coffret' };
+export function fiches(c, liste) {
+  const P = c.donnees.produits;
+  const vus = new Set();
+  return html`${liste.filter((p) => !vus.has(p.cle) && vus.add(p.cle)).map((p) => {
+    const accords = (ACCORDS[p.rayon] || []).map((k) => P.find((x) => x.cle === k)).filter((x) => x && x.cle !== p.cle);
+    return html`<template data-fiche="${p.cle}">
+  <div class="fiche-grille" data-panier-produit>
+    <div class="fiche-visuel produit-visuel">${visuel(c, p, '(max-width: 760px) 90vw, 40vw')}</div>
+    <div class="fiche-texte">
+      <p class="surtitre">${RAYON[p.rayon]}</p>
+      <h2 class="titre-m fiche-titre" id="fiche-titre" tabindex="-1">${p.nom}</h2>
+      <p class="fiche-prix" data-prix>${p.prix} €</p>
+      <p>${p.texte}</p>
+      <ul class="details">${p.details.map((d) => html`<li>${d}</li>`)}</ul>
+      <p class="fiche-actions"><button type="button" class="bouton" data-panier-ajouter="${p.cle}" data-nom="${p.nom}" data-prix="${p.prix}">${c.t('commun.ajouterAuPanier')}</button></p>
+      ${accords.length ? html`<p class="fiche-accord-titre">${c.t(p.rayon === 'savons' ? 'commun.accordSavon' : 'commun.accordAutre')}</p>
+      <ul class="fiche-accords">${accords.map((a) => html`<li class="fiche-accord" data-panier-produit><span class="fiche-accord-visuel produit-visuel">${visuel(c, a, '96px')}</span><span class="fiche-accord-nom">${a.nom}<br><b>${a.prix} €</b></span><button type="button" class="produit-ajouter" data-panier-ajouter="${a.cle}" data-nom="${a.nom}" data-prix="${a.prix}" aria-label="${c.s('commun.ajouterLabel', { nom: a.nom })}">${c.t('commun.ajouter')}</button></li>`)}</ul>` : ''}
+    </div>
+  </div>
+</template>`;
+  })}`;
 }

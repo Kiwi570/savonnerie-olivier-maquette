@@ -1,7 +1,7 @@
 // Catalogue filtré avec Flip : filtres par groupe, budget maximal, tri ; les fiches se réordonnent, sortent et entrent en fondu.
 // Les données sont dans le HTML : chaque fiche porte data-<groupe>="valeur(s) séparées par des espaces", data-<champ>="nombre".
 // La sélection est reportée dans l'adresse (?categorie=…&prix=…&tri=…) et relue à l'arrivée.
-import { pret } from '../socle.js?v=1';
+import { pret } from '../socle.js?v=2';
 
 /**
  * @param {HTMLElement} root  section.cff
@@ -46,7 +46,7 @@ export async function init(root, options = {}) {
   const mots = (t) => norm(t).split(/[^a-z0-9]+/).filter((w) => w.length > 1).map((w) => w.replace(/(x|s)$/, ''));
   etat.q = [];
   const correspond = (f, e) => {
-    if (e.q && e.q.length) { const m = mots(f.dataset.mots).join(' '); if (!e.q.every((w) => m.includes(w))) return false; }
+    if (e.q && e.q.length) { const m = mots(f.dataset.mots); if (!e.q.every((w) => m.some((x) => x === w || (w.length >= 5 && x.startsWith(w))))) return false; }
     for (const g of groupes) { const k = g.dataset.filtreGroupe, v = e[k]; if (v !== 'tout' && !(f.dataset[k] || '').split(/\s+/).includes(v)) return false; }
     for (const c of curseurs) { const k = c.dataset.filtreMax; if (+f.dataset[k] > e[k]) return false; }
     return true;

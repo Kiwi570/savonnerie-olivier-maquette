@@ -10,7 +10,12 @@
   "motif": "points",
   "accueil": true,
   "image": null,
-  "etsy": "savon-patchouli"
+  "etsy": "savon-patchouli",
+  "details": [
+   "Saponifié à froid",
+   "Surgras 8 %"
+  ],
+  "mots": ""
  },
  {
   "cle": "cevenol",
@@ -22,8 +27,14 @@
   "couleur": "#C99A5B",
   "motif": "veine",
   "accueil": true,
-  "image": "savon-cevenol",
-  "etsy": "savon-cevenol"
+  "image": "produit-cevenol",
+  "etsy": "savon-cevenol",
+  "details": [
+   "Saponifié à froid",
+   "Miel des Cévennes et lait de châtaigne",
+   "Surgras 8 %, pain de 100 g"
+  ],
+  "mots": ""
  },
  {
   "cle": "frais-fruite",
@@ -36,7 +47,13 @@
   "motif": "",
   "accueil": true,
   "image": null,
-  "etsy": "savon-frais-fruite"
+  "etsy": "savon-frais-fruite",
+  "details": [
+   "Saponifié à froid",
+   "Enrichi à l'huile d'abricot",
+   "Pour le visage et le corps"
+  ],
+  "mots": ""
  },
  {
   "cle": "lait-chevre",
@@ -49,7 +66,12 @@
   "motif": "rond",
   "accueil": true,
   "image": null,
-  "etsy": "savon-lait-chevre"
+  "etsy": "savon-lait-chevre",
+  "details": [
+   "Saponifié à froid",
+   "Au lait de chèvre cru"
+  ],
+  "mots": ""
  },
  {
   "cle": "cristal-roche",
@@ -62,7 +84,13 @@
   "motif": "pierre",
   "accueil": true,
   "image": null,
-  "etsy": "savon-cristal-roche"
+  "etsy": "savon-cristal-roche",
+  "details": [
+   "Saponifié à froid",
+   "Une pierre de cristal de roche dans le savon",
+   "Pour le visage et le corps, 170 g"
+  ],
+  "mots": ""
  },
  {
   "cle": "aventurine",
@@ -75,7 +103,13 @@
   "motif": "pierre-verte",
   "accueil": true,
   "image": null,
-  "etsy": "savon-aventurine"
+  "etsy": "savon-aventurine",
+  "details": [
+   "Saponifié à froid",
+   "Une aventurine et de l'argile rouge dans le savon",
+   "170 g"
+  ],
+  "mots": ""
  },
  {
   "cle": "shampooing-recharge",
@@ -88,7 +122,12 @@
   "motif": "rond",
   "accueil": false,
   "image": null,
-  "etsy": "shampooing-recharge"
+  "etsy": "shampooing-recharge",
+  "details": [
+   "Shampooing solide doux",
+   "40 g, dans son sachet kraft"
+  ],
+  "mots": ""
  },
  {
   "cle": "shampooing-coffret",
@@ -101,7 +140,12 @@
   "motif": "",
   "accueil": false,
   "image": null,
-  "etsy": "shampooing-coffret"
+  "etsy": "shampooing-coffret",
+  "details": [
+   "Shampooing solide à la guimauve et à la provitamine B5",
+   "Coupelle en céramique faite main"
+  ],
+  "mots": "cadeau coffret"
  },
  {
   "cle": "rasage",
@@ -114,7 +158,11 @@
   "motif": "",
   "accueil": false,
   "image": null,
-  "etsy": "rasage"
+  "etsy": "rasage",
+  "details": [
+   "Ensemble de rasage fait main"
+  ],
+  "mots": "coffret"
  },
  {
   "cle": "marin",
@@ -127,7 +175,11 @@
   "motif": "vagues",
   "accueil": true,
   "image": null,
-  "etsy": "porte-savon-marin"
+  "etsy": "porte-savon-marin",
+  "details": [
+   "Céramique faite main"
+  ],
+  "mots": ""
  },
  {
   "cle": "mauve",
@@ -140,7 +192,12 @@
   "motif": "points",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-mauve"
+  "etsy": "porte-savon-mauve",
+  "details": [
+   "Céramique faite main",
+   "Céramique émaillée"
+  ],
+  "mots": ""
  },
  {
   "cle": "champignons",
@@ -153,7 +210,11 @@
   "motif": "champignon",
   "accueil": true,
   "image": null,
-  "etsy": "porte-savon-champignons"
+  "etsy": "porte-savon-champignons",
+  "details": [
+   "Céramique faite main"
+  ],
+  "mots": ""
  },
  {
   "cle": "cevenole",
@@ -166,7 +227,12 @@
   "motif": "feuilles",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-cevenole"
+  "etsy": "porte-savon-cevenole",
+  "details": [
+   "Céramique faite main",
+   "Céramique émaillée"
+  ],
+  "mots": ""
  },
  {
   "cle": "tortue",
@@ -179,7 +245,11 @@
   "motif": "montagne",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-tortue"
+  "etsy": "porte-savon-tortue",
+  "details": [
+   "Céramique faite main"
+  ],
+  "mots": ""
  },
  {
   "cle": "magie",
@@ -192,7 +262,11 @@
   "motif": "etoiles",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-magie"
+  "etsy": "porte-savon-magie",
+  "details": [
+   "Céramique faite main"
+  ],
+  "mots": ""
  },
  {
   "cle": "petite-foret",
@@ -205,7 +279,12 @@
   "motif": "sapins",
   "accueil": true,
   "image": null,
-  "etsy": "porte-savon-petite-foret"
+  "etsy": "porte-savon-petite-foret",
+  "details": [
+   "Céramique faite main",
+   "Grand format"
+  ],
+  "mots": ""
  },
  {
   "cle": "coin-foret",
@@ -218,7 +297,11 @@
   "motif": "sapins",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-coin-foret"
+  "etsy": "porte-savon-coin-foret",
+  "details": [
+   "Céramique faite main"
+  ],
+  "mots": ""
  },
  {
   "cle": "chat-gris",
@@ -231,7 +314,12 @@
   "motif": "chat",
   "accueil": true,
   "image": null,
-  "etsy": "porte-savon-chat-gris"
+  "etsy": "porte-savon-chat-gris",
+  "details": [
+   "Céramique faite main",
+   "Céramique émaillée, chat crème et gris"
+  ],
+  "mots": "chat"
  },
  {
   "cle": "chat-marron",
@@ -244,7 +332,12 @@
   "motif": "chat",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-chat-marron"
+  "etsy": "porte-savon-chat-marron",
+  "details": [
+   "Céramique faite main",
+   "Céramique émaillée, chat crème et marron"
+  ],
+  "mots": "chat"
  },
  {
   "cle": "jardin",
@@ -257,7 +350,12 @@
   "motif": "fleurs",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-jardin"
+  "etsy": "porte-savon-jardin",
+  "details": [
+   "Céramique faite main",
+   "Pièce unique"
+  ],
+  "mots": ""
  },
  {
   "cle": "minimaliste",
@@ -270,7 +368,11 @@
   "motif": "",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-minimaliste"
+  "etsy": "porte-savon-minimaliste",
+  "details": [
+   "Céramique faite main"
+  ],
+  "mots": ""
  },
  {
   "cle": "minimaliste-2",
@@ -283,7 +385,11 @@
   "motif": "",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-minimaliste-2"
+  "etsy": "porte-savon-minimaliste-2",
+  "details": [
+   "Céramique faite main"
+  ],
+  "mots": ""
  },
  {
   "cle": "sorciere",
@@ -296,7 +402,11 @@
   "motif": "lune",
   "accueil": true,
   "image": null,
-  "etsy": "porte-savon-sorciere-lune"
+  "etsy": "porte-savon-sorciere-lune",
+  "details": [
+   "Céramique faite main"
+  ],
+  "mots": ""
  },
  {
   "cle": "lutin",
@@ -309,7 +419,11 @@
   "motif": "etoiles",
   "accueil": true,
   "image": null,
-  "etsy": "porte-savon-lutin"
+  "etsy": "porte-savon-lutin",
+  "details": [
+   "Céramique faite main"
+  ],
+  "mots": "noel cadeau"
  },
  {
   "cle": "souris",
@@ -322,7 +436,11 @@
   "motif": "points",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-souris"
+  "etsy": "porte-savon-souris",
+  "details": [
+   "Céramique faite main"
+  ],
+  "mots": ""
  },
  {
   "cle": "chat-sorciere",
@@ -335,7 +453,11 @@
   "motif": "chat",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-chat-sorciere"
+  "etsy": "porte-savon-chat-sorciere",
+  "details": [
+   "Céramique faite main"
+  ],
+  "mots": ""
  },
  {
   "cle": "quadrille",
@@ -348,7 +470,12 @@
   "motif": "damier",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-quadrille"
+  "etsy": "porte-savon-quadrille",
+  "details": [
+   "Céramique faite main",
+   "Céramique émaillée"
+  ],
+  "mots": ""
  },
  {
   "cle": "quadrille-2",
@@ -361,7 +488,12 @@
   "motif": "damier",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-quadrille-2"
+  "etsy": "porte-savon-quadrille-2",
+  "details": [
+   "Céramique faite main",
+   "Céramique émaillée"
+  ],
+  "mots": ""
  },
  {
   "cle": "citrouille",
@@ -374,7 +506,11 @@
   "motif": "citrouille",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-citrouille"
+  "etsy": "porte-savon-citrouille",
+  "details": [
+   "Céramique faite main"
+  ],
+  "mots": ""
  },
  {
   "cle": "chocolat",
@@ -387,7 +523,11 @@
   "motif": "tasse",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-chocolat"
+  "etsy": "porte-savon-chocolat",
+  "details": [
+   "Céramique faite main"
+  ],
+  "mots": ""
  },
  {
   "cle": "feuille",
@@ -400,7 +540,12 @@
   "motif": "feuille",
   "accueil": false,
   "image": null,
-  "etsy": "porte-savon-feuille"
+  "etsy": "porte-savon-feuille",
+  "details": [
+   "Céramique faite main",
+   "Grès émaillé, en forme de feuille"
+  ],
+  "mots": ""
  },
  {
   "cle": "bougie-cafe",
@@ -413,7 +558,12 @@
   "motif": "",
   "accueil": true,
   "image": null,
-  "etsy": "bougie-cafe"
+  "etsy": "bougie-cafe",
+  "details": [
+   "Cire d'olive",
+   "Parfum café gourmand"
+  ],
+  "mots": ""
  },
  {
   "cle": "bougie-automne",
@@ -426,7 +576,12 @@
   "motif": "",
   "accueil": true,
   "image": null,
-  "etsy": "bougie-automne"
+  "etsy": "bougie-automne",
+  "details": [
+   "Bougie artisanale",
+   "Épices et baies d'automne"
+  ],
+  "mots": ""
  },
  {
   "cle": "bougie-coquillage",
@@ -439,7 +594,12 @@
   "motif": "",
   "accueil": true,
   "image": null,
-  "etsy": "bougie-coquillage"
+  "etsy": "bougie-coquillage",
+  "details": [
+   "Bougie artisanale",
+   "Coquillage et perles nacrées"
+  ],
+  "mots": ""
  },
  {
   "cle": "bougie-frangipanier",
@@ -452,7 +612,12 @@
   "motif": "",
   "accueil": true,
   "image": null,
-  "etsy": "bougie-frangipanier"
+  "etsy": "bougie-frangipanier",
+  "details": [
+   "Bougie artisanale parfumée",
+   "Fleur de frangipanier"
+  ],
+  "mots": ""
  },
  {
   "cle": "coffret-noel",
@@ -465,6 +630,13 @@
   "motif": "",
   "accueil": false,
   "image": null,
-  "etsy": "coffret-noel"
+  "etsy": "coffret-noel",
+  "details": [
+   "Savons saponifiés à froid",
+   "Porte-savon en céramique",
+   "Bougie flocon en cire d'olive",
+   "Fait main en Cévennes"
+  ],
+  "mots": "cadeau noel coffret"
  }
 ]

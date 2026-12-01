@@ -159,6 +159,13 @@ ${contenu}
 </main>
 ${pied(c)}
 ${barre(c)}
+<div class="fiche" data-fiche-dialogue hidden data-recouvrement data-gouttiere="#8D8E85">
+  <div class="fiche-voile" data-fiche-fermer></div>
+  <div class="fiche-boite" role="dialog" aria-modal="true" aria-labelledby="fiche-titre" aria-label="${c.s('commun.ficheLabel')}">
+    <button type="button" class="fiche-fermer" data-fiche-fermer aria-label="${c.s('commun.ficheFermer')}"><span aria-hidden="true">×</span></button>
+    <div class="fiche-contenu" data-fiche-contenu></div>
+  </div>
+</div>
 <div data-module="panier-en-tiroir" data-panier-tiroir data-recouvrement>
   <script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":0,"tva":null,"livraison":false,"retrait":{"adresse":"Atelier du Hameau de l'Olivier, 790 chemin de l'Olivier, 30480 Cendras","horaires":"uniquement sur rendez-vous"},"cle":"hameau-olivier-panier","prefixe":"HDO"}</script>
 </div>

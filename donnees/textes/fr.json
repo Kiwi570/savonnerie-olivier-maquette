@@ -31,7 +31,15 @@
     "ajouterAuPanier": "Ajouter au panier",
     "ajouterLabel": "Ajouter {nom} au panier",
     "boutique": "La boutique",
-    "rdv": "Uniquement sur rendez-vous"
+    "rdv": "Uniquement sur rendez-vous",
+    "voirFiche": "Voir la fiche",
+    "voirFicheLabel": "Voir la fiche : {nom}",
+    "accordSavon": "Pour le poser",
+    "accordAutre": "Avec lui",
+    "ficheFermer": "Fermer la fiche",
+    "ficheLabel": "Fiche de l'article",
+    "precedent": "Précédent",
+    "suivant": "Suivant"
   },
   "pages": {
     "accueil": {
@@ -97,7 +105,8 @@
       "l2": "Porte-savon en céramique",
       "l3": "Bougie flocon en cire d'olive",
       "autres": "Tous les coffrets",
-      "alt": "Le coffret de Noël du Hameau"
+      "alt": "Le coffret de Noël du Hameau",
+      "voir": "Voir le coffret"
     },
     "gamme": {
       "sur": "La gamme",
@@ -137,7 +146,8 @@
       "note": "sur 5, d'après 150 avis Etsy",
       "ventes": "ventes sur Etsy",
       "depuis": "ouverture de la boutique Etsy",
-      "rdv": "Prendre rendez-vous"
+      "rdv": "Prendre rendez-vous",
+      "points": "Les savons se trouvent aussi à la pharmacie du Galeizon et au Studio Coiffure Malorie, à Cendras."
     },
     "film": {
       "sur": "Le film",
@@ -151,10 +161,16 @@
       "titre": "À Cendras, <em>et sur les marchés</em>",
       "texte": "À l'atelier sur rendez-vous, chez deux commerçants de Cendras, et sur les marchés de la région.",
       "lien": "Tous les points de vente"
+    },
+    "autour": {
+      "sur": "Autour du savon",
+      "titre": "Porte-savons et bougies, faits main",
+      "texte": "Chat gardien, petite forêt, sorcière devant la lune : des porte-savons façonnés et peints par Nadine, de 15 à 24 €, et quatre bougies de 12 à 25 €.",
+      "region": "Porte-savons et bougies, défilement horizontal"
     }
   },
   "appel": {
-    "titre": "Une question, <em>une commande</em> ?",
+    "titre": "Une question, une commande ?",
     "texte": "Nadine répond par téléphone et par e-mail. Pour venir à l'atelier, prenez rendez-vous.",
     "ecrire": "Écrire à Nadine",
     "lettreTitre": "Les nouveautés du Hameau",
@@ -188,7 +204,7 @@
     "articles": "articles",
     "article": "article",
     "rayons": "Les rayons",
-    "catalogueTitre": "Les 36 articles, <em>rayon par rayon</em>",
+    "catalogueTitre": "Les 36 articles, rayon par rayon",
     "region": "Articles de la boutique"
   },
   "savons": {
@@ -199,7 +215,7 @@
     "info": "Surgras de 8 à 10 % · à partir de 7 €",
     "alt": "Le Cévenol, savon au miel et à la châtaigne, avec ses copeaux",
     "methodeSur": "La méthode",
-    "methodeTitre": "Trois choses <em>à savoir</em>",
+    "methodeTitre": "Trois choses à savoir",
     "m1t": "Sans chauffer",
     "m1": "Les huiles et les beurres se transforment en savon à température douce, d'où le nom de saponification à froid.",
     "m2t": "La glycérine reste",
@@ -210,7 +226,7 @@
     "ingredientsTitre": "Une base <em>100 % végétale</em>",
     "ingredientsTexte": "Issue de l'agriculture biologique et équitable, sans huile de palme ni conservateurs. Composition complète sur l'étiquette de chaque savon.",
     "atelierSur": "À l'atelier",
-    "atelierTitre": "Les savons <em>du moment</em>",
+    "atelierTitre": "Les savons du moment",
     "atelierTexte": "Quelques savons photographiés à l'atelier, avec le nom de leur étiquette. Demandez à Nadine ceux qui sont disponibles.",
     "region": "Savons photographiés à l'atelier",
     "apaisant": "Savon apaisant visage",
@@ -224,7 +240,10 @@
     "cremeux": "Crémeux au lait",
     "cremeuxT": "Et noix de macadamia · surgras 10 %",
     "muret": "Sur le muret",
-    "muretT": "Toute une rangée de savons"
+    "muretT": "Toute une rangée de savons",
+    "gammeTitre": "La gamme, <em>savon par savon</em>",
+    "gammeTexte": "Les six savons de la boutique, avec ce que dit leur fiche Etsy. Ajoutez-les au panier, ou ouvrez leur fiche.",
+    "demander": "Demander à Nadine"
   },
   "ceramiques": {
     "sur": "Céramiques et bougies",
@@ -236,10 +255,10 @@
     "info": "Porte-savons de 15 à 24 €",
     "alt": "Table de céramiste avec pots d'émail, pinceaux et argile crue",
     "bestiaireSur": "Le bestiaire",
-    "bestiaireTitre": "Les porte-savons <em>de la boutique</em>",
-    "bestiaireTexte": "Chaque pièce est faite et décorée à la main : deux porte-savons ne sont jamais tout à fait pareils.",
+    "bestiaireTitre": "Huit coups <em>de cœur</em>",
+    "bestiaireTexte": "Une sélection parmi les 22 porte-savons : chaque pièce est faite à la main, deux ne sont jamais tout à fait pareilles.",
     "autresSur": "Et aussi",
-    "autresTitre": "Bijoux <em>et petites pièces</em>",
+    "autresTitre": "Bijoux et petites pièces",
     "autresTexte": "Des créations de l'atelier montrées sur le site : demandez à Nadine ce qui est disponible.",
     "region": "Autres créations de l'atelier",
     "bougiesSur": "Les bougies",
@@ -247,7 +266,8 @@
     "bougiesTexte": "Café gourmand en cire d'olive, épices et baies d'automne, coquillage et perles nacrées, fleur de frangipanier.",
     "coffretsSur": "Les coffrets",
     "coffretsTitre": "Pour offrir",
-    "coffretsTexte": "Savons et céramique réunis : le coffret de Noël, le shampooing solide et sa coupelle, l'ensemble de rasage."
+    "coffretsTexte": "Savons et céramique réunis : le coffret de Noël, le shampooing solide et sa coupelle, l'ensemble de rasage.",
+    "tousPorteSavons": "Voir les 22 porte-savons dans la boutique"
   },
   "contact": {
     "sur": "Contact",
@@ -257,7 +277,7 @@
     "info": "Atelier uniquement sur rendez-vous · 06 12 96 92 70",
     "alt": "Ruelle d'un hameau cévenol entre murs de schiste et oliviers",
     "ecrireSur": "Écrire",
-    "ecrireTitre": "Un message <em>pour Nadine</em>",
+    "ecrireTitre": "Un message pour Nadine",
     "nom": "Nom et prénom",
     "email": "Adresse e-mail",
     "tel": "Téléphone (facultatif)",
@@ -278,7 +298,8 @@
     "pointsTexte": "À l'atelier sur rendez-vous, chez deux commerçants de Cendras, et sur les marchés de la région. Les marchés et leurs dates seront annoncés ici.",
     "plan": "Ouvrir dans Plans",
     "carte": "Cendras, au pied des Cévennes, près d'Alès",
-    "carteAlt": "Dessin des collines cévenoles autour de Cendras, avec l'atelier et les deux points de vente"
+    "carteAlt": "Dessin des collines cévenoles autour de Cendras, avec l'atelier et les deux points de vente",
+    "photoPoints": "L'atelier, au hameau de l'Olivier"
   },
   "introuvable": {
     "titre": "Ce savon <em>a glissé</em>",

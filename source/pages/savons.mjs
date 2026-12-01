@@ -2,7 +2,7 @@
    les ingrédients (effet propre « ingredients »), les savons photographiés à l'atelier (galerie horizontale au doigt),
    le film, l'appel final. */
 import { html } from '../../outils/gabarit.mjs';
-import { carte } from '../gabarits/produits.mjs';
+import { ligne, fiches } from '../gabarits/produits.mjs';
 import { appel, ingredients, alt } from '../gabarits/blocs.mjs';
 
 export const page = { cle: 'savons', fichier: 'savons', imagePartage: 'savon-cevenol-1280.webp' };
@@ -46,14 +46,11 @@ ${ingredients(c, { titre: c.tb('savons.ingredientsTitre'), sur: c.t('savons.ingr
   <div class="conteneur tete-section">
     <div>
       <p class="surtitre" data-anime>${c.t('accueil.gamme.sur')}</p>
-      <h2 class="titre-l" data-anime="lignes">${c.tb('accueil.gamme.titre')}</h2>
+      <h2 class="titre-l" data-anime="lignes">${c.tb('savons.gammeTitre')}</h2>
     </div>
-    <p class="tete-section-texte" data-anime>${c.t('accueil.gamme.texte')}</p>
+    <p class="tete-section-texte" data-anime>${c.t('savons.gammeTexte')}</p>
   </div>
-  <div class="conteneur gamme-pain">
-    <span class="gamme-fil" aria-hidden="true" data-effet="fil-a-couper"></span>
-    <div class="grille-produits grille-produits--6" role="list" aria-label="${c.s('accueil.gamme.region')}">${savons.map((p) => carte(c, p, { attrs: 'role="listitem"' }))}</div>
-  </div>
+  <div class="conteneur grille-lignes" data-anime="cascade">${savons.map((p) => ligne(c, p))}</div>
 </section>
 
 <section class="section atelier-savons" id="atelier">
@@ -67,6 +64,7 @@ ${ingredients(c, { titre: c.tb('savons.ingredientsTitre'), sur: c.t('savons.ingr
   <div class="rangee-photos" tabindex="0" role="region" aria-label="${c.s('savons.region')}"><ul class="rangee-liste" data-anime="cascade">
     ${ATELIER.map(([nom, k]) => html`<li class="rangee-item">${c.media({ nom, alt: alt(c, nom), classe: 'rangee-media', sizes: '(max-width: 760px) 75vw, 26vw', attrs: 'data-fx="vitesse" data-fx-force="2"' })}${k ? html`<p class="rangee-legende"><strong>${c.t('savons.' + k)}</strong> ${c.t('savons.' + k + 'T')}</p>` : ''}</li>`)}
   </ul></div>
+  <p class="conteneur centre" data-anime>${c.lien('contact', { ancre: 'ecrire', params: 'sujet=question', classe: 'bouton bouton--contour', texte: c.t('savons.demander') })}</p>
 </section>
 
 <section class="section film film--page" id="film">
@@ -82,5 +80,7 @@ ${ingredients(c, { titre: c.tb('savons.ingredientsTitre'), sur: c.t('savons.ingr
 </section>
 
 ${appel(c)}
+
+${fiches(c, savons)}
 `;
 };

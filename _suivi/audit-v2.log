@@ -1,0 +1,42 @@
+… fichiers
+  fait en 0 s
+… grille
+  fait en 31 s
+… mesures
+  20/66
+  37/66
+  59/66
+  fait en 107 s
+… mesures:balayage
+  fait en 29 s
+… films
+  fait en 122 s
+… bords
+  fait en 63 s
+… parcours:intro
+  fait en 56 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 144 s
+… parcours:hauteur
+  fait en 42 s
+… parcours:projet
+  fait en 0 s
+… ecran
+  fait en 13 s
+… fluidite
+  fait en 177 s
+… mouvement
+  fait en 123 s
+… vitesse
+  fait en 20 s
+… captures
+  fait en 135 s
+… safari
+  fait en 0 s
+
+Échecs : 6 · À regarder : 22 · Non lancé : 3 (dont 2 requis : audit INCOMPLET)
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --seulement=fichiers,mesures,films
+Rapport : /home/claude/savonnerie-olivier-maquette/_audit/rapport/rapport.md (passe 20261201-175801-standard)
+code 1

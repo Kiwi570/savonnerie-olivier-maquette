@@ -1,14 +1,15 @@
 /* Céramiques et bougies : ouverture « 22 porte-savons » en très grand sur l'atelier de céramiste, le bestiaire des
    porte-savons, bijoux et petites pièces (photos de l'atelier), les bougies (effet propre « flamme »), les coffrets. */
 import { html } from '../../outils/gabarit.mjs';
-import { carte } from '../gabarits/produits.mjs';
+import { carte, fiches } from '../gabarits/produits.mjs';
 import { appel, alt } from '../gabarits/blocs.mjs';
 
 export const page = { cle: 'ceramiques', fichier: 'ceramiques', imagePartage: 'grok/ceramiques-ouverture-1280.webp' };
 
 export default (c) => {
   const P = c.donnees.produits;
-  const plats = P.filter((p) => p.rayon === 'porte-savons');
+  const COEURS = ['chat-gris', 'petite-foret', 'champignons', 'sorciere', 'marin', 'lutin', 'jardin', 'tortue'];
+  const plats = COEURS.map((k) => P.find((p) => p.cle === k));
   const bougies = P.filter((p) => p.rayon === 'bougies');
   const coffrets = P.filter((p) => ['coffret-noel', 'shampooing-coffret', 'rasage'].includes(p.cle));
   return html`
@@ -33,7 +34,8 @@ export default (c) => {
     </div>
     <p class="tete-section-texte" data-anime>${c.t('ceramiques.bestiaireTexte')}</p>
   </div>
-  <div class="conteneur grille-produits grille-produits--plats" data-anime="cascade">${plats.map((p) => carte(c, p, { attrs: `id="${p.cle}"` }))}</div>
+  <div class="conteneur grille-produits grille-produits--4" data-anime="cascade">${plats.map((p) => carte(c, p))}</div>
+  <p class="conteneur centre" data-anime>${c.lien('boutique', { params: 'rayon=porte-savons', ancre: 'catalogue', classe: 'bouton', texte: c.t('ceramiques.tousPorteSavons') })}</p>
 </section>
 
 <section class="section autres" id="autres">
@@ -57,7 +59,7 @@ export default (c) => {
     </div>
     <p class="tete-section-texte" data-anime>${c.t('ceramiques.bougiesTexte')}</p>
   </div>
-  <div class="conteneur grille-produits grille-produits--4 grille-bougies">${bougies.map((p) => carte(c, p, { attrs: `id="${p.cle}"` }))}</div>
+  <div class="conteneur grille-produits grille-produits--4 grille-bougies">${bougies.map((p) => carte(c, p))}</div>
 </section>
 
 <section class="section coffrets" id="coffrets">
@@ -68,9 +70,11 @@ export default (c) => {
     </div>
     <p class="tete-section-texte" data-anime>${c.t('ceramiques.coffretsTexte')}</p>
   </div>
-  <div class="conteneur grille-produits grille-produits--3" data-anime="cascade">${coffrets.map((p) => carte(c, p, { attrs: `id="${p.cle}"` }))}</div>
+  <div class="conteneur grille-produits grille-produits--3" data-anime="cascade">${coffrets.map((p) => carte(c, p))}</div>
 </section>
 
 ${appel(c)}
+
+${fiches(c, [...plats, ...bougies, ...coffrets])}
 `;
 };

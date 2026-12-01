@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,17 +35,17 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/js/modules/panier-en-tiroir/module.css?v=1">
-<link rel="stylesheet" href="/assets/js/modules/envol-vers-le-panier/module.css?v=1">
-<link rel="stylesheet" href="/assets/js/modules/catalogue-filtres-flip/module.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/js/modules/panier-en-tiroir/module.css?v=2">
+<link rel="stylesheet" href="/assets/js/modules/envol-vers-le-panier/module.css?v=2">
+<link rel="stylesheet" href="/assets/js/modules/catalogue-filtres-flip/module.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBF8F1">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -130,7 +130,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="section methode-points" id="methode">
   <div class="conteneur">
     <p class="surtitre" data-anime>La méthode</p>
-    <h2 class="titre-l" data-anime="lignes">Trois choses <em>à savoir</em></h2>
+    <h2 class="titre-l" data-anime="lignes">Trois choses à savoir</h2>
     <ol class="trois-points" data-anime="cascade">
       <li><span class="trois-num" aria-hidden="true">1</span><h3 class="titre-s">Sans chauffer</h3><p>Les huiles et les beurres se transforment en savon à température douce, d&#39;où le nom de saponification à froid.</p></li><li><span class="trois-num" aria-hidden="true">2</span><h3 class="titre-s">La glycérine reste</h3><p>La réaction produit naturellement de la glycérine, qui reste dans le savon, et préserve les principes actifs des ingrédients.</p></li><li><span class="trois-num" aria-hidden="true">3</span><h3 class="titre-s">Un surgras</h3><p>Une part des huiles reste libre dans le savon : c&#39;est le surgras, de 8 à 10 % sur les étiquettes de Nadine.</p></li>
     </ol>
@@ -154,72 +154,75 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur tete-section">
     <div>
       <p class="surtitre" data-anime>La gamme</p>
-      <h2 class="titre-l" data-anime="lignes">Un pain, <em>une recette</em></h2>
+      <h2 class="titre-l" data-anime="lignes">La gamme, <em>savon par savon</em></h2>
     </div>
-    <p class="tete-section-texte" data-anime>Six savons de la boutique, surgras et saponifiés à froid, de 7 à 14 €.</p>
+    <p class="tete-section-texte" data-anime>Les six savons de la boutique, avec ce que dit leur fiche Etsy. Ajoutez-les au panier, ou ouvrez leur fiche.</p>
   </div>
-  <div class="conteneur gamme-pain">
-    <span class="gamme-fil" aria-hidden="true" data-effet="fil-a-couper"></span>
-    <div class="grille-produits grille-produits--6" role="list" aria-label="Six savons de la boutique"><article class="produit " data-panier-produit data-rayon="savons" data-prix="7" data-mots="le patchouli douceur boisée, surgras 8 % savons" role="listitem">
-  <div class="produit-visuel"><div class="dessin dessin--savon dessin--points" style="--c:#9A7350" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
-  <div class="produit-texte">
+  <div class="conteneur grille-lignes" data-anime="cascade"><article class="produit-ligne" data-panier-produit>
+  <div class="produit-ligne-visuel produit-visuel"><div class="dessin dessin--savon dessin--points" style="--c:#9A7350" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-ligne-texte">
     <h3 class="produit-nom">Le Patchouli</h3>
-    <p class="produit-phrase">Douceur boisée, surgras 8 %</p>
+    <ul class="details"><li>Saponifié à froid</li><li>Surgras 8 %</li></ul>
     <p class="produit-pied"><span class="produit-prix" data-prix>7 €</span>
-      <button type="button" class="produit-ajouter" data-panier-ajouter="patchouli" data-nom="Le Patchouli" data-prix="7" aria-label="Ajouter Le Patchouli au panier">Ajouter</button></p>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="patchouli" data-nom="Le Patchouli" data-prix="7" aria-label="Ajouter Le Patchouli au panier">Ajouter</button>
+      <button type="button" class="lien-fiche" data-fiche-ouvrir="patchouli" aria-label="Voir la fiche : Le Patchouli">Voir la fiche</button></p>
   </div>
-</article><article class="produit " data-panier-produit data-rayon="savons" data-prix="7" data-mots="le cévenol miel des cévennes et lait de châtaigne, surgras 8 % savons" role="listitem">
-  <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/savon-cevenol-mobile-640.webp 640w, /assets/images/savon-cevenol-mobile-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 25vw">
-    <img src="/assets/images/savon-cevenol-1280.webp" srcset="/assets/images/savon-cevenol-640.webp 640w, /assets/images/savon-cevenol-1280.webp 1280w, /assets/images/savon-cevenol-1920.webp 1920w" sizes="(max-width: 760px) 50vw, 25vw" alt="Le Cévenol" width="1280" height="720" loading="lazy" decoding="async">
+</article><article class="produit-ligne" data-panier-produit>
+  <div class="produit-ligne-visuel produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/produit-cevenol-900.webp" srcset="/assets/images/produit-cevenol-480.webp 480w, /assets/images/produit-cevenol-900.webp 900w" sizes="(max-width: 760px) 40vw, 18vw" alt="Le Cévenol" width="900" height="900" loading="lazy" decoding="async">
   </picture>
 </figure></div>
-  <div class="produit-texte">
+  <div class="produit-ligne-texte">
     <h3 class="produit-nom">Le Cévenol</h3>
-    <p class="produit-phrase">Miel des Cévennes et lait de châtaigne, surgras 8 %</p>
+    <ul class="details"><li>Saponifié à froid</li><li>Miel des Cévennes et lait de châtaigne</li><li>Surgras 8 %, pain de 100 g</li></ul>
     <p class="produit-pied"><span class="produit-prix" data-prix>7 €</span>
-      <button type="button" class="produit-ajouter" data-panier-ajouter="cevenol" data-nom="Le Cévenol" data-prix="7" aria-label="Ajouter Le Cévenol au panier">Ajouter</button></p>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="cevenol" data-nom="Le Cévenol" data-prix="7" aria-label="Ajouter Le Cévenol au panier">Ajouter</button>
+      <button type="button" class="lien-fiche" data-fiche-ouvrir="cevenol" aria-label="Voir la fiche : Le Cévenol">Voir la fiche</button></p>
   </div>
-</article><article class="produit " data-panier-produit data-rayon="savons" data-prix="7" data-mots="frais et fruité enrichi à l&#39;huile d&#39;abricot, visage et corps savons" role="listitem">
-  <div class="produit-visuel"><div class="dessin dessin--savon dessin--lisse" style="--c:#EFA65A" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
-  <div class="produit-texte">
+</article><article class="produit-ligne" data-panier-produit>
+  <div class="produit-ligne-visuel produit-visuel"><div class="dessin dessin--savon dessin--lisse" style="--c:#EFA65A" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-ligne-texte">
     <h3 class="produit-nom">Frais et fruité</h3>
-    <p class="produit-phrase">Enrichi à l&#39;huile d&#39;abricot, visage et corps</p>
+    <ul class="details"><li>Saponifié à froid</li><li>Enrichi à l&#39;huile d&#39;abricot</li><li>Pour le visage et le corps</li></ul>
     <p class="produit-pied"><span class="produit-prix" data-prix>7 €</span>
-      <button type="button" class="produit-ajouter" data-panier-ajouter="frais-fruite" data-nom="Frais et fruité" data-prix="7" aria-label="Ajouter Frais et fruité au panier">Ajouter</button></p>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="frais-fruite" data-nom="Frais et fruité" data-prix="7" aria-label="Ajouter Frais et fruité au panier">Ajouter</button>
+      <button type="button" class="lien-fiche" data-fiche-ouvrir="frais-fruite" aria-label="Voir la fiche : Frais et fruité">Voir la fiche</button></p>
   </div>
-</article><article class="produit " data-panier-produit data-rayon="savons" data-prix="7" data-mots="au lait de chèvre cru façon crottin de chèvre savons" role="listitem">
-  <div class="produit-visuel"><div class="dessin dessin--savon dessin--rond" style="--c:#EEE4CF" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
-  <div class="produit-texte">
+</article><article class="produit-ligne" data-panier-produit>
+  <div class="produit-ligne-visuel produit-visuel"><div class="dessin dessin--savon dessin--rond" style="--c:#EEE4CF" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-ligne-texte">
     <h3 class="produit-nom">Au lait de chèvre cru</h3>
-    <p class="produit-phrase">Façon crottin de chèvre</p>
+    <ul class="details"><li>Saponifié à froid</li><li>Au lait de chèvre cru</li></ul>
     <p class="produit-pied"><span class="produit-prix" data-prix>7 €</span>
-      <button type="button" class="produit-ajouter" data-panier-ajouter="lait-chevre" data-nom="Au lait de chèvre cru" data-prix="7" aria-label="Ajouter Au lait de chèvre cru au panier">Ajouter</button></p>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="lait-chevre" data-nom="Au lait de chèvre cru" data-prix="7" aria-label="Ajouter Au lait de chèvre cru au panier">Ajouter</button>
+      <button type="button" class="lien-fiche" data-fiche-ouvrir="lait-chevre" aria-label="Voir la fiche : Au lait de chèvre cru">Voir la fiche</button></p>
   </div>
-</article><article class="produit " data-panier-produit data-rayon="savons" data-prix="14" data-mots="au cristal de roche visage et corps, une pierre dans le savon, 170 g savons" role="listitem">
-  <div class="produit-visuel"><div class="dessin dessin--savon dessin--pierre" style="--c:#E6E2DA" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
-  <div class="produit-texte">
+</article><article class="produit-ligne" data-panier-produit>
+  <div class="produit-ligne-visuel produit-visuel"><div class="dessin dessin--savon dessin--pierre" style="--c:#E6E2DA" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-ligne-texte">
     <h3 class="produit-nom">Au cristal de roche</h3>
-    <p class="produit-phrase">Visage et corps, une pierre dans le savon, 170 g</p>
+    <ul class="details"><li>Saponifié à froid</li><li>Une pierre de cristal de roche dans le savon</li><li>Pour le visage et le corps, 170 g</li></ul>
     <p class="produit-pied"><span class="produit-prix" data-prix>14 €</span>
-      <button type="button" class="produit-ajouter" data-panier-ajouter="cristal-roche" data-nom="Au cristal de roche" data-prix="14" aria-label="Ajouter Au cristal de roche au panier">Ajouter</button></p>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="cristal-roche" data-nom="Au cristal de roche" data-prix="14" aria-label="Ajouter Au cristal de roche au panier">Ajouter</button>
+      <button type="button" class="lien-fiche" data-fiche-ouvrir="cristal-roche" aria-label="Voir la fiche : Au cristal de roche">Voir la fiche</button></p>
   </div>
-</article><article class="produit " data-panier-produit data-rayon="savons" data-prix="14" data-mots="aventurine et argile rouge une aventurine intégrée au savon, 170 g savons" role="listitem">
-  <div class="produit-visuel"><div class="dessin dessin--savon dessin--pierre-verte" style="--c:#B86E58" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
-  <div class="produit-texte">
+</article><article class="produit-ligne" data-panier-produit>
+  <div class="produit-ligne-visuel produit-visuel"><div class="dessin dessin--savon dessin--pierre-verte" style="--c:#B86E58" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+  <div class="produit-ligne-texte">
     <h3 class="produit-nom">Aventurine et argile rouge</h3>
-    <p class="produit-phrase">Une aventurine intégrée au savon, 170 g</p>
+    <ul class="details"><li>Saponifié à froid</li><li>Une aventurine et de l&#39;argile rouge dans le savon</li><li>170 g</li></ul>
     <p class="produit-pied"><span class="produit-prix" data-prix>14 €</span>
-      <button type="button" class="produit-ajouter" data-panier-ajouter="aventurine" data-nom="Aventurine et argile rouge" data-prix="14" aria-label="Ajouter Aventurine et argile rouge au panier">Ajouter</button></p>
+      <button type="button" class="produit-ajouter" data-panier-ajouter="aventurine" data-nom="Aventurine et argile rouge" data-prix="14" aria-label="Ajouter Aventurine et argile rouge au panier">Ajouter</button>
+      <button type="button" class="lien-fiche" data-fiche-ouvrir="aventurine" aria-label="Voir la fiche : Aventurine et argile rouge">Voir la fiche</button></p>
   </div>
 </article></div>
-  </div>
 </section>
 <section class="section atelier-savons" id="atelier">
   <div class="conteneur tete-section">
     <div>
       <p class="surtitre" data-anime>À l&#39;atelier</p>
-      <h2 class="titre-l" data-anime="lignes">Les savons <em>du moment</em></h2>
+      <h2 class="titre-l" data-anime="lignes">Les savons du moment</h2>
     </div>
     <p class="tete-section-texte" data-anime>Quelques savons photographiés à l&#39;atelier, avec le nom de leur étiquette. Demandez à Nadine ceux qui sont disponibles.</p>
   </div>
@@ -254,6 +257,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure></li>
   </ul></div>
+  <p class="conteneur centre" data-anime><a href="/contact?sujet=question#ecrire" class="bouton bouton--contour" data-libelle="Contact">Demander à Nadine</a></p>
 </section>
 <section class="section film film--page" id="film">
   <div class="conteneur film">
@@ -278,7 +282,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
   <div class="conteneur appel-grille">
     <div class="appel-carte">
-      <h2 class="titre-l" data-anime="lignes">Une question, <em>une commande</em> ?</h2>
+      <h2 class="titre-l" data-anime="lignes">Une question, une commande ?</h2>
       <p data-anime>Nadine répond par téléphone et par e-mail. Pour venir à l&#39;atelier, prenez rendez-vous.</p>
       <p class="actions" data-anime>
         <a href="/contact#ecrire" class="bouton" data-libelle="Contact" data-survol="magnetique">Écrire à Nadine</a>
@@ -295,6 +299,95 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </form>
   </div>
 </section>
+<template data-fiche="patchouli">
+  <div class="fiche-grille" data-panier-produit>
+    <div class="fiche-visuel produit-visuel"><div class="dessin dessin--savon dessin--points" style="--c:#9A7350" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+    <div class="fiche-texte">
+      <p class="surtitre">Savon</p>
+      <h2 class="titre-m fiche-titre" id="fiche-titre" tabindex="-1">Le Patchouli</h2>
+      <p class="fiche-prix" data-prix>7 €</p>
+      <p>Douceur boisée, surgras 8 %</p>
+      <ul class="details"><li>Saponifié à froid</li><li>Surgras 8 %</li></ul>
+      <p class="fiche-actions"><button type="button" class="bouton" data-panier-ajouter="patchouli" data-nom="Le Patchouli" data-prix="7">Ajouter au panier</button></p>
+      <p class="fiche-accord-titre">Pour le poser</p>
+      <ul class="fiche-accords"><li class="fiche-accord" data-panier-produit><span class="fiche-accord-visuel produit-visuel"><div class="dessin dessin--plat" style="--c:#B9B7B0" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M64 74 v-16 l6 6 h12 l6 -6 v16 z"/><circle cx="72" cy="66" r="1.6" fill="#1F2418"/><circle cx="80" cy="66" r="1.6" fill="#1F2418"/></g></svg></div></span><span class="fiche-accord-nom">Le Gardien du savon, crème et gris<br><b>18 €</b></span><button type="button" class="produit-ajouter" data-panier-ajouter="chat-gris" data-nom="Le Gardien du savon, crème et gris" data-prix="18" aria-label="Ajouter Le Gardien du savon, crème et gris au panier">Ajouter</button></li><li class="fiche-accord" data-panier-produit><span class="fiche-accord-visuel produit-visuel"><div class="dessin dessin--plat" style="--c:#5E7D4B" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M54 74 l10 -24 l10 24 z"/><path d="M78 74 l8 -18 l8 18 z"/><path d="M96 74 l7 -14 l7 14 z"/></g></svg></div></span><span class="fiche-accord-nom">« Petite Forêt », grand format<br><b>24 €</b></span><button type="button" class="produit-ajouter" data-panier-ajouter="petite-foret" data-nom="« Petite Forêt », grand format" data-prix="24" aria-label="Ajouter « Petite Forêt », grand format au panier">Ajouter</button></li></ul>
+    </div>
+  </div>
+</template><template data-fiche="cevenol">
+  <div class="fiche-grille" data-panier-produit>
+    <div class="fiche-visuel produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/produit-cevenol-900.webp" srcset="/assets/images/produit-cevenol-480.webp 480w, /assets/images/produit-cevenol-900.webp 900w" sizes="(max-width: 760px) 90vw, 40vw" alt="Le Cévenol" width="900" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-texte">
+      <p class="surtitre">Savon</p>
+      <h2 class="titre-m fiche-titre" id="fiche-titre" tabindex="-1">Le Cévenol</h2>
+      <p class="fiche-prix" data-prix>7 €</p>
+      <p>Miel des Cévennes et lait de châtaigne, surgras 8 %</p>
+      <ul class="details"><li>Saponifié à froid</li><li>Miel des Cévennes et lait de châtaigne</li><li>Surgras 8 %, pain de 100 g</li></ul>
+      <p class="fiche-actions"><button type="button" class="bouton" data-panier-ajouter="cevenol" data-nom="Le Cévenol" data-prix="7">Ajouter au panier</button></p>
+      <p class="fiche-accord-titre">Pour le poser</p>
+      <ul class="fiche-accords"><li class="fiche-accord" data-panier-produit><span class="fiche-accord-visuel produit-visuel"><div class="dessin dessin--plat" style="--c:#B9B7B0" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M64 74 v-16 l6 6 h12 l6 -6 v16 z"/><circle cx="72" cy="66" r="1.6" fill="#1F2418"/><circle cx="80" cy="66" r="1.6" fill="#1F2418"/></g></svg></div></span><span class="fiche-accord-nom">Le Gardien du savon, crème et gris<br><b>18 €</b></span><button type="button" class="produit-ajouter" data-panier-ajouter="chat-gris" data-nom="Le Gardien du savon, crème et gris" data-prix="18" aria-label="Ajouter Le Gardien du savon, crème et gris au panier">Ajouter</button></li><li class="fiche-accord" data-panier-produit><span class="fiche-accord-visuel produit-visuel"><div class="dessin dessin--plat" style="--c:#5E7D4B" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M54 74 l10 -24 l10 24 z"/><path d="M78 74 l8 -18 l8 18 z"/><path d="M96 74 l7 -14 l7 14 z"/></g></svg></div></span><span class="fiche-accord-nom">« Petite Forêt », grand format<br><b>24 €</b></span><button type="button" class="produit-ajouter" data-panier-ajouter="petite-foret" data-nom="« Petite Forêt », grand format" data-prix="24" aria-label="Ajouter « Petite Forêt », grand format au panier">Ajouter</button></li></ul>
+    </div>
+  </div>
+</template><template data-fiche="frais-fruite">
+  <div class="fiche-grille" data-panier-produit>
+    <div class="fiche-visuel produit-visuel"><div class="dessin dessin--savon dessin--lisse" style="--c:#EFA65A" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+    <div class="fiche-texte">
+      <p class="surtitre">Savon</p>
+      <h2 class="titre-m fiche-titre" id="fiche-titre" tabindex="-1">Frais et fruité</h2>
+      <p class="fiche-prix" data-prix>7 €</p>
+      <p>Enrichi à l&#39;huile d&#39;abricot, visage et corps</p>
+      <ul class="details"><li>Saponifié à froid</li><li>Enrichi à l&#39;huile d&#39;abricot</li><li>Pour le visage et le corps</li></ul>
+      <p class="fiche-actions"><button type="button" class="bouton" data-panier-ajouter="frais-fruite" data-nom="Frais et fruité" data-prix="7">Ajouter au panier</button></p>
+      <p class="fiche-accord-titre">Pour le poser</p>
+      <ul class="fiche-accords"><li class="fiche-accord" data-panier-produit><span class="fiche-accord-visuel produit-visuel"><div class="dessin dessin--plat" style="--c:#B9B7B0" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M64 74 v-16 l6 6 h12 l6 -6 v16 z"/><circle cx="72" cy="66" r="1.6" fill="#1F2418"/><circle cx="80" cy="66" r="1.6" fill="#1F2418"/></g></svg></div></span><span class="fiche-accord-nom">Le Gardien du savon, crème et gris<br><b>18 €</b></span><button type="button" class="produit-ajouter" data-panier-ajouter="chat-gris" data-nom="Le Gardien du savon, crème et gris" data-prix="18" aria-label="Ajouter Le Gardien du savon, crème et gris au panier">Ajouter</button></li><li class="fiche-accord" data-panier-produit><span class="fiche-accord-visuel produit-visuel"><div class="dessin dessin--plat" style="--c:#5E7D4B" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M54 74 l10 -24 l10 24 z"/><path d="M78 74 l8 -18 l8 18 z"/><path d="M96 74 l7 -14 l7 14 z"/></g></svg></div></span><span class="fiche-accord-nom">« Petite Forêt », grand format<br><b>24 €</b></span><button type="button" class="produit-ajouter" data-panier-ajouter="petite-foret" data-nom="« Petite Forêt », grand format" data-prix="24" aria-label="Ajouter « Petite Forêt », grand format au panier">Ajouter</button></li></ul>
+    </div>
+  </div>
+</template><template data-fiche="lait-chevre">
+  <div class="fiche-grille" data-panier-produit>
+    <div class="fiche-visuel produit-visuel"><div class="dessin dessin--savon dessin--rond" style="--c:#EEE4CF" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+    <div class="fiche-texte">
+      <p class="surtitre">Savon</p>
+      <h2 class="titre-m fiche-titre" id="fiche-titre" tabindex="-1">Au lait de chèvre cru</h2>
+      <p class="fiche-prix" data-prix>7 €</p>
+      <p>Façon crottin de chèvre</p>
+      <ul class="details"><li>Saponifié à froid</li><li>Au lait de chèvre cru</li></ul>
+      <p class="fiche-actions"><button type="button" class="bouton" data-panier-ajouter="lait-chevre" data-nom="Au lait de chèvre cru" data-prix="7">Ajouter au panier</button></p>
+      <p class="fiche-accord-titre">Pour le poser</p>
+      <ul class="fiche-accords"><li class="fiche-accord" data-panier-produit><span class="fiche-accord-visuel produit-visuel"><div class="dessin dessin--plat" style="--c:#B9B7B0" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M64 74 v-16 l6 6 h12 l6 -6 v16 z"/><circle cx="72" cy="66" r="1.6" fill="#1F2418"/><circle cx="80" cy="66" r="1.6" fill="#1F2418"/></g></svg></div></span><span class="fiche-accord-nom">Le Gardien du savon, crème et gris<br><b>18 €</b></span><button type="button" class="produit-ajouter" data-panier-ajouter="chat-gris" data-nom="Le Gardien du savon, crème et gris" data-prix="18" aria-label="Ajouter Le Gardien du savon, crème et gris au panier">Ajouter</button></li><li class="fiche-accord" data-panier-produit><span class="fiche-accord-visuel produit-visuel"><div class="dessin dessin--plat" style="--c:#5E7D4B" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M54 74 l10 -24 l10 24 z"/><path d="M78 74 l8 -18 l8 18 z"/><path d="M96 74 l7 -14 l7 14 z"/></g></svg></div></span><span class="fiche-accord-nom">« Petite Forêt », grand format<br><b>24 €</b></span><button type="button" class="produit-ajouter" data-panier-ajouter="petite-foret" data-nom="« Petite Forêt », grand format" data-prix="24" aria-label="Ajouter « Petite Forêt », grand format au panier">Ajouter</button></li></ul>
+    </div>
+  </div>
+</template><template data-fiche="cristal-roche">
+  <div class="fiche-grille" data-panier-produit>
+    <div class="fiche-visuel produit-visuel"><div class="dessin dessin--savon dessin--pierre" style="--c:#E6E2DA" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+    <div class="fiche-texte">
+      <p class="surtitre">Savon</p>
+      <h2 class="titre-m fiche-titre" id="fiche-titre" tabindex="-1">Au cristal de roche</h2>
+      <p class="fiche-prix" data-prix>14 €</p>
+      <p>Visage et corps, une pierre dans le savon, 170 g</p>
+      <ul class="details"><li>Saponifié à froid</li><li>Une pierre de cristal de roche dans le savon</li><li>Pour le visage et le corps, 170 g</li></ul>
+      <p class="fiche-actions"><button type="button" class="bouton" data-panier-ajouter="cristal-roche" data-nom="Au cristal de roche" data-prix="14">Ajouter au panier</button></p>
+      <p class="fiche-accord-titre">Pour le poser</p>
+      <ul class="fiche-accords"><li class="fiche-accord" data-panier-produit><span class="fiche-accord-visuel produit-visuel"><div class="dessin dessin--plat" style="--c:#B9B7B0" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M64 74 v-16 l6 6 h12 l6 -6 v16 z"/><circle cx="72" cy="66" r="1.6" fill="#1F2418"/><circle cx="80" cy="66" r="1.6" fill="#1F2418"/></g></svg></div></span><span class="fiche-accord-nom">Le Gardien du savon, crème et gris<br><b>18 €</b></span><button type="button" class="produit-ajouter" data-panier-ajouter="chat-gris" data-nom="Le Gardien du savon, crème et gris" data-prix="18" aria-label="Ajouter Le Gardien du savon, crème et gris au panier">Ajouter</button></li><li class="fiche-accord" data-panier-produit><span class="fiche-accord-visuel produit-visuel"><div class="dessin dessin--plat" style="--c:#5E7D4B" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M54 74 l10 -24 l10 24 z"/><path d="M78 74 l8 -18 l8 18 z"/><path d="M96 74 l7 -14 l7 14 z"/></g></svg></div></span><span class="fiche-accord-nom">« Petite Forêt », grand format<br><b>24 €</b></span><button type="button" class="produit-ajouter" data-panier-ajouter="petite-foret" data-nom="« Petite Forêt », grand format" data-prix="24" aria-label="Ajouter « Petite Forêt », grand format au panier">Ajouter</button></li></ul>
+    </div>
+  </div>
+</template><template data-fiche="aventurine">
+  <div class="fiche-grille" data-panier-produit>
+    <div class="fiche-visuel produit-visuel"><div class="dessin dessin--savon dessin--pierre-verte" style="--c:#B86E58" data-visuel aria-hidden="true"><span class="savon-pain"><span class="savon-tampon"></span></span><span class="savon-ombre"></span></div></div>
+    <div class="fiche-texte">
+      <p class="surtitre">Savon</p>
+      <h2 class="titre-m fiche-titre" id="fiche-titre" tabindex="-1">Aventurine et argile rouge</h2>
+      <p class="fiche-prix" data-prix>14 €</p>
+      <p>Une aventurine intégrée au savon, 170 g</p>
+      <ul class="details"><li>Saponifié à froid</li><li>Une aventurine et de l&#39;argile rouge dans le savon</li><li>170 g</li></ul>
+      <p class="fiche-actions"><button type="button" class="bouton" data-panier-ajouter="aventurine" data-nom="Aventurine et argile rouge" data-prix="14">Ajouter au panier</button></p>
+      <p class="fiche-accord-titre">Pour le poser</p>
+      <ul class="fiche-accords"><li class="fiche-accord" data-panier-produit><span class="fiche-accord-visuel produit-visuel"><div class="dessin dessin--plat" style="--c:#B9B7B0" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M64 74 v-16 l6 6 h12 l6 -6 v16 z"/><circle cx="72" cy="66" r="1.6" fill="#1F2418"/><circle cx="80" cy="66" r="1.6" fill="#1F2418"/></g></svg></div></span><span class="fiche-accord-nom">Le Gardien du savon, crème et gris<br><b>18 €</b></span><button type="button" class="produit-ajouter" data-panier-ajouter="chat-gris" data-nom="Le Gardien du savon, crème et gris" data-prix="18" aria-label="Ajouter Le Gardien du savon, crème et gris au panier">Ajouter</button></li><li class="fiche-accord" data-panier-produit><span class="fiche-accord-visuel produit-visuel"><div class="dessin dessin--plat" style="--c:#5E7D4B" data-visuel aria-hidden="true"><svg viewBox="0 0 152 110" focusable="false"><ellipse cx="76" cy="84" rx="62" ry="12" class="plat-ombre"/><path class="plat-corps" d="M10 56 q0 30 66 30 q66 0 66 -30 z"/><ellipse class="plat-bord" cx="76" cy="56" rx="66" ry="22"/><ellipse class="plat-creux" cx="76" cy="58" rx="54" ry="15"/><g class="plat-motif"><path d="M54 74 l10 -24 l10 24 z"/><path d="M78 74 l8 -18 l8 18 z"/><path d="M96 74 l7 -14 l7 14 z"/></g></svg></div></span><span class="fiche-accord-nom">« Petite Forêt », grand format<br><b>24 €</b></span><button type="button" class="produit-ajouter" data-panier-ajouter="petite-foret" data-nom="« Petite Forêt », grand format" data-prix="24" aria-label="Ajouter « Petite Forêt », grand format au panier">Ajouter</button></li></ul>
+    </div>
+  </div>
+</template>
 </main>
 <footer class="pied" id="pied">
   <div class="conteneur pied-grille">
@@ -318,6 +411,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:+33612969270">Appeler</a>
   <a class="bouton" href="/boutique" data-libelle="Boutique" data-panier-ouvrir data-envol-cible data-sans-transition>Panier <span class="pet-compte" data-panier-compte>0</span></a>
+</div>
+<div class="fiche" data-fiche-dialogue hidden data-recouvrement data-gouttiere="#8D8E85">
+  <div class="fiche-voile" data-fiche-fermer></div>
+  <div class="fiche-boite" role="dialog" aria-modal="true" aria-labelledby="fiche-titre" aria-label="Fiche de l&#39;article">
+    <button type="button" class="fiche-fermer" data-fiche-fermer aria-label="Fermer la fiche"><span aria-hidden="true">×</span></button>
+    <div class="fiche-contenu" data-fiche-contenu></div>
+  </div>
 </div>
 <div data-module="panier-en-tiroir" data-panier-tiroir data-recouvrement>
   <script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":0,"tva":null,"livraison":false,"retrait":{"adresse":"Atelier du Hameau de l'Olivier, 790 chemin de l'Olivier, 30480 Cendras","horaires":"uniquement sur rendez-vous"},"cle":"hameau-olivier-panier","prefixe":"HDO"}</script>

@@ -31,13 +31,13 @@
   },
   "accueil-schiste": {
     "nom": "accueil-schiste",
-    "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-16.jpg",
+    "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-16.jpg",
     "role": "ouverture",
     "alt": "Savons apaisants à l'avocat et à l'argile rouge posés sur une dalle de schiste, face à la vallée cévenole",
     "grok": false,
     "mention": null,
     "beaute": 4,
-    "empreinte": "dece9bbd18d43529",
+    "empreinte": "b9bcf25795553217",
     "ratio": "4:3",
     "largeurs": [
       640,
@@ -103,23 +103,23 @@
       "accueil-schiste-mobile-1080.webp"
     ],
     "poids": {
-      "accueil-schiste-640.webp": 34938,
-      "accueil-schiste-1024.webp": 68020,
-      "accueil-schiste-1500.webp": 116950,
-      "accueil-schiste-mobile-640.webp": 70360,
-      "accueil-schiste-mobile-1080.webp": 128980
+      "accueil-schiste-640.webp": 35370,
+      "accueil-schiste-1024.webp": 69142,
+      "accueil-schiste-1500.webp": 120036,
+      "accueil-schiste-mobile-640.webp": 70908,
+      "accueil-schiste-mobile-1080.webp": 129898
     },
     "media": "c.media({ nom: 'accueil-schiste', alt: \"Savons apaisants à l'avocat et à l'argile rouge posés sur une dalle de schiste, face à la vallée cévenole\", cadrage: '59% 51%', cadrageMobile: '50% 53%', sizes: '100vw', priorite: true })"
   },
   "savons-fleurs": {
     "nom": "savons-fleurs",
-    "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-20.jpg",
+    "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-20.jpg",
     "role": "galerie",
     "alt": "Savons aux plantes empilés devant des fleurs roses du jardin",
     "grok": false,
     "mention": null,
     "beaute": 4,
-    "empreinte": "274d29a50af6da6a",
+    "empreinte": "7629722ce386a50d",
     "ratio": "4:5",
     "largeurs": [
       640,
@@ -174,20 +174,20 @@
       "savons-fleurs-900.webp"
     ],
     "poids": {
-      "savons-fleurs-640.webp": 70360,
-      "savons-fleurs-900.webp": 108924
+      "savons-fleurs-640.webp": 70908,
+      "savons-fleurs-900.webp": 110978
     },
     "media": "c.media({ nom: 'savons-fleurs', alt: \"Savons aux plantes empilés devant des fleurs roses du jardin\", cadrage: '50% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
   },
   "savon-cevenol": {
     "nom": "savon-cevenol",
-    "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-15.jpg",
+    "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-15.jpg",
     "role": "ouverture",
     "alt": "Le Cévenol, savon au miel et à la châtaigne, avec ses copeaux",
     "grok": false,
     "mention": null,
     "beaute": 4,
-    "empreinte": "7b5a3d3b8838a4d9",
+    "empreinte": "6d3279640777339f",
     "ratio": "16:9",
     "largeurs": [
       640,
@@ -253,23 +253,23 @@
       "savon-cevenol-mobile-1080.webp"
     ],
     "poids": {
-      "savon-cevenol-640.webp": 32272,
-      "savon-cevenol-1280.webp": 97206,
-      "savon-cevenol-1920.webp": 209158,
-      "savon-cevenol-mobile-640.webp": 33276,
-      "savon-cevenol-mobile-1080.webp": 68736
+      "savon-cevenol-640.webp": 32602,
+      "savon-cevenol-1280.webp": 98924,
+      "savon-cevenol-1920.webp": 213172,
+      "savon-cevenol-mobile-640.webp": 34388,
+      "savon-cevenol-mobile-1080.webp": 71846
     },
     "media": "c.media({ nom: 'savon-cevenol', alt: \"Le Cévenol, savon au miel et à la châtaigne, avec ses copeaux\", cadrage: '59% 39%', cadrageMobile: '50% 39%', sizes: '100vw', priorite: true })"
   },
   "savon-oranges": {
     "nom": "savon-oranges",
-    "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-18.jpg",
+    "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-18.jpg",
     "role": "galerie",
     "alt": "Savon vitaminé orange, carotte et abricot à côté d'oranges coupées",
     "grok": false,
     "mention": null,
     "beaute": 4,
-    "empreinte": "83c8ddc09bdca726",
+    "empreinte": "e1c42ba39f8f0243",
     "ratio": "4:3",
     "largeurs": [
       640,
@@ -328,21 +328,21 @@
       "savon-oranges-1600.webp"
     ],
     "poids": {
-      "savon-oranges-640.webp": 38224,
-      "savon-oranges-1280.webp": 120368,
-      "savon-oranges-1600.webp": 162388
+      "savon-oranges-640.webp": 38244,
+      "savon-oranges-1280.webp": 120024,
+      "savon-oranges-1600.webp": 163776
     },
     "media": "c.media({ nom: 'savon-oranges', alt: \"Savon vitaminé orange, carotte et abricot à côté d'oranges coupées\", cadrage: '49% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
   },
   "savon-citrons": {
     "nom": "savon-citrons",
-    "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-19.jpg",
+    "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-19.jpg",
     "role": "galerie",
     "alt": "Pain de savon clair aux graines, entouré de citrons",
     "grok": false,
     "mention": null,
     "beaute": 4,
-    "empreinte": "0809bccb0c326902",
+    "empreinte": "bdac6a760dad9248",
     "ratio": "4:5",
     "largeurs": [
       640,
@@ -397,20 +397,20 @@
       "savon-citrons-900.webp"
     ],
     "poids": {
-      "savon-citrons-640.webp": 33276,
-      "savon-citrons-900.webp": 55950
+      "savon-citrons-640.webp": 34388,
+      "savon-citrons-900.webp": 58708
     },
     "media": "c.media({ nom: 'savon-citrons', alt: \"Pain de savon clair aux graines, entouré de citrons\", cadrage: '50% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
   },
   "savon-pain-epice": {
     "nom": "savon-pain-epice",
-    "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-17.jpg",
+    "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-17.jpg",
     "role": "galerie",
     "alt": "Savons pain d'épice au karité, théière en fonte et bâtons de cannelle",
     "grok": false,
     "mention": null,
     "beaute": 4,
-    "empreinte": "60b1239e5083130c",
+    "empreinte": "ea7c152ac44a911f",
     "ratio": "16:10",
     "largeurs": [
       640,
@@ -467,21 +467,21 @@
       "savon-pain-epice-1920.webp"
     ],
     "poids": {
-      "savon-pain-epice-640.webp": 32374,
-      "savon-pain-epice-1280.webp": 81786,
-      "savon-pain-epice-1920.webp": 139888
+      "savon-pain-epice-640.webp": 32278,
+      "savon-pain-epice-1280.webp": 83230,
+      "savon-pain-epice-1920.webp": 138438
     },
     "media": "c.media({ nom: 'savon-pain-epice', alt: \"Savons pain d'épice au karité, théière en fonte et bâtons de cannelle\", cadrage: '55% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 10' })"
   },
   "savon-apaisant": {
     "nom": "savon-apaisant",
-    "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-16.jpg",
+    "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-16.jpg",
     "role": "galerie",
     "alt": "Savon apaisant visage à l'avocat et à l'argile rouge sur une dalle de schiste",
     "grok": false,
     "mention": null,
     "beaute": 4,
-    "empreinte": "4f8539e85d592661",
+    "empreinte": "c3f29aaceb060dbc",
     "ratio": "4:3",
     "largeurs": [
       640,
@@ -536,20 +536,20 @@
       "savon-apaisant-1280.webp"
     ],
     "poids": {
-      "savon-apaisant-640.webp": 34938,
-      "savon-apaisant-1280.webp": 93956
+      "savon-apaisant-640.webp": 35370,
+      "savon-apaisant-1280.webp": 95718
     },
     "media": "c.media({ nom: 'savon-apaisant', alt: \"Savon apaisant visage à l'avocat et à l'argile rouge sur une dalle de schiste\", cadrage: '59% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
   },
   "savons-rangee": {
     "nom": "savons-rangee",
-    "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-21.jpg",
+    "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-21.jpg",
     "role": "vignette",
     "alt": "Rangée de savons de toutes les couleurs sur un muret de pierre",
     "grok": false,
     "mention": null,
     "beaute": 3,
-    "empreinte": "8210476e5d3efc2b",
+    "empreinte": "19023c94bb3fde4f",
     "ratio": "4:3",
     "largeurs": [
       640,
@@ -608,20 +608,20 @@
       "savons-rangee-800.webp"
     ],
     "poids": {
-      "savons-rangee-640.webp": 47966,
-      "savons-rangee-800.webp": 62984
+      "savons-rangee-640.webp": 47590,
+      "savons-rangee-800.webp": 62752
     },
     "media": "c.media({ nom: 'savons-rangee', alt: \"Rangée de savons de toutes les couleurs sur un muret de pierre\", cadrage: '50% 62%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
   },
   "savon-cremeux": {
     "nom": "savon-cremeux",
-    "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-22.jpg",
+    "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-22.jpg",
     "role": "vignette",
     "alt": "Savon crémeux au lait et à la noix de macadamia",
     "grok": false,
     "mention": null,
     "beaute": 2,
-    "empreinte": "dc29f0fbe618af2f",
+    "empreinte": "88172a005adffec5",
     "ratio": "4:3",
     "largeurs": [
       640,
@@ -680,20 +680,20 @@
       "savon-cremeux-800.webp"
     ],
     "poids": {
-      "savon-cremeux-640.webp": 23060,
-      "savon-cremeux-800.webp": 31086
+      "savon-cremeux-640.webp": 23142,
+      "savon-cremeux-800.webp": 31108
     },
     "media": "c.media({ nom: 'savon-cremeux', alt: \"Savon crémeux au lait et à la noix de macadamia\", cadrage: '50% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
   },
   "atelier-chalet": {
     "nom": "atelier-chalet",
-    "source": "recu/savonnerie-olivier-recu/savonnerie-hameau-olivier-nadine-4.jpg",
+    "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-4.jpg",
     "role": "galerie",
     "alt": "Le chalet en bois de l'atelier, entre un mur de pierre sèche et les oliviers",
     "grok": false,
     "mention": null,
     "beaute": 3,
-    "empreinte": "8ca8af02b535b7a8",
+    "empreinte": "c584322dec09eb0d",
     "ratio": "4:3",
     "largeurs": [
       640,
@@ -748,20 +748,20 @@
       "atelier-chalet-1280.webp"
     ],
     "poids": {
-      "atelier-chalet-640.webp": 54946,
-      "atelier-chalet-1280.webp": 182486
+      "atelier-chalet-640.webp": 56222,
+      "atelier-chalet-1280.webp": 192036
     },
     "media": "c.media({ nom: 'atelier-chalet', alt: \"Le chalet en bois de l'atelier, entre un mur de pierre sèche et les oliviers\", cadrage: '49% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
   },
   "nadine": {
     "nom": "nadine",
-    "source": "recu/savonnerie-olivier-recu/me-suivre.jpg",
+    "source": "recu/etalonnees/me-suivre.jpg",
     "role": "portrait",
     "alt": "Nadine Hervat montre un savon vitaminé de sa fabrication",
     "grok": false,
     "mention": null,
     "beaute": 3,
-    "empreinte": "ed9683a707b8a730",
+    "empreinte": "95418e62a3e52a61",
     "ratio": "3:4",
     "largeurs": [
       480,
@@ -816,20 +816,20 @@
       "nadine-960.webp"
     ],
     "poids": {
-      "nadine-480.webp": 27846,
-      "nadine-960.webp": 88392
+      "nadine-480.webp": 28278,
+      "nadine-960.webp": 89830
     },
     "media": "c.media({ nom: 'nadine', alt: \"Nadine Hervat montre un savon vitaminé de sa fabrication\", cadrage: '61% 42%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
   },
   "ceramique-tete": {
     "nom": "ceramique-tete",
-    "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier.jpg",
+    "source": "recu/etalonnees/creations-savonnerie-hameau-olivier.jpg",
     "role": "galerie",
     "alt": "Boîte en céramique blanche en forme de tête endormie coiffée d'un bonnet",
     "grok": false,
     "mention": null,
     "beaute": 3,
-    "empreinte": "ca202a1dd3487ba9",
+    "empreinte": "e6dc19547be27ca0",
     "ratio": "4:5",
     "largeurs": [
       640,
@@ -884,20 +884,20 @@
       "ceramique-tete-900.webp"
     ],
     "poids": {
-      "ceramique-tete-640.webp": 27710,
-      "ceramique-tete-900.webp": 47356
+      "ceramique-tete-640.webp": 27414,
+      "ceramique-tete-900.webp": 47992
     },
     "media": "c.media({ nom: 'ceramique-tete', alt: \"Boîte en céramique blanche en forme de tête endormie coiffée d'un bonnet\", cadrage: '50% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
   },
   "ceramique-pendentif": {
     "nom": "ceramique-pendentif",
-    "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier-2.jpg",
+    "source": "recu/etalonnees/creations-savonnerie-hameau-olivier-2.jpg",
     "role": "galerie",
     "alt": "Pendentif en céramique rose et turquoise posé sur une boîte en grès",
     "grok": false,
     "mention": null,
     "beaute": 3,
-    "empreinte": "c610a17d7333b405",
+    "empreinte": "d1be97ee9551d420",
     "ratio": "4:5",
     "largeurs": [
       640,
@@ -952,20 +952,20 @@
       "ceramique-pendentif-1000.webp"
     ],
     "poids": {
-      "ceramique-pendentif-640.webp": 41786,
-      "ceramique-pendentif-1000.webp": 80132
+      "ceramique-pendentif-640.webp": 43354,
+      "ceramique-pendentif-1000.webp": 83886
     },
     "media": "c.media({ nom: 'ceramique-pendentif', alt: \"Pendentif en céramique rose et turquoise posé sur une boîte en grès\", cadrage: '50% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
   },
   "ceramique-rasage": {
     "nom": "ceramique-rasage",
-    "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier-3.jpg",
+    "source": "recu/etalonnees/creations-savonnerie-hameau-olivier-3.jpg",
     "role": "galerie",
     "alt": "Bol de rasage en céramique bleue avec son savon et un blaireau",
     "grok": false,
     "mention": null,
     "beaute": 3,
-    "empreinte": "4eb96ff205d57dcc",
+    "empreinte": "e4470e5988321023",
     "ratio": "4:5",
     "largeurs": [
       640,
@@ -1020,20 +1020,20 @@
       "ceramique-rasage-900.webp"
     ],
     "poids": {
-      "ceramique-rasage-640.webp": 69492,
-      "ceramique-rasage-900.webp": 131058
+      "ceramique-rasage-640.webp": 70728,
+      "ceramique-rasage-900.webp": 133024
     },
     "media": "c.media({ nom: 'ceramique-rasage', alt: \"Bol de rasage en céramique bleue avec son savon et un blaireau\", cadrage: '50% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
   },
   "ceramique-boules": {
     "nom": "ceramique-boules",
-    "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier-4.jpg",
+    "source": "recu/etalonnees/creations-savonnerie-hameau-olivier-4.jpg",
     "role": "galerie",
     "alt": "Boules ajourées en céramique émaillée avec pompons",
     "grok": false,
     "mention": null,
     "beaute": 3,
-    "empreinte": "317997dc7f11713d",
+    "empreinte": "076efc926628ef73",
     "ratio": "4:5",
     "largeurs": [
       640,
@@ -1088,20 +1088,20 @@
       "ceramique-boules-900.webp"
     ],
     "poids": {
-      "ceramique-boules-640.webp": 40818,
-      "ceramique-boules-900.webp": 65828
+      "ceramique-boules-640.webp": 41656,
+      "ceramique-boules-900.webp": 67828
     },
     "media": "c.media({ nom: 'ceramique-boules', alt: \"Boules ajourées en céramique émaillée avec pompons\", cadrage: '50% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
   },
   "bougie-monoi": {
     "nom": "bougie-monoi",
-    "source": "recu/savonnerie-olivier-recu/creations-savonnerie-hameau-olivier-5.jpg",
+    "source": "recu/etalonnees/creations-savonnerie-hameau-olivier-5.jpg",
     "role": "vignette",
     "alt": "Bougie Fleur de Monoï et sa pochette en tissu",
     "grok": false,
     "mention": null,
     "beaute": 2,
-    "empreinte": "bcbb94dee9030250",
+    "empreinte": "1a62a0ddb45e0292",
     "ratio": "4:3",
     "largeurs": [
       640,
@@ -1160,8 +1160,8 @@
       "bougie-monoi-800.webp"
     ],
     "poids": {
-      "bougie-monoi-640.webp": 26244,
-      "bougie-monoi-800.webp": 32338
+      "bougie-monoi-640.webp": 25284,
+      "bougie-monoi-800.webp": 31828
     },
     "media": "c.media({ nom: 'bougie-monoi', alt: \"Bougie Fleur de Monoï et sa pochette en tissu\", cadrage: '48% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
   },
@@ -1665,5 +1665,75 @@
       "grok/404-mobile-640.webp": 32496
     },
     "media": "c.media({ nom: 'grok/404', alt: \"Une bulle de savon irisée flotte au-dessus d'une dalle de schiste mouillée\", cadrage: '47% 46%', cadrageMobile: '50% 46%', sizes: '100vw' })"
+  },
+  "produit-cevenol": {
+    "nom": "produit-cevenol",
+    "source": "recu/etalonnees/savonnerie-hameau-olivier-nadine-15.jpg",
+    "role": "produit",
+    "alt": "Le Cévenol, savon au miel et à la châtaigne, avec ses copeaux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5f775066545e69e0",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 3.8,
+      "l": 100,
+      "h": 86.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 337,
+      "top": 0,
+      "width": 1126,
+      "height": 1126,
+      "source": [
+        2000,
+        1126
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "recadrage fort (56 % de l'image gardée) sur une image qui contient du texte (document) : texte coupé probable, choisir un autre rôle ou une autre image"
+    ],
+    "fichiers": [
+      "produit-cevenol-480.webp",
+      "produit-cevenol-900.webp"
+    ],
+    "poids": {
+      "produit-cevenol-480.webp": 31424,
+      "produit-cevenol-900.webp": 94378
+    },
+    "media": "c.media({ nom: 'produit-cevenol', alt: \"Le Cévenol, savon au miel et à la châtaigne, avec ses copeaux\", cadrage: '50% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
   }
 }

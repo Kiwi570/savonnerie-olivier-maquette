@@ -49,5 +49,5 @@ export default (c) => html`
 
 ${points(c, { titre: c.tb('contact.pointsTitre'), sur: c.t('contact.pointsSur'), texte: c.t('contact.pointsTexte'), id: 'points', plan: true })}
 
-${appel(c)}
+${appel(c, { ecrire: false })}
 `;

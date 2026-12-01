@@ -1,7 +1,7 @@
 /* Boutique (page de catégorie) : ouverture en titre et compteurs par rayon, catalogue filtrable par rayon,
    recherche et tri (module catalogue-filtres-flip), ajout au panier (panier-en-tiroir, envol-vers-le-panier). */
 import { html } from '../../outils/gabarit.mjs';
-import { carte } from '../gabarits/produits.mjs';
+import { carte, fiches } from '../gabarits/produits.mjs';
 import { appel, alt } from '../gabarits/blocs.mjs';
 
 export const page = { cle: 'boutique', fichier: 'boutique', imagePartage: 'savon-citrons-900.webp' };
@@ -48,5 +48,7 @@ export default (c) => {
 </section>
 
 ${appel(c)}
+
+${fiches(c, P)}
 `;
 };

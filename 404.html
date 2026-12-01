@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,17 +35,17 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/js/modules/panier-en-tiroir/module.css?v=1">
-<link rel="stylesheet" href="/assets/js/modules/envol-vers-le-panier/module.css?v=1">
-<link rel="stylesheet" href="/assets/js/modules/catalogue-filtres-flip/module.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/js/modules/panier-en-tiroir/module.css?v=2">
+<link rel="stylesheet" href="/assets/js/modules/envol-vers-le-panier/module.css?v=2">
+<link rel="stylesheet" href="/assets/js/modules/catalogue-filtres-flip/module.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBF8F1">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -146,6 +146,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:+33612969270">Appeler</a>
   <a class="bouton" href="/boutique" data-libelle="Boutique" data-panier-ouvrir data-envol-cible data-sans-transition>Panier <span class="pet-compte" data-panier-compte>0</span></a>
+</div>
+<div class="fiche" data-fiche-dialogue hidden data-recouvrement data-gouttiere="#8D8E85">
+  <div class="fiche-voile" data-fiche-fermer></div>
+  <div class="fiche-boite" role="dialog" aria-modal="true" aria-labelledby="fiche-titre" aria-label="Fiche de l&#39;article">
+    <button type="button" class="fiche-fermer" data-fiche-fermer aria-label="Fermer la fiche"><span aria-hidden="true">×</span></button>
+    <div class="fiche-contenu" data-fiche-contenu></div>
+  </div>
 </div>
 <div data-module="panier-en-tiroir" data-panier-tiroir data-recouvrement>
   <script type="application/json" data-panier-reglages>{"devise":"EUR","seuil_livraison":0,"frais_livraison":0,"tva":null,"livraison":false,"retrait":{"adresse":"Atelier du Hameau de l'Olivier, 790 chemin de l'Olivier, 30480 Cendras","horaires":"uniquement sur rendez-vous"},"cle":"hameau-olivier-panier","prefixe":"HDO"}</script>
